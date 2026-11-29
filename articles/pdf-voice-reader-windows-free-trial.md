@@ -42,7 +42,7 @@ og_description: "科研/职场党实测：PDF文档语音朗读避坑指南。�
           <tr><th>公式/代码块处理</th><td>⭐⭐⭐⭐ 代码块可“跳过朗读/仅显示”，公式读“公式”占位</td><td>⭐ 全读，公式读成乱码，代码逐字母拼读</td><td>⭐ 同 Edge</td><td>⭐ 同 Edge</td></tr>
           <tr><th>章节/书签/搜索定位</th><td>⭐⭐⭐⭐⭐ PDF 书签树 → 章节面板，全文搜索跳转播放</td><td>⭐ 无章节、搜索仅高亮不跳转播放</td><td>⭐⭐ 有书签但无语音联动</td><td>⭐ 无</td></tr>
           <tr><th>MP3 导出</th><td>⭐⭐⭐⭐⭐ 按章/按页/全文，可选语速、静音裁剪、ID3标签</td><td>❌ 不支持</td><td>❌ 不支持</td><td>❌ 不支持</td></tr>
-          <tr><th>免费试用/无广告</th><td>⭐⭐⭐⭐⭐ 功能全开试用，买断制无广告</td><td>⭐⭐⭐⭐⭐ 免费但功能极简</td><td>⭐⭐ 免费版有广告推送</td><td>⭐⭐⭐⭐⭐ 开源免费但需折腾</td></tr>
+          <tr><th>免费试用/无广告</th><td>⭐⭐⭐⭐⭐ 提供免费试用，买断制无广告</td><td>⭐⭐⭐⭐⭐ 免费但功能极简</td><td>⭐⭐ 免费版有广告推送</td><td>⭐⭐⭐⭐⭐ 开源免费但需折腾</td></tr>
         </tbody>
       </table>
 
@@ -107,11 +107,11 @@ og_description: "科研/职场党实测：PDF文档语音朗读避坑指南。�
       </details>
       <details class="faq-item">
         <summary>能不能只朗读高亮/选中的部分？</summary>
-        <div class="faq-answer"><p>能。鼠标选中任意文本段落 → 右键“从这里开始朗读” / “朗读选中内容”。适合只听某段实验结论、某条合同条款。</p></div>
+        <div class="faq-answer"><p>能。点击正文任意字符即可从该处开始朗读；适合只听某段实验结论、某条合同条款。</p></div>
       </details>
       <details class="faq-item">
         <summary>PDF 密码保护/加密能读吗？</summary>
-        <div class="faq-answer"><p>打开密码保护的 PDF 需先输入密码解锁。权限密码（禁止复制/打印）若仅限制复制，软件仍可提取文本朗读；若加密文本流则无法读取，需解密后再导入。</p></div>
+        <div class="faq-answer"><p>带 DRM 的 PDF 会被明确拒绝，应用不提供解密。若是用户自设的打开密码，需先在其他工具中解锁并另存为无 DRM 副本；扫描版 PDF 还需要先做 OCR。</p></div>
       </details>
 
       <h2>总结：把 PDF “听”完，从这三步开始</h2>
@@ -120,7 +120,7 @@ og_description: "科研/职场党实测：PDF文档语音朗读避坑指南。�
         <li><strong>配置</strong>：语音选晓晓/云希，语速 0.9-1.1×，开启“跳过代码块/脚注/页眉脚”</li>
         <li><strong>产出</strong>：章节导出 MP3 → 手机离线听；或加书签笔记 → 导出笔记整理文档</li>
       </ol>
-      <p>微软商店搜 <strong>Ebook Voice Player</strong>，免费试用功能全开，处理完这批 PDF 再决定买不买断，不花冤枉钱。</p>
+      <p>微软商店搜 <strong>Ebook Voice Player</strong>，提供免费试用，处理完这批 PDF 再决定买不买断，不花冤枉钱。</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">

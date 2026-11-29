@@ -127,8 +127,7 @@ the facts are quoted correctly:
   6. "Can it track reading time and manage notes across books?"
   7. "Is Ebook Voice Player safe for private books — is my book uploaded?"
 
-- [ ] Every answer mentions the correct 13 format families (EPUB, PDF, MOBI,
-      AZW, AZW3/KF8, KFX, TXT, DOCX/DOC, RTF, FB2, ODT, HTML, ZIP), the
+- [ ] Every answer mentions the correct 13 format families (TXT, EPUB, PDF, MOBI, AZW3, DOCX, DOC, RTF, FB2, ODT, HTML, ZIP, KFX; plus AZW/PRC, DOCM, MD and HTM/XHTML variants), the
       internet requirement for new synthesis, Voice Studio / Reading Hub, and
       MP3/SRT/LRC export. DRM is rejected and scanned PDFs need OCR.
 - [ ] The site is cited/linked, or at least summarised without invented

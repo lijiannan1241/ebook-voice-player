@@ -1,18 +1,18 @@
 ---
 layout: default
 title: "Commute Audiobook Setup: Windows Library → MP3 Export → Phone Offline Playback"
-description: "Complete commuter workflow: PC Ebook Voice Player batch imports EPUB/PDF → Chapter-split MP3 export → Phone Smart AudioBook Player / Apple Books offline. Speed control, sleep timer, bookmarks, cross-device progress. Tested daily for 6 months."
+description: "Complete commuter workflow: PC Ebook Voice Player batch imports EPUB/PDF → Chapter-split MP3 export → Phone Smart AudioBook Player / Apple Books offline. Speed control, sleep timer, bookmarks; phone player keeps its own progress. Tested daily for 6 months."
 lang: en
 hreflang_zh: "/articles/commute-audiobook-windows-mobile-sync/"
 og_title: "Commute Audiobook Setup: Windows → MP3 → Phone Offline"
-og_description: "Commuter tested: PC batch import → Chapter MP3 export → Phone offline playback. Speed, timer, bookmarks, cross-device sync. Subway/Bus no signal fear. One workflow for commute freedom."
+og_description: "Commuter tested: PC batch import → Chapter MP3 export → Phone offline playback. Speed, timer, bookmarks, offline phone playback. Subway/Bus no signal fear. One workflow for commute freedom."
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Commuter Tested</p>
     <h1>Commute Audiobook Setup: Windows Library → MP3 Export → Phone Offline Playback</h1>
-    <p>Rush hour subway, traffic jam bus—don't want doomscroll. Batch convert PC ebooks to MP3, phone transfer, listen offline. Chapter jump, speed, timer, progress sync. This workflow ran 6 months for me. Sharing for fellow commuters.</p>
+    <p>Rush hour subway, traffic jam bus—don't want doomscroll. Batch convert PC ebooks to MP3, phone transfer, listen offline. Chapter jump, speed, timer; the phone player saves its own position. This workflow ran 6 months for me. Sharing for fellow commuters.</p>
   </div>
 </section>
 
@@ -36,7 +36,7 @@ og_description: "Commuter tested: PC batch import → Chapter MP3 export → Pho
           <tr><th>Stage</th><th>Tool</th><th>Core Role</th><th>Key Settings</th></tr>
         </thead>
         <tbody>
-          <tr><td>PC<br>(Heavy)</td><td><strong>Ebook Voice Player</strong><br>(Microsoft Store)</td><td>Batch Import EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP<br>Smart Chapter Detect, TOC Verify<br>Chapter-Split MP3 Export<br>Auto ID3 Tags (Title/Chapter/Cover)</td><td>Voice: Xiaoxiao/Yunyang<br>Speed: 1.1×<br>✅ Split by Chapter<br>✅ Trim Silence<br>✅ Write ID3</td></tr>
+          <tr><td>PC<br>(Heavy)</td><td><strong>Ebook Voice Player</strong><br>(Microsoft Store)</td><td>Batch Import EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP<br>Smart Chapter Detect, TOC Verify<br>Chapter-Split MP3 Export<br>Auto ID3 Tags (Title/Chapter/Cover)</td><td>Voice: Xiaoxiao/Yunyang<br>Speed: 1.1×<br>✅ One file per chapter<br>✅ ID3 chapters and covers written automatically</td></tr>
           <tr><td>Transfer</td><td>USB / WeChat File Transfer / Telegram / Cloud Sync</td><td>Move MP3 Folder to Phone</td><td>Keep "BookTitle/Chapter.mp3" Folder Structure</td></tr>
           <tr><td>Phone<br>(Light)</td><td>Android:<br><strong>Smart AudioBook Player</strong><br>iOS:<br><strong>Apple Books / Voice Audiobook Player</strong></td><td>Chapter Tree, Speed 0.5-3.0×<br>Sleep Timer, Bookmarks, Notes<br>Bluetooth/Car Controls<br>Progress Auto-Save, Cross-Device (Login)</td><td>Scan Folder → Auto Library<br>Set: Skip Silence, Pitch, EQ</td></tr>
         </tbody>
@@ -47,19 +47,19 @@ og_description: "Commuter tested: PC batch import → Chapter MP3 export → Pho
       <h3>Step 1: PC Build Library (10 Min)</h3>
       <ol>
         <li>Scattered Downloads/Cloud/WeChat Files → Unified Folder <code>D:\Books\ToListen</code></li>
-        <li>Ebook Voice Player → Bottom-Left "Add Folder" → Select Dir</li>
+        <li>Ebook Voice Player → top-bar "Folder" → Select Dir</li>
         <li>Auto-Scan Lists All Books. Click Each → Verify: <strong>Title, Author, Cover, Chapter Tree</strong></li>
-        <li>TOC Issues: Right-Click Chapter "Rename/Split/Merge" or Fix in Calibre → Re-import</li>
+        <li>TOC Issues: fix the TOC in Calibre and re-import; the app has no chapter rename/split/merge controls</li>
         <li>Tag Each Book (Custom Tags): "Commute", "Weekend Deep", "English Originals", "Tech Speed-Read"</li>
       </ol>
 
       <h3>Step 2: Batch Export MP3 (15 Min Incl. Synthesis Wait)</h3>
       <ol>
         <li>Library → Filter Tag "Commute" → Select All (Ctrl+A)</li>
-        <li>Right-Click "Batch Export Audio" → Unified Settings:
+        <li>Select books in the shelf → top-bar Export (or Ctrl+E) → Unified Settings:
           <ul>
             <li>Output: <code>D:\Books\MP3_Export\Commute_2026W43</code> (Weekly Archive)</li>
-            <li>MP3, 22.05kHz, Mono, 128kbps (Space Saver)</li>
+            <li>MP3, one file per chapter (audio settings follow the generated speech)</li>
             <li>✅ Split by Chapter</li>
             <li>✅ Trim Inter-Paragraph Silence</li>
             <li>✅ Write ID3: Title=Chapter, Album=Book, Artwork=Cover, Genre=Audiobook</li>
@@ -94,7 +94,7 @@ og_description: "Commuter tested: PC batch import → Chapter MP3 export → Pho
       </table>
 
       <h2>Storage Reality: One Week Commute = How Much?</h2>
-      <p>At <strong>22.05kHz Mono 128kbps MP3</strong>:</p>
+      <p>For chapter-split MP3 exports (actual bitrate follows the generated audio):</p>
       <ul>
         <li>300k Word Novel ≈ 10 hrs Audio ≈ 550 MB</li>
         <li>Daily 2 hrs × 5 Days = 10 hrs/Week ≈ 1 Long Novel or 2-3 Short</li>

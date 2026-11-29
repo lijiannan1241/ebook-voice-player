@@ -47,10 +47,10 @@ og_description: "Low vision/presbyopia/reading fatigue savior: Font 36px/Line 2.
 
       <h3>2. Voice Sync: Dual-Channel Cognition (Eyes + Ears)</h3>
       <ul>
-        <li><strong>Paragraph Highlight</strong>: Current Spoken Paragraph Background Highlight (Custom Color), Prev/Next Normal. Visual Focus Auto-Locked.</li>
+        <li><strong>Sentence Fill + Word Outline</strong>: spoken sentence and word highlighted in real time; four high-contrast themes. Visual focus auto-locked.</li>
         <li><strong>Ultra-Slow Speed</strong>: 0.5× Minimum. With Large Text, Elders "See Word, Hear Sound, Match Up".</li>
         <li><strong>Chinese Voices First</strong>: <strong>Xiaoxiao (Standard, Enduring)</strong>, <strong>Yunxi (News, Crisp)</strong>, <strong>Xiaoyi (Slow, Gentle)</strong>. No Dialect Distraction.</li>
-        <li><strong>Sentence/Paragraph Loop</strong>: Missed It → One-Click Replay Current Sentence/Paragraph Until Clear.</li>
+        <li><strong>Click Any Character</strong>: missed a line? click that character to replay from there, with sentence + word highlighting.</li>
       </ul>
 
       <h3>3. Export MP3: Screen-Free Listening, Total Eye Relief</h3>
@@ -76,7 +76,7 @@ og_description: "Low vision/presbyopia/reading fatigue savior: Font 36px/Line 2.
             <li>Highlight: Bright Yellow #FFF59D (Pops on Black)</li>
           </ul>
         </li>
-        <li>Per Book "Export Audio" → Unified: MP3, 22kHz, Split by Chapter, Speed 0.8×, Xiaoxiao, Write ID3 with Cover</li>
+        <li>Per book Export (Ctrl+E) → MP3, one file per chapter, speed 0.8×, Xiaoxiao; ID3 chapters and covers written automatically</li>
         <li>Output Folder Renamed: <code>For_Dad_2026Autumn</code> / <code>For_Grandma_Health</code></li>
       </ol>
 
@@ -108,7 +108,7 @@ og_description: "Low vision/presbyopia/reading fatigue savior: Font 36px/Line 2.
       <h3>Scene 1: Elder Wants Self-Serve on PC (No File Transfer Hassle)</h3>
       <ul>
         <li>Pin Ebook Voice Player to Taskbar/Desktop "Large Icon"</li>
-        <li>Settings: "Auto-Start + Auto-Open Last Book"</li>
+        <li>Pin the app to the taskbar/Start menu; it restores the last reading position when opened</li>
         <li>Teach: "Click Big Icon → Book Opens → Space/Play Key → Listen"</li>
         <li>Mouse Wheel = Speed, Keyboard ←/→ = Chapter Jump, Space = Pause</li>
       </ul>
@@ -135,7 +135,7 @@ og_description: "Low vision/presbyopia/reading fatigue savior: Font 36px/Line 2.
       <h2>Quick FAQ</h2>
       <details class="faq-item">
         <summary>Elder Illiterate/Low Literacy — Can They "Point & Read"?</summary>
-        <div class="faq-answer"><p>Yes. Mouse Click Any Paragraph → Right-Click "Start Reading Here". Or Keyboard ↑/↓ Step Through. Large Highlight = Point-Read Mode.</p></div>
+        <div class="faq-answer"><p>Yes. Click any character in the text to start reading there; with large type and sentence/word highlighting this becomes a point-and-read mode.</p></div>
       </details>
       <details class="faq-item">
         <summary>Exported MP3 "Too Quiet / Has Noise"?</summary>
@@ -147,7 +147,7 @@ og_description: "Low vision/presbyopia/reading fatigue savior: Font 36px/Line 2.
       </details>
       <details class="faq-item">
         <summary>Auto-Update Reset Settings?</summary>
-        <div class="faq-answer"><p>Microsoft Store Updates Preserve User Config (<code>%APPDATA%\EbookVoicePlayer</code>). Major Version: Spot-Check Font/Speed/Highlight Once.</p></div>
+        <div class="faq-answer"><p>Microsoft Store Updates Preserve User Config (<code>%LOCALAPPDATA%\EbookVoice</code>). Major Version: Spot-Check Font/Speed/Highlight Once.</p></div>
       </details>
 
       <h2>Summary: Elder Reading Freedom — Cheap, Simple, Zero Fuss</h2>

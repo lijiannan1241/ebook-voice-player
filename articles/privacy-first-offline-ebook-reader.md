@@ -44,7 +44,7 @@ og_description: "隐私党实测：书籍本地解析、仅合成文本上云、
 │  │  (EPUB/PDF/  │    │  • 解析文档结构、提取文本              │   │
 │  │   DOCX/TXT/  │    │  • 章节识别、书签笔记、进度管理        │   │
 │  │   HTML)       │    │  • 语音列表渲染、播放控制              │   │
-│  └──────────────┘    │  • 设置存储 (%APPDATA%\EbookVoicePlayer)│   │
+│  └──────────────┘    │  • 设置存储 (%LOCALAPPDATA%\EbookVoice)│   │
 │         │            └──────────────┬────────────────────────┘   │
 │         │                           │                            │
 │         │      仅「选中朗读的文本」  │                            │
@@ -67,7 +67,7 @@ og_description: "隐私党实测：书籍本地解析、仅合成文本上云、
 │              音频流 (MP3)    │                                   │
 │                               ▼                                   │
 │  ┌────────────────────────────────────────────────────────────┐  │
-│  │         本地播放 / 缓存 (%APPDATA%\...\Cache) / 导出 MP3      │  │
+│  │         本地播放 / 缓存 (%LOCALAPPDATA%\EbookVoice\assets) / 导出 MP3      │  │
 │  └────────────────────────────────────────────────────────────┘  │
 └─────────────────────────────────────────────────────────────────┘</code></pre>
 
@@ -79,10 +79,10 @@ og_description: "隐私党实测：书籍本地解析、仅合成文本上云、
         </thead>
         <tbody>
           <tr><td>电子书文件原件</td><td>用户原始路径（不复制、不移动）</td><td>❌ 从不</td><td>本地解析、阅读</td><td>完全掌控，软件只读不写</td></tr>
-          <tr><td>解析后的文本/章节结构</td><td>内存 + %APPDATA%\Cache</td><td>❌ 从不</td><td>阅读渲染、章节跳转</td><td>可随时清理缓存</td></tr>
-          <tr><td>阅读进度/书签/笔记</td><td>%APPDATA%\EbookVoicePlayer\data.json</td><td>❌ 从不</td><td>跨会话恢复、导出笔记</td><td>可导出 JSON/MD、可删除</td></tr>
-          <tr><td>设置偏好(语音/语速/字号/主题)</td><td>%APPDATA%\EbookVoicePlayer\settings.json</td><td>❌ 从不</td><td>个性化体验</td><td>可重置/导出/导入</td></tr>
-          <tr><td>音频缓存(已合成段落)</td><td>%APPDATA%\EbookVoicePlayer\Cache\</td><td>❌ 从不</td><td>二次播放不重复合成、省流量</td><td>可设置大小/清理/禁用</td></tr>
+          <tr><td>解析后的文本/章节结构</td><td>内存 + %LOCALAPPDATA%\EbookVoice\assets</td><td>❌ 从不</td><td>阅读渲染、章节跳转</td><td>可随时清理缓存</td></tr>
+          <tr><td>阅读进度/书签/笔记</td><td>%LOCALAPPDATA%\EbookVoice\library.db</td><td>❌ 从不</td><td>跨会话恢复、导出笔记</td><td>可导出 JSON/MD、可删除</td></tr>
+          <tr><td>设置偏好(语音/语速/字号/主题)</td><td>%LOCALAPPDATA%\EbookVoice\library.db（settings 表）</td><td>❌ 从不</td><td>个性化体验</td><td>可重置/导出/导入</td></tr>
+          <tr><td>音频缓存(已合成段落)</td><td>%LOCALAPPDATA%\EbookVoice\Cache\</td><td>❌ 从不</td><td>二次播放不重复合成、省流量</td><td>可设置大小/清理/禁用</td></tr>
           <tr><td>「选中朗读」的文本片段</td><td>内存 → 网络请求 Body</td><td>✅ 仅合成瞬间</td><td>调用微软 Edge TTS 生成语音</td><td>用户主动触发、不可关闭(核心功能)</td></tr>
           <tr><td>导出的 MP3 文件</td><td>用户指定输出文件夹</td><td>❌ 从不</td><td>离线听书、分享、归档</td><td>完全掌控，软件不访问输出后文件</td></tr>
         </tbody>
@@ -103,7 +103,7 @@ og_description: "隐私党实测：书籍本地解析、仅合成文本上云、
           <tr><td>语音合成</td><td>☁️ 仅选中文本发微软 TTS</td><td>☁️ 自建/第三方 TTS，全文上传合成</td><td>💻 本地 TTS(离线)或云端可选</td></tr>
           <tr><td>数据导出</td><td>✅ 笔记/书签/设置一键导出 JSON/MD</td><td>❌ 通常不支持/格式专有/需会员</td><td>✅ 支持标准格式导出</td></tr>
           <tr><td>卸载清理</td><td>✅ 删 %APPDATA% 文件夹即干净</td><td>⚠️ 注销账号流程繁琐、残留云端数据</td><td>✅ 便携版无残留/删文件夹即净</td></tr>
-          <tr><td>网络请求</td><td>仅 TTS 合成 + 检查更新(可关)</td><td>持续心跳、同步、推送、统计、广告拉取</td><td>仅检查更新/同步(可全关)</td></tr>
+          <tr><td>网络请求</td><td>仅用于 TTS 合成，无遥测/检查更新等额外出站连接</td><td>持续心跳、同步、推送、统计、广告拉取</td><td>仅检查更新/同步(可全关)</td></tr>
         </tbody>
       </table>
 
@@ -149,20 +149,20 @@ og_description: "隐私党实测：书籍本地解析、仅合成文本上云、
 
       <h2>如何验证「真·无上传」？（极客自查清单）</h2>
       <ol>
-        <li><strong>抓包</strong>：Wireshark/Fiddler/Charles 抓包，过滤进程 <code>EbookVoicePlayer.exe</code>，仅见 <code>edgeservices.azure.com</code> TTS 请求，无其他域名</li>
+        <li><strong>抓包</strong>：Wireshark/Fiddler/Charles 抓包，过滤进程 <code>EbookVoice.exe</code>，仅见 <code>edgeservices.azure.com</code> TTS 请求，无其他域名</li>
         <li><strong>防火墙</strong>：Windows Defender 防火墙 → 出站规则 → 仅允许 <code>*.azure.com</code>、<code>*.microsoft.com</code>，拒绝其余 → 软件核心功能（阅读/书签/导出）全正常，仅失去在线 TTS</li>
-        <li><strong>进程监控</strong>：Process Monitor 监控文件操作，仅见读取用户书籍路径、读写 <code>%APPDATA%\EbookVoicePlayer</code>，无遍历用户目录、无读取浏览器历史记录/剪贴板/通讯录</li>
+        <li><strong>进程监控</strong>：Process Monitor 监控文件操作，仅见读取用户书籍路径、读写 <code>%LOCALAPPDATA%\EbookVoice</code>，无遍历用户目录、无读取浏览器历史记录/剪贴板/通讯录</li>
         <li><strong>网络日志</strong>：路由器/软路由日志，仅见设备对微软 Azure IP 段的 HTTPS 连接，无其他异常流量</li>
       </ol>
 
       <h2>常见问题快答</h2>
       <details class="faq-item">
         <summary>软件会不会偷偷扫描我全盘的电子书？</summary>
-        <div class="faq-answer"><p>不会。只有用户主动点击「文件→打开书籍」或「添加文件夹」指定路径时，软件才会读取该路径下的文件。无后台扫描、无文件系统监视器、无定时索引。</p></div>
+        <div class="faq-answer"><p>不会。只有用户主动点击顶栏「导入」或「文件夹」指定路径时，软件才会读取该路径下的文件。无后台扫描、无文件系统监视器、无定时索引。</p></div>
       </details>
       <details class="faq-item">
-        <summary>检查更新会上传我的设备信息吗？</summary>
-      <div class="faq-answer"><p>检查更新仅请求 GitHub Releases API / 微软商店 API，获取最新版本号。不上传设备指纹、用户 ID、书籍列表、使用统计。可在设置中关闭「自动检查更新」。</p></div>
+        <summary>应用会额外联网检查更新吗？</summary>
+      <div class="faq-answer"><p>不会。应用没有自动检查更新或统计上报逻辑，除语音合成请求外不发起其他出站连接；版本更新由 Microsoft Store 处理。</p></div>
       </details>
       <details class="faq-item">
         <summary>导出的 MP3 里会不会嵌入我的个人信息水印？</summary>
@@ -170,7 +170,7 @@ og_description: "隐私党实测：书籍本地解析、仅合成文本上云、
       </details>
       <details class="faq-item">
         <summary>如果微软 TTS 服务挂了/被墙了，软件还能用吗？</summary>
-      <div class="faq-answer"><p>阅读/书签/笔记/导出 MP3(已缓存段落)/设置/章节跳转/搜索全正常。仅「新文本合成语音」和「实时朗读」不可用。建议：提前把常听书批量导出 MP3 离线备用。</p></div>
+      <div class="faq-answer"><p>阅读/书签/笔记/导出 MP3(已缓存段落)/设置/章节跳转/搜索全正常。神经语音合成不可用时，可回退 Windows SAPI 继续朗读（句级高亮、音质较机械）。建议：提前把常听书批量导出 MP3 离线备用。</p></div>
       </details>
       <details class="faq-item">
         <summary>软件开源吗？代码审计过吗？</summary>
@@ -185,7 +185,7 @@ og_description: "隐私党实测：书籍本地解析、仅合成文本上云、
         <li>🚫 <strong>账号/广告/遥测/推送</strong>：统统没有</li>
         <li>🗑️ <strong>卸载</strong>：删个文件夹走人，不留痕迹</li>
       </ul>
-      <p>微软商店搜 <strong>Ebook Voice Player</strong>，免费试用全功能。不放心？装上、断网、导入本地书、阅读、加书签、导出笔记、卸载、查文件夹——全程无网络、无账号、无广告、无残留。隐私不妥协，听书不将就。</p>
+      <p>微软商店搜 <strong>Ebook Voice Player</strong>，提供免费试用。不放心？装上、断网、导入本地书、阅读、加书签、导出笔记、卸载、查文件夹——全程无网络、无账号、无广告、无残留。隐私不妥协，听书不将就。</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">

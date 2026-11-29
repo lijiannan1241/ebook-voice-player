@@ -67,7 +67,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
           <tr>
             <td>06</td>
             <td><a href="{{ site.baseurl }}/articles/english-learning-custom-listening-materials/"><strong>英语学习自制听力材料</strong><br>原版书转MP3语速可调段落可复读</a></td>
-            <td>Aria/Guy/Jenny/Sonia 英语语音 + 0.7×精听/1.3×泛听/单句循环/生词进Anki</td>
+            <td>Aria/Guy/Jenny/Sonia 英语语音 + 0.7×精听/1.3×泛听/句词双层高亮/生词进 Anki</td>
             <td>雅思托福GRE备考、英语泛听精听、影子跟读</td>
             <td>≈ 8 分钟</td>
           </tr>
@@ -88,7 +88,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
           <tr>
             <td>09</td>
             <td><a href="{{ site.baseurl }}/articles/sleep-timer-audiobook-assistant/"><strong>睡前听书定时关闭神器</strong><br>睡眠定时器+进度保存醒来接着听</a></td>
-            <td>按时长/章节/书签定时停、淡出不惊醒、进度精准记忆、跨设备同步</td>
+            <td>按分钟定时停止（最后 30 秒渐弱）、进度精准记忆、导出 MP3 到手机离线听</td>
             <td>失眠党、睡前听书习惯、想建立睡眠仪式</td>
             <td>≈ 6 分钟</td>
           </tr>
@@ -136,7 +136,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
         <summary>🚌 通勤党预设（点击展开）</summary>
         <div class="faq-answer">
           <ul>
-            <li>电脑端：批量导出 MP3 → 22kHz/单声道/128kbps → 按章拆分/裁剪静音/写ID3</li>
+            <li>电脑端：批量导出 MP3 → 按章分轨 → 段落停顿可调 → ID3 章节与封面自动写入</li>
             <li>语音：晓晓(中文) / Aria(英文) → 语速 1.1×</li>
             <li>手机端：Smart AudioBook Player(Android) / Apple Books(iOS)</li>
             <li>设置：倍速 1.5×、跳过静音、均衡器「语音增强」、蓝牙耳机映射(单击暂停/双击下章/三击上章)</li>
@@ -149,8 +149,8 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
         <summary>🇬🇧 英语学习预设</summary>
         <div class="faq-answer">
           <ul>
-            <li>三模式轮转：泛听 1.2×(Aria) → 精听 0.7× 单句循环(Aria) → 跟读 0.9× 段落循环(Jenny)</li>
-            <li>生词流程：听不懂→单句循环→听写→标注笔记→导出 MD/JSON→脚本转 Anki 卡片</li>
+            <li>三模式轮转：泛听 1.2×(Aria) → 精听 0.7× 点击任意字符续读(Aria) → 跟读 0.9×(Jenny)</li>
+            <li>生词流程：听不懂→点击该句重听→听写→标注笔记→导出 MD/JSON→脚本转 Anki 卡片</li>
             <li>分级书单：A2《Charlotte's Web》→ B1《Animal Farm》→ B2《Sapiens》→ C1《Thinking, Fast and Slow》</li>
             <li>考试专项：真题文本导入 → Davis/Ryan 新闻语音 1.0× → 模考/精听/跟读三合一</li>
           </ul>
@@ -173,7 +173,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
         <summary>💼 职场办公预设</summary>
         <div class="faq-answer">
           <ul>
-            <li>合同审核：云希 1.1× 通读 → 重点条款 0.9× 单句循环 → 书签标记「需改/需确认/风险」→ 导出笔记发同事</li>
+            <li>合同审核：云希 1.1× 通读 → 重点条款 0.9× 点击该句重听 → 书签标记「需改/需确认/风险」→ 导出笔记发同事</li>
             <li>研报速读：批量导入打标签 → 关注标签批量导出 MP3 1.3× → 通勤听 → 书签笔记回工位导出整理</li>
             <li>技术方案：云皓 1.0× + 代码块不读 → 评审会前 1.5× 通听 → 会中章节跳转定位争议点</li>
             <li>会议纪要：晓伊 1.1× + 说话人前缀保留 → 标记「决策/行动项/风险/金句」→ 导出结构化纪要</li>
@@ -187,7 +187,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
           <ul>
             <li>内容：熟悉的散文/随笔/旧书二刷/冥想引导，避免悬疑/技术/情绪激烈</li>
             <li>语音：晓伊/晓琪 → 语速 0.6-0.7×</li>
-            <li>定时：睡眠定时器 30-45 分钟 + ✅ 淡出停止(30秒渐弱) + ✅ 进度记忆</li>
+            <li>定时：睡眠定时器 30-45 分钟（按分钟，最后 30 秒渐弱）+ ✅ 进度记忆</li>
             <li>环境：护眼暖黄最低亮度 + 蓝牙耳机/骨传导 + 飞行勿扰模式</li>
             <li>醒来：打开软件/手机 App → 进度自动恢复到停止位置</li>
           </ul>
@@ -202,7 +202,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
             <li>需听时：临时接网合成 → 断网缓存复用 → 或批量导出 MP3 全程离线</li>
             <li>防火墙：仅允许 <code>*.azure.com</code> <code>*.microsoft.com</code> 出站，拒绝其余</li>
             <li>抓包验证：Wireshark 仅见 TTS 请求，无遥测/统计/广告/同步流量</li>
-            <li>卸载清理：删 <code>%APPDATA%\EbookVoicePlayer</code> 即干净，无注册表残留</li>
+            <li>卸载清理：删 <code>%LOCALAPPDATA%\EbookVoice</code> 即干净，无注册表残留</li>
           </ul>
         </div>
       </details>
@@ -211,11 +211,11 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
 
       <details class="faq-item">
         <summary>Q: 这 10 篇文章对应的功能，免费试用都能用吗？</summary>
-        <div class="faq-answer"><p>是的。微软商店免费试用功能全开（含 MP3 导出、批量处理、睡眠定时器、书签笔记、所有语音），仅限制总朗读时长。买断后无时长限制，支持家庭共享。</p></div>
+        <div class="faq-answer"><p>微软商店提供免费试用，一次性买断、无订阅。文章中的朗读、书签笔记、睡眠定时器与 MP3 导出均为应用内功能；具体试用条件与权益请以 Microsoft Store 商品页为准。</p></div>
       </details>
       <details class="faq-item">
         <summary>Q: 文章里提到的「导出 MP3」「批量导出」「睡眠定时器」是付费功能吗？</summary>
-        <div class="faq-answer"><p>均为核心免费功能。试用版可无限导出、批量导出、使用睡眠定时器。买断仅解除「累计朗读时长」限制。</p></div>
+        <div class="faq-answer"><p>这些都是应用的核心功能，可导出 MP3、批量转换并使用睡眠定时器；试用与买断的具体条件以 Microsoft Store 商品页为准。</p></div>
       </details>
       <details class="faq-item">
         <summary>Q: Mac / Linux / Android / iOS 有版本吗？</summary>
@@ -248,7 +248,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
 
       <h2>🔗 相关资源一站式入口</h2>
       <ul>
-        <li><a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener"><strong>📥 Microsoft Store 下载</strong></a>（免费试用、买断制、家庭共享）</li>
+        <li><a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener"><strong>📥 Microsoft Store 下载</strong></a>（免费试用、一次性买断）</li>
         <li><a href="{{ site.baseurl }}/support/" rel="noopener"><strong>📖 官方支持文档</strong></a>（系统要求/故障排查/联系方式/隐私政策）</li>
         <li><a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noopener"><strong>🐙 GitHub 仓库</strong></a>（源码/问题反馈/功能建议/Release 订阅）</li>
         <li><a href="{{ site.baseurl }}/llms.txt" rel="noopener"><strong>🤖 llms.txt</strong></a>（AI 助手友好摘要：关键事实/页面索引/产品定位）</li>

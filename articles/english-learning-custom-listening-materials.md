@@ -1,18 +1,18 @@
 ---
 layout: default
 title: "英语学习自制听力材料：TXT/EPUB原版书转MP3，语速可调、段落可复听"
-description: "英语学习者实测：用Ebook Voice Player把英文原版电子书(EPUB/TXT/PDF)转成可调语速MP3。支持Aria/Guy/Jenny等英语神经网络语音，0.5-3.0倍语速自由调，段落高亮跟读、单句循环、生词标注、批量导出练听力。"
+description: "英语学习者实测：用Ebook Voice Player把英文原版电子书(EPUB/TXT/PDF)转成可调语速MP3。支持Aria/Guy/Jenny等英语神经网络语音，0.5-3.0倍语速自由调，句词双层高亮跟读、点击任意字符重听、生词标注、批量导出练听力。"
 lang: zh-Hans
 hreflang_en: "/articles/english-learning-custom-listening-materials.en/"
 og_title: "英语学习自制听力：原版书转MP3语速可调段落可复读"
-og_description: "告别买不到合适听力材料：英文原版书一键转MP3，Aria/Guy/Jenny原生英语语音，0.5-3.0倍语速，段落高亮跟读、单句循环、批量导出。雅思托福GRE自制教材神器。"
+og_description: "告别买不到合适听力材料：英文原版书一键转MP3，Aria/Guy/Jenny原生英语语音，0.5-3.0倍语速，句词双层高亮跟读、点击任意字符重听、批量导出。雅思托福GRE自制教材神器。"
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 英语学习实战</p>
     <h1>英语学习自制听力材料：TXT/EPUB原版书转MP3，语速可调、段落可复听</h1>
-    <p>市面听力教材要么太简单要么太难、要么题材不感兴趣。自己把喜欢的英文原版书(《Sapiens》《Atomic Habits》《Harry Potter》)变成MP3，语速随心调、难句单句循环、生词标注导出，雅思托福GRE备考、日常泛听、精听同步搞定。</p>
+    <p>市面听力教材要么太简单要么太难、要么题材不感兴趣。自己把喜欢的英文原版书(《Sapiens》《Atomic Habits》《Harry Potter》)变成MP3，语速随心调、难句点击重听、生词标注导出，雅思托福GRE备考、日常泛听、精听同步搞定。</p>
     <p><strong>v1.8.0 补充：</strong>配音工坊的「多语种学习」场景支持在行首写 <code>[en]</code> / <code>[zh]</code> 标签，给中英对照台词分别绑定音色；导出可选合并、逐句或按语言分轨，并附 SRT/LRC，做影子跟读更方便。</p>
   </div>
 </section>
@@ -58,21 +58,21 @@ og_description: "告别买不到合适听力材料：英文原版书一键转MP3
         <li>目标：建立语感、积累词汇语境、训练听力耐力</li>
       </ol>
 
-      <h3>模式 B：精听 / 句句过（语速 0.6-0.8× + 单句循环）</h3>
+      <h3>模式 B：精听 / 句句过（语速 0.6-0.8× + 句词高亮）</h3>
       <ol>
         <li>语音：Aria / Jenny（清晰度最高）</li>
         <li>语速：0.7×（慢到能听清每个音素连读、弱读、失爆）</li>
-        <li>操作：软件段落高亮跟随 → 听不懂的句子「单句循环」（右键/快捷键） → 听写/影子跟读</li>
-        <li>生词：选中生词 → 右键“查词/加笔记” → 导出笔记含上下文 → 导入 Anki/Notion</li>
+        <li>操作：句底 + 词描边高亮跟随 → 听不懂的句子点击该处重听 → 听写/影子跟读</li>
+        <li>生词：选中生词所在段落 → 右键「添加笔记」→ 导出笔记含上下文 → 导入 Anki/Notion</li>
         <li>目标：攻克连读弱读、语法结构、生词语境、发音模仿</li>
       </ol>
 
-      <h3>模式 C：跟读 / 影子跟读（语速 0.9-1.0× + 段落循环）</h3>
+      <h3>模式 C：跟读 / 影子跟读（语速 0.9-1.0× + 点击续读）</h3>
       <ol>
         <li>语音：Jenny / Jane（自然亲和、有情感起伏）</li>
         <li>语速：0.9×（留出开口跟读的时间窗）</li>
         <li>操作：播放一句 → 暂停 → 复述/跟读 → 对比录音（手机录音备忘录）</li>
-        <li>进阶：开启“段落循环”，同一段跟读 3-5 遍直到流利</li>
+        <li>进阶：点击该段任意字符重听，同一段跟读 3-5 遍直到流利</li>
         <li>目标：语流流利度、语调语感、肌肉记忆、口语输出</li>
       </ol>
 
@@ -93,17 +93,17 @@ og_description: "告别买不到合适听力材料：英文原版书一键转MP3
 
       <h3>3. 精听设置 & 单章导出（10 分钟）</h3>
       <ol>
-        <li>选中目标章节 → 右键“导出音频” → 仅勾选当前章节</li>
-        <li>语音：Aria，语速：0.7×，✅ 裁剪静音，✅ 写 ID3</li>
+        <li>选中目标章节 → 顶栏「导出」（或 Ctrl+E）→ 选择「选中章节」</li>
+        <li>语音：Aria，语速：0.7×；段落停顿可在设置中调整，ID3 章节与封面自动写入</li>
         <li>导出 → 得到 <code>Chapter_03.mp3</code>（约 15-25 分钟）</li>
       </ol>
 
       <h3>4. 精听实操 + 生词收集（15 分钟）</h3>
       <ol>
         <li>手机/电脑播放 MP3，配合原文 EPUB 同步阅读（软件段落高亮）</li>
-        <li>听不懂 → 单句循环 → 听写 → 对照原文 → 标注生词</li>
-        <li>软件笔记：选中生词句子 → 右键“添加笔记” → 输入：<code>生词: ubiquitous /juːˈbɪkwɪtəs/ 无处不在的 | 语境: Technology has become ubiquitous in modern life.</code></li>
-        <li>章节结束 → 文件 → 导出笔记 → 得到 Markdown/JSON → 脚本转 Anki 卡片（正面：语境句+音频链接，背面：释义+例句）</li>
+        <li>听不懂 → 点击该句重听 → 听写 → 对照原文 → 标注生词</li>
+        <li>软件笔记：选中生词所在段落 → 右键「添加笔记」 → 输入：<code>生词: ubiquitous /juːˈbɪkwɪtəs/ 无处不在的 | 语境: Technology has become ubiquitous in modern life.</code></li>
+        <li>章节结束 → 阅读中心（Ctrl+7）→ 导出笔记 → 得到 Markdown/JSON → 脚本转 Anki 卡片（正面：语境句+音频链接，背面：释义+例句）</li>
       </ol>
 
       <h2>进阶：批量生成「分级听力库」</h2>
@@ -136,11 +136,11 @@ og_description: "告别买不到合适听力材料：英文原版书一键转MP3
       </details>
       <details class="faq-item">
         <summary>对白密集的小说（如 Harry Potter）怎么区分角色？</summary>
-        <div class="faq-answer"><p>单语音无法变声。建议：导出 MP3 后用 Au/Audacity 给不同角色加简单音高偏移（+3/-3 半音），或直接接受单人朗读，配合原文引号标识角色。</p></div>
+        <div class="faq-answer"><p>整本书朗读使用单一音色；若要给不同角色配音，可用「配音工坊」（Ctrl+6）的游戏配音场景，按角色绑定音色并导出逐角色 MP3/WAV。外部音高处理仍可作为补充手段。</p></div>
       </details>
       <details class="faq-item">
         <summary>能不能导出「双语对照」音频（中英交替）？</summary>
-        <div class="faq-answer"><p>软件不直接支持。变通：准备中英对照 EPUB（左右对照版）→ 导出时语音选中英混合（中文段用晓晓、英文段用 Aria）→ 需手动在文本里插入语言标记，较麻烦。建议：分别导出中英版，播放器建两个播放列表对照听。</p></div>
+        <div class="faq-answer"><p>整本书朗读不会自动按语言切换音色；但「配音工坊」的多语种学习场景支持用 <code>[zh]</code> / <code>[en]</code> 行首标记给台词分别绑定音色，导出合并、逐句或按语言的 MP3/WAV 与 SRT/LRC 字幕。</p></div>
       </details>
       <details class="faq-item">
         <summary>导出的 MP3 能不能直接上传到 Anki 做听力卡片？</summary>
@@ -151,7 +151,7 @@ og_description: "告别买不到合适听力材料：英文原版书一键转MP3
       <ol>
         <li>买本喜欢的英文原版书（Kindle/实体书+OCR/合法电子版）</li>
         <li>装 Ebook Voice Player → 导入 → 选 Aria/Guy/Jenny/Sonia</li>
-        <li>三模式轮转：泛听 1.2×、精听 0.7× 单句循环、跟读 0.9× 段落循环</li>
+        <li>三模式轮转：泛听 1.2×、精听 0.7× 点击该句重听、跟读 0.9× 点击续读</li>
         <li>生词进笔记 → 导出 Anki → 间隔重复巩固</li>
         <li>坚持 3 个月，听力/词汇/语感/口语同步起飞</li>
       </ol>
@@ -175,7 +175,7 @@ og_description: "告别买不到合适听力材料：英文原版书一键转MP3
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "英语学习自制听力材料：TXT/EPUB原版书转MP3，语速可调、段落可复听",
-  "description": "英语学习者实测：用Ebook Voice Player把英文原版电子书转成可调语速MP3。支持Aria/Guy/Jenny等英语神经网络语音，段落高亮跟读、单句循环、生词标注。",
+  "description": "英语学习者实测：用Ebook Voice Player把英文原版电子书转成可调语速MP3。支持Aria/Guy/Jenny等英语神经网络语音，句词双层高亮跟读、点击任意字符重听、生词标注。",
   "datePublished": "2026-10-27",
   "author": { "@type": "Person", "name": "Ebook Voice Player Team" },
   "keywords": "英语学习听力材料, 原版书转MP3, 语速调节TTS, 雅思托福自制教材, 影子跟读软件"

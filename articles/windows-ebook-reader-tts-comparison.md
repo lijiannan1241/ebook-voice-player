@@ -43,7 +43,7 @@ og_description: "深度对比4款Windows TTS阅读器，实测语音质量、格
           <tr><th>章节/书签/笔记</th><td>⭐⭐⭐⭐⭐ 原生章节树、书签笔记、全文搜索</td><td>⭐ 无章节、无书签、无笔记</td><td>⭐⭐ 有书签但无笔记、搜索弱</td><td>⭐⭐ 免费版无笔记</td></tr>
           <tr><th>MP3导出</th><td>⭐⭐⭐⭐⭐ 全书/按章导出，可选语速、静音裁剪</td><td>❌ 不支持导出</td><td>⭐⭐⭐ 支持但需手动配置编码器</td><td>⭐⭐ 免费版限时长/有水印</td></tr>
           <tr><th>离线/隐私</th><td>⭐⭐⭐⭐⭐ 书籍本地解析，仅合成请联网，无账号无遥测</td><td>⭐⭐⭐ 需登录微软账号，浏览器进程</td><td>⭐⭐⭐⭐ 完全离线（用本地语音包时）</td><td>⭐⭐ 需登录，云端处理，有遥测</td></tr>
-          <tr><th>广告/会员</th><td>⭐⭐⭐⭐⭐ 买断制，免费试用功能全开，无广告</td><td>⭐⭐⭐⭐⭐ 无广告但功能受限</td><td>⭐⭐⭐⭐⭐ 免费开源无广告</td><td>⭐ 免费版广告多、功能阉割严重</td></tr>
+          <tr><th>广告/会员</th><td>⭐⭐⭐⭐⭐ 一次性买断，提供免费试用，无广告</td><td>⭐⭐⭐⭐⭐ 无广告但功能受限</td><td>⭐⭐⭐⭐⭐ 免费开源无广告</td><td>⭐ 免费版广告多、功能阉割严重</td></tr>
         </tbody>
       </table>
 
@@ -60,7 +60,7 @@ og_description: "深度对比4款Windows TTS阅读器，实测语音质量、格
 
       <h3>3. “读得进、找得到、带得走”三件套</h3>
       <ul>
-        <li><strong>读得进</strong>：段落级高亮跟随，语速0.5-3.0倍任意拖，行距字号独立调节，不影响朗读进度。</li>
+        <li><strong>读得进</strong>：句底 + 词描边双层高亮跟随，语速 0.5-3.0 倍任意拖，行距字号独立调节，不影响朗读进度。</li>
         <li><strong>找得到</strong>：全文搜索命中段落直接跳转播放，书签、笔记、阅读进度自动保存，下次打开接着上次位置。</li>
         <li><strong>带得走</strong>：一键导出全书MP3或按章导出，通勤路上手机离线听，不占流量不怕信号差。</li>
       </ul>
@@ -94,11 +94,11 @@ og_description: "深度对比4款Windows TTS阅读器，实测语音质量、格
       <h2>常见问题快答</h2>
       <details class="faq-item">
         <summary>Q: Ebook Voice Player 免费试用有什么限制？</summary>
-        <div class="faq-answer"><p>试用版功能全开（含MP3导出），仅限制总朗读时长。买断后无时长限制，微软商店买断一次永久授权，支持家庭共享。</p></div>
+        <div class="faq-answer"><p>微软商店提供免费试用，一次性买断、无订阅。MP3 导出、书签笔记、睡眠定时器都是应用内功能；具体试用条件以 Microsoft Store 商品页为准。</p></div>
       </details>
       <details class="faq-item">
-        <summary>Q: 能不能用离线语音包（如微软语音平台）？</summary>
-        <div class="faq-answer"><p>不能。本软件绑定微软Edge在线神经网络TTS，语音质量远超本地SAPI5包，但需联网。若需纯离线，请用Balabolka配合离线语音包。</p></div>
+        <summary>Q: 断网后还能朗读吗？</summary>
+        <div class="faq-answer"><p>新语音默认由在线 Edge 神经语音合成，需要联网；断网时应用会回退到 Windows 内置 SAPI 语音（句级高亮，音质较机械），已缓存音频和导出的 MP3 可离线播放。若追求高质量纯离线音色，可另外准备本地语音包方案。</p></div>
       </details>
       <details class="faq-item">
         <summary>Q: 导出的MP3版权归谁？能商用吗？</summary>

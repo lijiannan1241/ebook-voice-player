@@ -47,10 +47,10 @@ og_description: "低视力/老花眼/阅读疲劳救星：字号行距随心调�
 
       <h3>2. 语音同步：耳眼并用，认知双通道</h3>
       <ul>
-        <li><strong>段落级高亮</strong>：正在朗读的段落背景高亮（可自定义高亮色），上一段、下一段正常显示，视觉焦点自动锁定</li>
+        <li><strong>句底 + 词描边双层高亮</strong>：正在朗读的句子与词实时标记，四套高对比主题可选，视觉焦点自动锁定</li>
         <li><strong>语速极慢可调</strong>：0.5× 起步，配合大字模式，长辈能「看清字、听清音、对得上」</li>
         <li><strong>中文语音首选</strong>：<strong>晓晓（标准、耐听）</strong>、<strong>云希（新闻腔、吐字清）</strong>、<strong>晓伊（慢速、温柔）</strong>，无方言干扰</li>
-        <li><strong>单句循环/段落循环</strong>：听不清、看不清，一键复读当前句/段，直到听清看清</li>
+        <li><strong>点击任意字符开读</strong>：听不清、看不清时直接点该处重听，配合句词高亮逐字确认</li>
       </ul>
 
       <h3>3. 导出 MP3：离屏听书，彻底解放眼睛</h3>
@@ -76,7 +76,7 @@ og_description: "低视力/老花眼/阅读疲劳救星：字号行距随心调�
             <li>高亮色：亮黄 #FFF59D（黑底下最醒目）</li>
           </ul>
         </li>
-        <li>逐本书「导出音频」→ 统一设置：MP3、22kHz、按章拆分、语速 0.8×、晓晓语音、写 ID3 含封面</li>
+        <li>逐本书点击顶栏「导出」（或 Ctrl+E）→ MP3、按章分轨、语速 0.8×、晓晓语音，ID3 章节与封面自动写入</li>
         <li>导出文件夹重命名为 <code>给爸爸听_2026秋</code> / <code>给奶奶听_养生系列</code></li>
       </ol>
 
@@ -108,7 +108,7 @@ og_description: "低视力/老花眼/阅读疲劳救星：字号行距随心调�
       <h3>场景 1：长辈想自己在电脑上看（不想麻烦子女传文件）</h3>
       <ul>
         <li>把 Ebook Voice Player 固定到任务栏/桌面快捷方式「大图标」</li>
-        <li>设置「开机自启 + 自动打开上次阅读的书」</li>
+        <li>把应用固定到任务栏/开始菜单，手动打开后会自动恢复到上次阅读位置</li>
         <li>教会：「点大图标 → 书自动开 → 空格/点播放键 → 听」</li>
         <li>鼠标滚轮控制语速、键盘 ←/→ 跳章节、空格暂停</li>
       </ul>
@@ -135,7 +135,7 @@ og_description: "低视力/老花眼/阅读疲劳救星：字号行距随心调�
       <h2>常见问题快答</h2>
       <details class="faq-item">
         <summary>长辈不识字/识字少，能不能「指哪读哪」？</summary>
-        <div class="faq-answer"><p>能。鼠标点击任意段落 → 右键「从这里开始朗读」。或键盘 ↑/↓ 键逐段跳转。配合大字高亮，准指读模式。</p></div>
+        <div class="faq-answer"><p>能。鼠标点击正文任意字符即可从该处开始朗读；配合大字与句词高亮，就是「指哪读哪」。</p></div>
       </details>
       <details class="faq-item">
         <summary>导出的 MP3 长辈说「声音太小/有底噪」？</summary>
@@ -147,7 +147,7 @@ og_description: "低视力/老花眼/阅读疲劳救星：字号行距随心调�
       </details>
       <details class="faq-item">
         <summary>软件会不会自动更新导致设置重置？</summary>
-        <div class="faq-answer"><p>微软商店自动更新不清除用户配置（存储在 <code>%APPDATA%\EbookVoicePlayer</code>）。大版本更新后建议检查一次字号/语速/高亮色是否保持。</p></div>
+        <div class="faq-answer"><p>微软商店自动更新不清除用户配置（存储在 <code>%LOCALAPPDATA%\EbookVoice</code>）。大版本更新后建议检查一次字号/语速/高亮色是否保持。</p></div>
       </details>
 
       <h2>总结：给长辈的阅读自由，不贵、不难、不折腾</h2>

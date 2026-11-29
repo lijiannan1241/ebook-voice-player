@@ -52,7 +52,7 @@ og_description: "Tested 10+ Microsoft Edge TTS Chinese voices: Xiaoxiao, Yunxi, 
       <h2>Scene-Based Voice Decision Tree (Bookmark This)</h2>
 
       <h3>📚 Long Novels / Web Fiction / Non-fiction → <strong>Xiaoxiao</strong> First, <strong>Yunyang</strong> Backup</h3>
-      <p>Why: Xiaoxiao least fatiguing, Yunyang more "storyteller" feel. Speed 1.1×, enable "Paragraph Highlight Follow", hundreds of chapters fatigue-free.</p>
+      <p>Why: Xiaoxiao least fatiguing, Yunyang more "storyteller" feel. Speed 1.1×, use sentence fill + word outline highlighting, hundreds of chapters fatigue-free.</p>
 
       <h3>📰 Financial Morning Brief / Industry News / Gov Docs → <strong>Yunxi</strong></h3>
       <p>Why: Native news cadence, fast, high info density, efficient. Speed 1.2×, pair with "Skip Footnotes/Headers" for max throughput.</p>
@@ -95,13 +95,13 @@ og_description: "Tested 10+ Microsoft Edge TTS Chinese voices: Xiaoxiao, Yunxi, 
           <tr><td>Polyphone Accuracy</td><td>95%+</td><td>~60%</td></tr>
           <tr><td>Style Switching</td><td>Yes (News/Story/Emotive)</td><td>No</td></tr>
           <tr><td>Setup Cost</td><td>Zero Config, Online = Ready</td><td>500MB+ DL, COM Reg, Registry Tweaks</td></tr>
-          <tr><td>Offline Availability</td><td>❌ Needs Net for Synthesis (Export MP3 for Offline)</td><td>✅ Fully Offline</td></tr>
+          <tr><td>Offline Availability</td><td>☁️ Neural synthesis needs net; Windows SAPI fallback offline (sentence-level), cached/exported MP3 offline</td><td>✅ SAPI5 voice packs, fully offline</td></tr>
           <tr><td>Privacy</td><td>Only Synthesis Text to Cloud, Books Local</td><td>Fully Local</td></tr>
         </tbody>
       </table>
 
       <h2>Bottom Line: Stop Settling for Robotic Voices</h2>
-      <p>Microsoft Store → <strong>Ebook Voice Player</strong> → Voice Panel Click → Xiaoxiao/Yunxi/Yunyang/Xiaoyi At Your Fingertips. Novels→Xiaoxiao, News→Yunxi, Stories→Yunyang, Sleep→Xiaoyi. Free Trial Full Features. Don't Like? Uninstall, Zero Residue.</p>
+      <p>Microsoft Store → <strong>Ebook Voice Player</strong> → Voice Panel Click → Xiaoxiao/Yunxi/Yunyang/Xiaoyi At Your Fingertips. Novels→Xiaoxiao, News→Yunxi, Stories→Yunyang, Sleep→Xiaoyi. Free trial available. Don't Like? Uninstall, Zero Residue.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">

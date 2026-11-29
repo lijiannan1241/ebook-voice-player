@@ -42,14 +42,14 @@ og_description: "Researchers/pros tested 4 PDF TTS tools. Fixes: scanned PDF OCR
           <tr><th>Formula/Code Block Handling</th><td>⭐⭐⭐⭐ Code blocks "skip read/only show", formulas read as "formula" placeholder</td><td>⭐ Reads all, formulas garbled, code letter-by-letter</td><td>⭐ Same as Edge</td><td>⭐ Same as Edge</td></tr>
           <tr><th>Chapter/Bookmark/Search Jump</th><td>⭐⭐⭐⭐⭐ PDF bookmarks → chapter panel, full-text search jumps to playback</td><td>⭐ No chapters, search highlights only, no playback jump</td><td>⭐⭐ Bookmarks exist but no voice linkage</td><td>⭐ None</td></tr>
           <tr><th>MP3 Export</th><td>⭐⭐⭐⭐⭐ By chapter/page/full, speed selectable, silence trim, ID3 tags</td><td>❌ Not supported</td><td>❌ Not supported</td><td>❌ Not supported</td></tr>
-          <tr><th>Free Trial / No Ads</th><td>⭐⭐⭐⭐⭐ Full features in trial, one-time purchase, no ads</td><td>⭐⭐⭐⭐⭐ Free but feature-bare</td><td>⭐⭐ Free tier has ads/promos</td><td>⭐⭐⭐⭐⭐ Open source but DIY</td></tr>
+          <tr><th>Free Trial / No Ads</th><td>⭐⭐⭐⭐⭐ Free trial available, one-time purchase, no ads</td><td>⭐⭐⭐⭐⭐ Free but feature-bare</td><td>⭐⭐ Free tier has ads/promos</td><td>⭐⭐⭐⭐⭐ Open source but DIY</td></tr>
         </tbody>
       </table>
 
       <h2>Deep Test: How Ebook Voice Player Handles "Hard" PDFs</h2>
 
       <h3>1. Two-Column Papers: Auto-Merge Reading Order, Footnotes Inline</h3>
-      <p>Import <code>attention_is_all_you_need.pdf</code> (two-col, footnotes everywhere). App detects two-col layout, reflows text "left-col top→bottom, right-col top→bottom". Footnote marker <code>[1]</code> click shows popup; narration can "read footnotes/skip footnotes". Headers/footers/page numbers auto-filtered—no "Page 3" or "arXiv:1706.03762" spoken.</p>
+      <p>Import <code>attention_is_all_you_need.pdf</code>. The app extracts the text layer locally; scientific PDFs with two-column layouts may need pre-processing in Calibre or a reflowed copy. Footnotes are read as part of the text; there is no separate footnote popup or read/skip toggle.</p>
 
       <h3>2. Scanned Textbooks: Honest "Needs OCR" Prompt, No Garbage</h3>
       <p>Drag scanned <code>Intro_to_Algorithms.pdf</code>. 2-sec parse, yellow banner: <strong>"Pure image PDF detected. Use Adobe Acrobat OCR or online OCR first."</strong> Unlike tools that force OCR and spew garbage.</p>
@@ -59,7 +59,7 @@ og_description: "Researchers/pros tested 4 PDF TTS tools. Fixes: scanned PDF OCR
       <p>80-page <code>MSA.pdf</code>. App reads PDF bookmarks/TOC → Chapter tree: <code>Section 1 Definitions → 1.1 Terms → 1.2 Abbreviations</code>. Narration speaks clause numbers (1.1, 1.2, 2.3.1) for cross-ref. Headers "Confidential", footers "Page X" auto-suppressed.</p>
 
       <h3>4. Technical Docs: Code Blocks "Show Don't Speak", CLI Copyable</h3>
-      <p>Kubernetes runbook PDF. Code blocks (YAML, Shell) grey-boxed in view, <strong>auto-skipped in narration</strong>—no <code>kubectl get pods -n kube-system</code> letter-by-letter. Need command explanation? Click "Read Description" above block, hears only natural-language paragraphs.</p>
+      <p>Kubernetes runbook PDF. Code blocks are extracted as plain text and read like any other paragraph; there is no dedicated "skip code blocks" toggle in this version.</p>
 
       <h2>3 High-Frequency Pro Workflows</h2>
 
@@ -74,7 +74,7 @@ og_description: "Researchers/pros tested 4 PDF TTS tools. Fixes: scanned PDF OCR
       <h3>Workflow B: Contract Review → Key Clauses Bookmarked, Notes Exported</h3>
       <ol>
         <li>Import Contract → Chapter tree jumps to "Section 5 Liability", "Section 8 IP"</li>
-        <li>Speed 0.9× per clause, single-sentence loop for precision</li>
+        <li>Speed 0.9× per clause, click any character to replay that sentence</li>
         <li>Bookmark "Needs Revision/Confirm/Risk", Note "5.2 Punitive cap 200%—confirm includes indirect"</li>
         <li>Export Notes → Send to colleague / Archive → Review Opinion Doc in 10 min</li>
       </ol>
@@ -113,7 +113,7 @@ og_description: "Researchers/pros tested 4 PDF TTS tools. Fixes: scanned PDF OCR
       </details>
       <details class="faq-item">
         <summary>Password-protected/Encrypted PDFs?</summary>
-        <div class="faq-answer"><td>Open password = enter to unlock. Permissions password (no copy/print): if only copy blocked, text extraction works; if content stream encrypted, decrypt first.</td></div>
+        <div class="faq-answer"><td>DRM-protected PDFs are rejected with a clear message; the app never removes DRM. For a user-supplied open password or a non-DRM encrypted file, unlock and save a DRM-free copy first. Scanned PDFs need OCR before import.</td></div>
       </details>
 
       <h2>Summary: Turn PDFs into Audio in Three Steps</h2>
@@ -122,7 +122,7 @@ og_description: "Researchers/pros tested 4 PDF TTS tools. Fixes: scanned PDF OCR
         <li><strong>Configure</strong>: Voice Xiaoxiao/Yunxi, Speed 0.9-1.1×, Enable "Skip Code/Footnotes/Headers"</li>
         <li><strong>Produce</strong>: Chapter Export MP3 → Phone Offline; or Bookmark/Note → Export Notes for Docs</li>
       </ol>
-      <p>Microsoft Store search <strong>Ebook Voice Player</strong>, free trial full features. Process this batch of PDFs, then decide to buy—no wasted money.</p>
+      <p>Microsoft Store search <strong>Ebook Voice Player</strong>, a free trial is available. Process this batch of PDFs, then decide to buy—no wasted money.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">

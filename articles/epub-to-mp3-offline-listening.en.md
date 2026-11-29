@@ -43,7 +43,7 @@ og_description: "Detailed tutorial: Convert EPUB to chapter-split MP3 with Ebook
       <ol>
         <li>Open app → File → Open Book → Select .epub</li>
         <li>Right panel auto-shows <strong>chapter list</strong>, verify titles/order</li>
-        <li>If TOC misread (rare), right-click chapter "Rename" or "Merge/Split"</li>
+        <li>If TOC misread (rare), fix the TOC in Calibre and re-import</li>
       </ol>
       <p><strong>Pro tip</strong>: Multi-file EPUB anthologies auto-concatenate by <code>spine</code> order; chapter tree shows full hierarchy.</p>
 
@@ -62,7 +62,7 @@ og_description: "Detailed tutorial: Convert EPUB to chapter-split MP3 with Ebook
             <li>Format: MP3 (universal compatibility)</li>
             <li>Sample rate: 22.05 kHz (speech quality, smaller) or 44.1 kHz (audiophile)</li>
             <li>✅ <strong>Split by Chapter</strong> → One .mp3 per chapter, mobile players auto-detect chapters</li>
-            <li>✅ <strong>Trim Silence</strong> → Removes inter-paragraph pauses, ~15% size reduction</li>
+            <li>✅ <strong>Paragraph pause</strong> → Adjust the gap between paragraphs in Settings</li>
             <li>✅ <strong>Write ID3 Tags</strong> → Title=Chapter, Album=Book, Artwork=Cover</li>
           </ul>
         </li>
@@ -95,7 +95,7 @@ og_description: "Detailed tutorial: Convert EPUB to chapter-split MP3 with Ebook
 
       <h2>Batch Processing: Entire Bookshelf in One Go</h2>
       <ol>
-        <li>App bottom-left "Add Folder" → Select root folder with EPUBs</li>
+        <li>top-bar "Folder" → Select root folder with EPUBs</li>
         <li>Library lists all books. Quick verify each chapter tree.</li>
         <li>Select All (Ctrl+A) → Right-click "Batch Export Audio" → Unified settings</li>
         <li>Suggest: "BookTitle/Chapter.mp3" naming, single output folder, phone scans by folder</li>
@@ -124,7 +124,7 @@ og_description: "Detailed tutorial: Convert EPUB to chapter-split MP3 with Ebook
       <ol>
         <li>Install Ebook Voice Player → Import EPUB → Verify Chapters</li>
         <li>Pick Chinese Voice (Xiaoxiao/Yunxi) → Set Speed → Preview</li>
-        <li>Check "Split by Chapter, Trim Silence, Write ID3" → Export MP3</li>
+        <li>Choose full book / one file per chapter → set destination → export; ID3 chapters and covers are written automatically</li>
         <li>Transfer to Phone → Play with Smart AudioBook Player / Apple Books</li>
       </ol>
       <p>All local, books never uploaded, no ads/watermarks, listen as long as you want. Try tonight, commute listening tomorrow.</p>
@@ -151,7 +151,7 @@ og_description: "Detailed tutorial: Convert EPUB to chapter-split MP3 with Ebook
   "step": [
     { "@type": "HowToStep", "name": "Import Book & Verify Chapters", "text": "Open app → File → Open Book → Select .epub → Verify right-panel chapter list" },
     { "@type": "HowToStep", "name": "Select Voice & Adjust Speed", "text": "Voice panel → Chinese → Xiaoxiao/Yunxi → Speed 0.9-1.2× → Preview 5 sec" },
-    { "@type": "HowToStep", "name": "Export MP3 Settings", "text": "File → Export Audio → Full Book/Chapters → MP3 → Check Split by Chapter, Trim Silence, Write ID3 → Start Export" },
+    { "@type": "HowToStep", "name": "Export MP3 Settings", "text": "Top-bar Export (or Ctrl+E) → Full Book / One File per Chapter → MP3 → choose destination → Start Export; ID3 chapters and covers are written automatically" },
     { "@type": "HowToStep", "name": "Transfer & Play on Mobile", "text": "USB/WeChat/Cloud transfer → Smart AudioBook Player (Android) or Apple Books (iOS) → Scan folder" }
   ],
   "tool": [{ "@type": "HowToTool", "name": "Ebook Voice Player" }],

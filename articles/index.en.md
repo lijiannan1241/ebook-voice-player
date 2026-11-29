@@ -46,7 +46,7 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
           <tr>
             <td>03</td>
             <td><a href="{{ site.baseurl }}/articles/pdf-voice-reader-windows-free-trial.en/"><strong>Best PDF Voice Reader for Windows (Free Trial)</strong><br>Papers, Reports, Contracts Hands-Free</a></td>
-            <td>Scanned PDF OCR? Formula/Code Reading? Long Doc Navigation? Solved.</td>
+            <td>Scanned PDFs need OCR before import; formula/code reading and long-doc navigation covered.</td>
             <td>Researchers, Legal/Biz, Heavy Tech Doc Readers</td>
             <td>≈ 7 Min</td>
           </tr>
@@ -66,8 +66,8 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
           </tr>
           <tr>
             <td>06</td>
-            <td><a href="{{ site.baseurl }}/articles/english-learning-custom-listening-materials.en/"><strong>DIY English Listening Materials</strong><br>Original Books → MP3, Speed Control, Sentence Loop</a></td>
-            <td>Aria/Guy/Jenny/Sonia Voices + 0.7× Intensive/1.3× Extensive/Sentence Loop/Vocab→Anki</td>
+            <td><a href="{{ site.baseurl }}/articles/english-learning-custom-listening-materials.en/"><strong>DIY English Listening Materials</strong><br>Original Books → MP3, Speed Control, Sentence/Word Highlight</a></td>
+            <td>Aria/Guy/Jenny/Sonia Voices + 0.7× Intensive/1.3× Extensive/Sentence + Word Highlight/Vocab→Anki</td>
             <td>IELTS/TOEFL/GRE Prep, Extensive/Intensive, Shadowing</td>
             <td>≈ 8 Min</td>
           </tr>
@@ -88,7 +88,7 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
           <tr>
             <td>09</td>
             <td><a href="{{ site.baseurl }}/articles/sleep-timer-audiobook-assistant.en/"><strong>Sleep Timer Audiobook App</strong><br>Auto-Stop + Progress Save + Resume Next Morning</a></td>
-            <td>Timer (Time/Chapters/Bookmark), Fade-Out, Precise Progress, Auto-Resume. Cross-Device Sync.</td>
+            <td>Timer (minutes only, 30s fade-out), precise progress and resume on this PC; export MP3 for phone listening.</td>
             <td>Insomniacs, Bedtime Listeners, Sleep Ritual Builders</td>
             <td>≈ 6 Min</td>
           </tr>
@@ -104,7 +104,7 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
 
       <h2>🎯 Quick Start: Three Steps to Core Flow</h2>
       <ol>
-        <li><strong>Install</strong>: Microsoft Store Search <strong>Ebook Voice Player</strong> or <a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener">Direct Link</a> → Free Trial Full Features</li>
+        <li><strong>Install</strong>: Microsoft Store Search <strong>Ebook Voice Player</strong> or <a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener">Direct Link</a> → Free Trial Available</li>
         <li><strong>Import</strong>: Drag EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP In, or "Add Folder" Batch Library Build</li>
         <li><strong>Listen/Export</strong>: Pick Voice (CN Xiaoxiao/Yunxi/Yunyang/Xiaoyi, EN Aria/Guy/Jenny) → Set Speed → Play / Export MP3 → Phone</li>
       </ol>
@@ -136,7 +136,7 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
         <summary>🚌 Commuter Preset (Click to Expand)</summary>
         <div class="faq-answer">
           <ul>
-            <li>PC: Batch Export MP3 → 22kHz/Mono/128kbps → Split Chapter/Trim Silence/Write ID3</li>
+            <li>PC: Export MP3 → one file per chapter (tracks mode) → paragraph pause adjustable in Settings → ID3 chapters/covers written automatically</li>
             <li>Voice: Xiaoxiao (CN) / Aria (EN) → Speed 1.1×</li>
             <li>Phone: Smart AudioBook Player (Android) / Apple Books (iOS)</li>
             <li>Settings: Speed 1.5×, Skip Silence, EQ "Voice Boost", BT Mapping (Single=Play/Pause, Double=Next, Triple=Prev)</li>
@@ -149,8 +149,8 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
         <summary>🇬🇧 English Learner Preset</summary>
         <div class="faq-answer">
           <ul>
-            <li>Three-Mode Rotation: Extensive 1.2×(Aria) → Intensive 0.7× Sentence Loop(Aria) → Shadowing 0.9× Paragraph Loop(Jenny)</li>
-            <li>Vocab Flow: Lost → Sentence Loop → Dictate → Note → Export MD/JSON → Script → Anki Cards</li>
+            <li>Three-Mode Rotation: Extensive 1.2×(Aria) → Intensive 0.7× click-to-read(Aria) → Shadowing 0.9×(Jenny)</li>
+            <li>Vocab Flow: Lost → click the sentence to replay → Dictate → Note → Export MD/JSON → Script → Anki Cards</li>
             <li>Graded List: A2 <code>Charlotte's Web</code> → B1 <code>Animal Farm</code> → B2 <code>Sapiens</code> → C1 <code>Thinking Fast & Slow</code></li>
             <li>Exam-Specific: Past Papers → Davis/Ryan News Voice 1.0× → Mock/Intensive/Shadow All-in-One</li>
           </ul>
@@ -173,7 +173,7 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
         <summary>💼 Office Worker Preset</summary>
         <div class="faq-answer">
           <ul>
-            <li>Contract Review: Yunxi 1.1× Scan → Key Clauses 0.9× Sentence Loop → Bookmark "Revise/Confirm/Risk" → Export Notes to Colleague</li>
+            <li>Contract Review: Yunxi 1.1× Scan → Key Clauses 0.9× click-to-read → Bookmark "Revise/Confirm/Risk" → Export Notes to Colleague</li>
             <li>Report Speed-Read: Batch Import Tag "Focus" → Batch Export MP3 1.3× → Commute Listen → Bookmarks/Notes Back at Desk Export</li>
             <li>Tech Proposal: Yunhao 1.0× + Skip Code Blocks → Pre-Meeting 1.5× Full Pass → Meeting Chapter Jump to Disputes</li>
             <li>Meeting Minutes: Xiaoyi 1.1× + Speaker Prefix Preserved → Mark "Decisions/Action Items/Risks/Quotes" → Export Structured Minutes</li>
@@ -202,7 +202,7 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
             <li>Need Audio: Temp Online Synthesize → Offline Cache Reuse → Or Batch Export MP3 Fully Offline</li>
             <li>Firewall: Allow Only <code>*.azure.com</code> <code>*.microsoft.com</code> Outbound, Block Rest</li>
             <li>Packet Capture: Wireshark Only Sees TTS Requests. Zero Telemetry/Stats/Ads/Sync Traffic.</li>
-            <li>Uninstall Clean: Delete <code>%APPDATA%\EbookVoicePlayer</code>. No Registry Residue.</li>
+            <li>Uninstall Clean: Delete <code>%LOCALAPPDATA%\EbookVoice</code>. No Registry Residue.</li>
           </ul>
         </div>
       </details>
@@ -211,11 +211,11 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
 
       <details class="faq-item">
         <summary>Q: Are All Features in These 10 Articles Available in Free Trial?</summary>
-        <div class="faq-answer"><p>Yes. Microsoft Store Free Trial Unlocks Everything (MP3 Export, Batch, Sleep Timer, Bookmarks/Notes, All Voices). Only Caps Total Narration Time. Purchase Removes Cap, Supports Family Sharing.</p></div>
+        <div class="faq-answer"><p>A free trial is available in the Microsoft Store and the app is a one-time purchase with no subscription. Reading, bookmarks/notes, sleep timer and MP3 export are core in-app features; check the Store listing for current trial terms.</p></div>
       </details>
       <details class="faq-item">
         <summary>Q: Are "MP3 Export", "Batch Export", "Sleep Timer" Paid Features?</summary>
-        <div class="faq-answer"><p>All Core Free Features. Trial Allows Unlimited Export, Batch, Sleep Timer. Purchase Only Removes "Cumulative Narration Time" Cap.</p></div>
+        <div class="faq-answer"><p>These are core in-app features: MP3 export, batch conversion and the sleep timer are available in the app. Exact trial conditions are described on the Microsoft Store product page.</p></div>
       </details>
       <details class="faq-item">
         <summary>Q: Mac / Linux / Android / iOS Versions?</summary>
@@ -245,7 +245,7 @@ Tip: Star <a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noo
 
       <h2>🔗 Related Resources Hub</h2>
       <ul>
-        <li><a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener"><strong>📥 Microsoft Store Download</strong></a> (Free Trial, One-Time Purchase, Family Sharing)</li>
+        <li><a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener"><strong>📥 Microsoft Store Download</strong></a> (Free Trial, One-Time Purchase)</li>
         <li><a href="{{ site.baseurl }}/support/" rel="noopener"><strong>📖 Official Support Docs</strong></a> (System Reqs/Troubleshooting/Contact/Privacy Policy)</li>
         <li><a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noopener"><strong>🐙 GitHub Repository</strong></a> (Source/Issues/Feature Requests/Release Watch)</li>
         <li><a href="{{ site.baseurl }}/llms.txt" rel="noopener"><strong>🤖 llms.txt</strong></a> (AI-Assistant Friendly Summary: Key Facts/Page Index/Product Positioning)</li>
@@ -287,7 +287,7 @@ Tip: Star <a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noo
     {"@type": "ListItem", "position": 3, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/pdf-voice-reader-windows-free-trial.en/", "name": "Best PDF Voice Reader for Windows (Free Trial): Research Papers, Reports, Contracts—Listen, Don't Strain"}},
     {"@type": "ListItem", "position": 4, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/chinese-neural-voices-tts-comparison.en/", "name": "Best Chinese Neural TTS Voices for Ebook Reading: 10+ Voices Tested (Xiaoxiao, Yunxi, Yunyang, Xiaoyi...)"}},
     {"@type": "ListItem", "position": 5, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/commute-audiobook-windows-mobile-sync.en/", "name": "Commute Audiobook Setup: Windows Library → MP3 Export → Phone Offline Playback"}},
-    {"@type": "ListItem", "position": 6, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/english-learning-custom-listening-materials.en/", "name": "DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Sentence Loop"}},
+    {"@type": "ListItem", "position": 6, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/english-learning-custom-listening-materials.en/", "name": "DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Highlight"}},
     {"@type": "ListItem", "position": 7, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/low-vision-elderly-reading-assistant.en/", "name": "Best Reading Aid for Low Vision & Elderly: Large Font + Voice Sync on Windows"}},
     {"@type": "ListItem", "position": 8, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/docx-voice-reader-office-efficiency.en/", "name": "DOCX Voice Reader for Office: Contracts, Reports, Proposals Hands-Free, 3× Efficiency"}},
     {"@type": "ListItem", "position": 9, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/sleep-timer-audiobook-assistant.en/", "name": "Sleep Timer Audiobook App: Auto-Stop + Progress Save + Resume Next Morning"}},

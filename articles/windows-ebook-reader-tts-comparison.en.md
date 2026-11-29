@@ -60,7 +60,7 @@ og_description: "Tested 4 Windows TTS readers on voice quality, format support, 
 
       <h3>3. "Read, Find, Take" Trilogy</h3>
       <ul>
-        <li><strong>Read</strong>: Paragraph-level highlight follows speech. Speed 0.5–3.0×, line spacing/font size independent of narration.</li>
+        <li><strong>Read</strong>: Sentence fill + word outline highlighting follows speech. Speed 0.5–3.0×, line spacing/font size independent of narration.</li>
         <li><strong>Find</strong>: Full-text search jumps to paragraph ready to play. Bookmarks, notes, progress auto-save, resume next session.</li>
         <li><strong>Take</strong>: One-click export full book or selected chapters to MP3. Commute offline, no data, no signal anxiety.</li>
       </ul>
@@ -94,11 +94,11 @@ og_description: "Tested 4 Windows TTS readers on voice quality, format support, 
       <h2>Quick FAQ</h2>
       <details class="faq-item">
         <summary>Q: What limits does the free trial have?</summary>
-        <div class="faq-answer"><p>Trial unlocks all features (including MP3 export), only caps total narration time. One-time purchase removes cap, supports family sharing via Microsoft Store.</p></div>
+        <div class="faq-answer"><p>A free trial is available in the Microsoft Store and the app is a one-time purchase with no subscription. MP3 export, bookmarks/notes and the sleep timer are core in-app features; see the Store listing for current trial terms.</p></div>
       </details>
       <details class="faq-item">
         <summary>Q: Can I use offline voice packs (Microsoft Speech Platform)?</summary>
-        <div class="faq-answer"><p>No. This app binds to Microsoft Edge online neural TTS—quality far exceeds local SAPI5 packs but requires internet. For pure offline, use Balabolka with offline voice packs.</p></div>
+        <div class="faq-answer"><p>New narration uses online Edge neural voices and needs a connection, but the app falls back to Windows SAPI when offline (sentence-level highlighting only); cached audio and exported MP3 files play offline. For high-quality local voices, Balabolka with voice packs is an alternative.</p></div>
       </details>
       <details class="faq-item">
         <summary>Q: Who owns exported MP3 copyright? Commercial use?</summary>

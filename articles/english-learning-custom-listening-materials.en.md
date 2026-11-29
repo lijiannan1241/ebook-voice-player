@@ -1,17 +1,17 @@
 ---
 layout: default
-title: "DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Sentence Loop"
-description: "English learners tested: Ebook Voice Player turns original English ebooks (Sapiens, Atomic Habits, Harry Potter) into adjustable-speed MP3. Aria/Guy/Jenny/Sonia voices, 0.5-3.0× speed, paragraph highlight follow, sentence loop, vocab annotation → Anki. IELTS/TOEFL/GRE self-made curriculum."
+title: "DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Highlight"
+description: "English learners tested: Ebook Voice Player turns original English ebooks (Sapiens, Atomic Habits, Harry Potter) into adjustable-speed MP3. Aria/Guy/Jenny/Sonia voices, 0.5-3.0× speed, sentence + word highlighting, click-to-replay, vocab annotation → Anki. IELTS/TOEFL/GRE self-made curriculum."
 lang: en
 hreflang_zh: "/articles/english-learning-custom-listening-materials/"
-og_title: "DIY English Listening: Original Books → MP3, Speed Control, Sentence Loop"
+og_title: "DIY English Listening: Original Books → MP3, Speed Control, Sentence/Word Highlight"
 og_description: "Stop buying mismatched listening materials. Convert your favorite English originals to MP3: Aria/Guy/Jenny voices, 0.7× intensive/1.3× extensive/sentence loop/vocab→Anki. IELTS/TOEFL/GRE self-made curriculum."
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> English Learning Practice</p>
-    <h1>DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Sentence Loop</h1>
+    <h1>DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Highlight</h1>
     <p>Market listening materials: too easy, too hard, or boring topics. Convert YOUR favorite English originals (Sapiens, Atomic Habits, Harry Potter) to MP3. Speed at will, difficult sentences loop, vocab annotated → Anki. IELTS/TOEFL/GRE prep, extensive/intensive listening, shadowing—all in one tool.</p>
     <p><strong>v1.8.0 note:</strong> Voice Studio's multilingual-learning scenario supports <code>[en]</code> / <code>[zh]</code> line prefixes to bind separate voices to bilingual lines. Export merged, per-sentence or per-language tracks with SRT/LRC for easier shadowing.</p>
   </div>
@@ -58,21 +58,21 @@ og_description: "Stop buying mismatched listening materials. Convert your favori
         <li>Goal: Build Language Sense, Accumulate Vocab in Context, Train Listening Stamina</li>
       </ol>
 
-      <h3>Mode B: Intensive / Sentence-by-Sentence (Speed 0.6-0.8× + Sentence Loop)</h3>
+      <h3>Mode B: Intensive / Sentence-by-Sentence (Speed 0.6-0.8× + Sentence Highlight)</h3>
       <ol>
         <li>Voice: Aria / Jenny (Clearest)</li>
         <li>Speed: 0.7× (Slow Enough to Catch Linking, Reduction, Elision)</li>
-        <li>Workflow: Paragraph Highlight Follow → Unclear Sentence → "Sentence Loop" (Right-Click/Shortcut) → Dictation/Shadowing</li>
-        <li>Vocab: Select Unknown → Right-Click "Lookup/Note" → Export Notes with Context → Import Anki/Notion</li>
+        <li>Workflow: sentence fill + word outline → unclear sentence → click that character to replay → dictation/shadowing</li>
+        <li>Vocab: select the paragraph → right-click "Add Note" → export notes with context → import Anki/Notion</li>
         <li>Goal: Conquer Linking/Reduction, Grammar Structures, Vocab in Context, Pronunciation Mimicry</li>
       </ol>
 
-      <h3>Mode C: Shadowing / Echo Reading (Speed 0.9-1.0× + Paragraph Loop)</h3>
+      <h3>Mode C: Shadowing / Echo Reading (Speed 0.9-1.0× + Click-to-Continue)</h3>
       <ol>
         <li>Voice: Jenny / Jane (Natural, Warm, Emotive)</li>
         <li>Speed: 0.9× (Leaves Window to Speak Along)</li>
         <li>Workflow: Play Sentence → Pause → Repeat/Shadow → Compare Recording (Phone Voice Memo)</li>
-        <li>Advanced: Enable "Paragraph Loop", Same Passage 3-5× Until Fluent</li>
+        <li>Advanced: click any character in the passage to replay it 3-5× until fluent</li>
         <li>Goal: Fluency, Prosody Feel, Muscle Memory, Speaking Output</li>
       </ol>
 
@@ -93,15 +93,15 @@ og_description: "Stop buying mismatched listening materials. Convert your favori
 
       <h3>3. Intensive Settings & Single-Chapter Export (10 Min)</h3>
       <ol>
-        <li>Select Target Chapter → Right-Click "Export Audio" → Current Chapter Only</li>
-        <li>Voice: Aria, Speed: 0.7×, ✅ Trim Silence, ✅ Write ID3</li>
+        <li>Select target chapter → top-bar Export (or Ctrl+E) → choose "Selected chapter"</li>
+        <li>Voice: Aria, speed 0.7×; paragraph pause adjustable in Settings; ID3 chapters/covers written automatically</li>
         <li>Export → Get <code>Chapter_03.mp3</code> (~15-25 Min)</li>
       </ol>
 
       <h3>4. Intensive Session + Vocab Mining (15 Min)</h3>
       <ol>
         <li>Phone/PC Play MP3, Sync Read Original EPUB (App Paragraph Highlight)</li>
-        <li>Lost → Sentence Loop → Dictate → Cross-Ref Original → Mark Vocab</li>
+        <li>Lost → click the sentence to replay → dictate → cross-ref original → mark vocab</li>
         <li>App Notes: Select Vocab Sentence → Right-Click "Add Note" → Input: <code>Vocab: ubiquitous /juːˈbɪkwɪtəs/ Ubiquitous | Context: Technology has become ubiquitous in modern life.</code></li>
         <li>Chapter Done → File → Export Notes → Markdown/JSON → Script → Anki Cards (Front: Context+Audio Link, Back: Def+Example)</li>
       </ol>
@@ -126,7 +126,7 @@ og_description: "Stop buying mismatched listening materials. Convert your favori
         <li>Collect Past Paper Texts (Cambridge IELTS / Official Guide / Web) → Save as TXT/EPUB</li>
         <li>Voice: <strong>Davis (US News)</strong> or <strong>Ryan (UK News)</strong>, Speed 1.0× (Standard Exam Pace)</li>
         <li>Export MP3 → Phone Mock Test / Intensive / Shadowing</li>
-        <li>Advantage: Unlimited Reuse, Speed Micro-Adjust, Paragraph Loop, Vocab Annotation, Zero Cost</li>
+        <li>Advantage: unlimited reuse, speed micro-adjust, click-to-replay, vocab annotation, zero cost</li>
       </ol>
 
       <h2>Quick FAQ</h2>
@@ -136,11 +136,11 @@ og_description: "Stop buying mismatched listening materials. Convert your favori
       </details>
       <details class="faq-item">
         <summary>Dialogue-Heavy Novels (Harry Potter) — How to Distinguish Characters?</summary>
-        <div class="faq-answer"><p>Single Voice Can't Voice-Act. Workaround: Export MP3 → Au/Audacity Pitch-Shift Different Characters (+3/-3 Semitones), or Accept Single Narrator + Rely on Quote Marks in Text.</p></div>
+        <div class="faq-answer"><p>Whole-book reading uses one voice. For character dialogue, Voice Studio (Ctrl+6) has a game-dubbing scenario that binds voices to characters and exports per-role MP3/WAV. External pitch-shifting in Audacity is still an option.</p></div>
       </details>
       <details class="faq-item">
         <summary>Can I Export "Bilingual Alternating" Audio (CN/EN Alternating)?</summary>
-        <div class="faq-answer"><p>Not Directly Supported. Workaround: Prepare Bilingual EPUB (Side-by-Side) → Export with Mixed Voices (CN Segments Xiaoxiao, EN Segments Aria) → Requires Manual Language Markers in Text, Tedious. Better: Export CN/EN Separate → Two Playlists for Comparison.</p></div>
+        <div class="faq-answer"><p>Whole-book reading does not auto-switch voices by language, but Voice Studio's multilingual-learning scenario supports <code>[zh]</code> / <code>[en]</code> line prefixes to bind different voices and export merged, per-sentence or per-language MP3/WAV with SRT/LRC subtitles.</p></div>
       </details>
       <details class="faq-item">
         <summary>Can Exported MP3 Go Straight into Anki as Listening Cards?</summary>
@@ -151,11 +151,11 @@ og_description: "Stop buying mismatched listening materials. Convert your favori
       <ol>
         <li>Buy Favorite English Original (Kindle/Physical+OCR/Legal Ebook)</li>
         <li>Install Ebook Voice Player → Import → Pick Aria/Guy/Jenny/Sonia</li>
-        <li>Three-Mode Rotation: Extensive 1.2×, Intensive 0.7× Sentence Loop, Shadowing 0.9× Paragraph Loop</li>
+        <li>Three-Mode Rotation: Extensive 1.2×, Intensive 0.7× click-to-replay, Shadowing 0.9× click-to-continue</li>
         <li>Vocab → Notes → Export Anki → Spaced Repetition</li>
         <li>Stick 3 Months → Listening/Vocab/Sense/Speaking All Rise</li>
       </ol>
-      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, Free Trial Full Features. Tonight Import That English Original You've Been Meaning to Read. Tomorrow Commute Starts Intensive.</p>
+      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, Free trial available. Tonight Import That English Original You've Been Meaning to Read. Tomorrow Commute Starts Intensive.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">
@@ -174,7 +174,7 @@ og_description: "Stop buying mismatched listening materials. Convert your favori
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Sentence Loop",
+  "headline": "DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Highlight",
   "description": "English learners tested: Convert English originals to adjustable-speed MP3. Aria/Guy/Jenny voices, 0.5-3.0×, paragraph highlight, sentence loop, vocab annotation → Anki.",
   "datePublished": "2026-10-27",
   "author": { "@type": "Person", "name": "Ebook Voice Player Team" },

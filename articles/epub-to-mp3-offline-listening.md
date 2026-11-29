@@ -43,7 +43,7 @@ og_description: "详细图文教程：用Ebook Voice Player把EPUB按章节导�
       <ol>
         <li>打开软件 → 左上角“文件” → “打开书籍” → 选中 .epub 文件</li>
         <li>右侧面板自动弹出<strong>章节列表</strong>，核对章节标题、顺序是否正确</li>
-        <li>若目录识别有误（极少见），可右键章节“重命名”或“合并/拆分”</li>
+        <li>若目录识别有误（极少见），可先用 Calibre 修正 EPUB 目录后重新导入；应用内不提供章节重命名/合并/拆分</li>
       </ol>
       <p><strong>小技巧</strong>：EPUB若是多文件合集（如文集），软件会按<code>spine</code>顺序自动串联，章节树会显示完整层级。</p>
 
@@ -62,13 +62,13 @@ og_description: "详细图文教程：用Ebook Voice Player把EPUB按章节导�
             <li>格式：MP3（通用兼容性最好）</li>
             <li>采样率：22.05 kHz（语音足够，文件小）或 44.1 kHz（追求音质）</li>
             <li>✅ 勾选“按章节拆分文件” → 每章一个 .mp3，手机播放器自动识别章节</li>
-            <li>✅ 勾选“裁剪静音” → 去除段落间长停顿，压缩体积约 15%</li>
+            <li>✅ 段落停顿：在设置中调整段落之间的间隔（不提供“裁剪静音”开关）</li>
             <li>✅ 勾选“写入 ID3 标签” → 标题=章节名，专辑=书名，画面=封面图</li>
           </ul>
         </li>
         <li>选保存文件夹 → “开始导出” → 进度条跑完即可</li>
       </ol>
-      <p><strong>实测数据</strong>：30万字小说，按章导出约 45 个 MP3，总耗时 8 分钟（含网络合成），总体积约 420 MB（22kHz），手机存得下。</p>
+      <p><strong>实测数据</strong>：30万字小说，按章导出约 45 个 MP3，总耗时约 8 分钟（含网络合成），实际体积随语音与码率变化，建议先导一章估算。</p>
 
       <h3>第4步：传手机，选播放器</h3>
       <p><strong>传输方式</strong>：数据线拷入 Music 文件夹 / 微信文件传输助手 / Telegram Saved Messages / 网盘同步盘。</p>
@@ -95,9 +95,9 @@ og_description: "详细图文教程：用Ebook Voice Player把EPUB按章节导�
 
       <h2>批量处理：一次搞定整个书架</h2>
       <ol>
-        <li>软件左下角“添加文件夹” → 选中存 EPUB 的根目录</li>
+        <li>软件顶栏「文件夹」 → 选中存 EPUB 的根目录</li>
         <li>书库列表出现所有书籍，逐本确认章节无误</li>
-        <li>全选（Ctrl+A） → 右键“批量导出音频” → 统一设置输出参数</li>
+        <li>在书架选中要处理的书 → 点击顶栏「导出」按钮（或 Ctrl+E）→ 选择整本/按章/选中段落 → 设置输出目录</li>
         <li>建议：按“书名/章节.mp3”命名规则，输出到统一文件夹，手机端按文件夹分类</li>
       </ol>
       <p>实测：20 本小说（共 600 万字）批量导出约 35 分钟，全程无需守着。</p>
@@ -124,7 +124,7 @@ og_description: "详细图文教程：用Ebook Voice Player把EPUB按章节导�
       <ol>
         <li>装 Ebook Voice Player → 导入 EPUB → 确认章节</li>
         <li>选中文语音（晓晓/云希） → 调语速 → 试听</li>
-        <li>勾选“按章拆分、裁剪静音、写ID3” → 导出 MP3</li>
+        <li>选择「按章分轨」→ 选输出目录 → 导出 MP3；ID3 章节与封面自动写入</li>
         <li>传手机 → 用 Smart AudioBook Player / Apple Books 听</li>
       </ol>
       <p>全程本地操作，书籍不上传，无广告无水印，想听多久听多久。今晚下班回家试一次，明早通勤就能听上了。</p>
@@ -149,9 +149,9 @@ og_description: "详细图文教程：用Ebook Voice Player把EPUB按章节导�
   "name": "如何把EPUB转成MP3在手机听",
   "description": "手把手教你用Ebook Voice Player把EPUB电子书转成MP3：章节拆分、语速调节、静音裁剪、手机传输全流程。",
   "step": [
-    { "@type": "HowToStep", "name": "导入书籍并确认章节", "text": "打开软件 → 文件 → 打开书籍 → 选中 .epub → 核对右侧章节列表" },
+    { "@type": "HowToStep", "name": "导入书籍并确认章节", "text": "打开软件 → 顶栏「导入」 → 选中 .epub → 核对右侧章节列表" },
     { "@type": "HowToStep", "name": "选择语音并调整语速", "text": "右侧语音面板选中文 → 推荐晓晓/云希 → 语速 0.9-1.2× → 试听确认" },
-    { "@type": "HowToStep", "name": "导出 MP3 设置", "text": "文件 → 导出音频 → 全书/选中章节 → MP3格式 → 勾选按章拆分、裁剪静音、写ID3 → 开始导出" },
+    { "@type": "HowToStep", "name": "导出 MP3 设置", "text": "顶栏「导出」（或 Ctrl+E）→ 全书/按章/选中段落 → 单文件或按章分轨 → 选输出目录 → 开始导出；ID3 章节与封面自动写入" },
     { "@type": "HowToStep", "name": "传输到手机播放", "text": "数据线/微信/网盘传输 → 推荐 Smart AudioBook Player (Android) 或 Apple Books (iOS) 播放" }
   ],
   "tool": [{ "@type": "HowToTool", "name": "Ebook Voice Player" }],

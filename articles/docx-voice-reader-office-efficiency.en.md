@@ -38,7 +38,7 @@ og_description: "Word Docs → Instant Audiobook: Keeps Headings/Tables/Code/Com
         </thead>
         <tbody>
           <tr><td>Headings 1-6</td><td>Flat Readthrough</td><td>✅ Chapter Tree, Right Panel Jump</td><td>Click "3.2.1 Tech Specs" → Instant</td></tr>
-          <tr><td>Body Paragraphs</td><td>Sequential</td><td>✅ Paragraph Highlight Follow, Speed Adjustable</td><td>Sync Read + Listen</td></tr>
+          <tr><td>Body Paragraphs</td><td>Sequential</td><td>✅ Sentence fill + word outline highlight, speed adjustable</td><td>Click any character to start there</td></tr>
           <tr><td>Tables</td><td>Cell-by-Cell Chaos</td><td>✅ Smart Linear: "Row 1: Project A, Budget 1M, Owner John"</td><td>Option: "Skip Tables / Headers Only"</td></tr>
           <tr><td>Code Blocks / Code Font</td><td>Letter-by-Letter</td><td>✅ Grey-Box Display, Default "Skip Code", Optional "Read Code"</td><td>Tech Proposals/Config Docs Savior</td></tr>
           <tr><td>Comments / Revisions</td><td>All Read, Disrupts Flow</td><td>✅ Sidebar Display, Option "Read Comments / Skip"</td><td>Contract Review/Co-Edit Essential</td></tr>
@@ -52,14 +52,14 @@ og_description: "Word Docs → Instant Audiobook: Keeps Headings/Tables/Code/Com
       <ul>
         <li><strong>Chapter Tree</strong>: Right Panel Full Heading Hierarchy, Click "Section 8 IP" → Instant Locate + Play</li>
         <li><strong>Bookmarks</strong>: Hear Key Clause (e.g., "5.2 Punitive Cap 200%") → `Ctrl+B` Bookmark → Auto Position+Timestamp</li>
-        <li><strong>Notes</strong>: Select Paragraph → `Ctrl+Shift+N` Note (e.g., "Confirm 5.2 Cap Includes Indirect Damages")</li>
+        <li><strong>Notes</strong>: select a paragraph → right-click "Add Note" (e.g., "Confirm 5.2 Cap Includes Indirect Damages")</li>
         <li><strong>Export Notes</strong>: File → Export Notes → Markdown/JSON → Send Colleague / Paste Notion/Confluence</li>
       </ul>
 
       <h3>3. MP3 Export: Doc → Podcast, Commute/Run/Chores All "Process" Docs</h3>
       <ol>
         <li>Select Key Chapters (e.g., Contract Core Sections 3-8)</li>
-        <li>Export Audio → MP3, Speed 1.2×, Voice Xiaoxiao/Yunxi, ✅ Split by Chapter, ✅ Trim Silence, ✅ Write ID3</li>
+        <li>Top-bar Export (or Ctrl+E) → MP3, speed 1.2×, voice Xiaoxiao/Yunxi → one file per chapter; ID3 chapters/covers written automatically</li>
         <li>Phone Smart AudioBook Player Import → 1.5× Speed → 80-Page Contract in 30 Min</li>
       </ol>
 
@@ -71,7 +71,7 @@ og_description: "Word Docs → Instant Audiobook: Keeps Headings/Tables/Code/Com
       <ol>
         <li>Drag DOCX → Chapter Tree Auto: <code>Section 1 Definitions → 1.1 Terms → 1.2 Abbrevs</code>...</li>
         <li>Voice: Yunxi (News, Crisp, Fast), Speed 1.1×</li>
-        <li>Key Clauses (Liability, IP, Confidentiality, Dispute) Intensive: Speed 0.9×, Sentence Loop</li>
+        <li>Key Clauses (Liability, IP, Confidentiality, Dispute) Intensive: speed 0.9×, click the sentence to replay</li>
         <li>Bookmark "Revise/Confirm/Risk", Note Revision Suggestions</li>
         <li>Export Notes → Send Counterparty / Archive → Review Opinion Doc in 10 Min</li>
       </ol>
@@ -141,7 +141,7 @@ og_description: "Word Docs → Instant Audiobook: Keeps Headings/Tables/Code/Com
       </details>
       <details class="faq-item">
         <summary>Can I Listen to ONLY "Revisions/Comments"?</summary>
-        <div class="faq-answer"><p>Yes. Sidebar "Comments/Revisions" Panel Lists All. Click Any → Jumps to Location → Right-Click "Read This Comment" / "Read Revision". Perfect for Reviewing Only Counterparty Changes.</p></div>
+        <div class="faq-answer"><p>Not as a separate track. The DOCX parser extracts document text (including table text) as readable paragraphs; comments and revisions are not read separately. Prepare a clean draft in Word first if you only want specific text.</p></div>
       </details>
       <details class="faq-item">
         <summary>Can Exported MP3 Auto-Generate "Doc TOC Timestamps"?</summary>
@@ -160,7 +160,7 @@ og_description: "Word Docs → Instant Audiobook: Keeps Headings/Tables/Code/Com
         <li>Full Doc: Batch Export MP3 → Phone Offline → 1.5× Speed Commute Done</li>
         <li>Friday Batch Next Week's Docs → Monday AM Commute Already Listening</li>
       </ol>
-      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, Free Trial Full Features. That 80-Page Contract/Report/Proposal You Got This Week — Drag In Tonight, Tomorrow Commute Listened.</p>
+      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, Free trial available. That 80-Page Contract/Report/Proposal You Got This Week — Drag In Tonight, Tomorrow Commute Listened.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">

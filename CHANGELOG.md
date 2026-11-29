@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ### Documentation
 - Added `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CITATION.cff` to improve repository discoverability and trust signals.
+- Audited every published page against application v1.8.0 and corrected unsupported feature claims across both guide libraries: sleep-timer triggers (minutes only, 30-second fade), offline SAPI fallback, data location (`%LOCALAPPDATA%\EbookVoice`), export entry points, subtitle/chapter controls, trial wording, and format-family grouping. Canonical, hreflang, Open Graph, Twitter Card and JSON-LD mechanisms are unchanged.
 
 ## [1.8.0] - 2026-11-29
 

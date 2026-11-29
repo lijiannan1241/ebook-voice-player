@@ -1,18 +1,18 @@
 ---
 layout: default
 title: "Sleep Timer Audiobook App: Auto-Stop + Progress Save + Resume Next Morning"
-description: "Insomniacs/bedtime listeners tested: Ebook Voice Player built-in Sleep Timer (5-120 min / Chapter Count / Bookmark Position), Fade-Out Stop, Precise Progress Memory, Auto-Resume. Pair with 0.7× Slow Xiaoyi/Xiaoqi Voices, Eye-Care Mode, MP3 Export to Phone/Feature Phone. Perfect Sleep Ritual."
+description: "Insomniacs/bedtime listeners tested: Ebook Voice Player built-in Sleep Timer (by minutes), 30-second fade-out stop, precise progress memory and automatic resume. Pair with 0.7× Slow Xiaoyi/Xiaoqi Voices, Eye-Care Mode, MP3 Export to Phone/Feature Phone. Perfect Sleep Ritual."
 lang: en
 hreflang_zh: "/articles/sleep-timer-audiobook-assistant/"
 og_title: "Sleep Timer Audiobook: Auto-Stop, Progress Save, Resume Next Morning"
-og_description: "Insomniacs tested: Sleep Timer (Time/Chapters/Bookmark), Fade-Out, Precise Progress, Auto-Resume. 0.7× Slow Xiaoyi/Xiaoqi, Eye-Care Mode, MP3 Export. Perfect Sleep Ritual. Free Trial, No Ads."
+og_description: "Insomniacs tested: Sleep Timer (minutes only, 30s fade-out), precise progress, auto-resume. 0.7× Slow Xiaoyi/Xiaoqi, Eye-Care Mode, MP3 Export. Perfect Sleep Ritual. Free Trial, No Ads."
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Sleep Listening Tested</p>
     <h1>Sleep Timer Audiobook App: Auto-Stop + Progress Save + Resume Next Morning</h1>
-    <p>Fall asleep listening, wake up clueless where you stopped? Ebook Voice Player: Sleep Timer (Time/Chapters/Bookmark), Fade-Out Stop, Precise Progress Memory, Auto-Resume. Pair 0.7× Slow Xiaoyi/Xiaoqi, Eye-Care Mode, MP3 Export to Phone/Feature Phone. Insomniacs/Bedtime Listeners' Perfect Sleep Ritual.</p>
+    <p>Fall asleep listening, wake up clueless where you stopped? Ebook Voice Player: Sleep Timer by minutes, 30-second fade-out, precise progress memory and automatic resume. Pair 0.7× Slow Xiaoyi/Xiaoqi, Eye-Care Mode, MP3 Export to Phone/Feature Phone. Insomniacs/Bedtime Listeners' Perfect Sleep Ritual.</p>
   </div>
 </section>
 
@@ -27,10 +27,10 @@ og_description: "Insomniacs tested: Sleep Timer (Time/Chapters/Bookmark), Fade-O
       </ul>
       <p>Ebook Voice Player Sleep Timer Built for "Listen to Sleep":</p>
       <ol>
-        <li><strong>Three Stop Conditions</strong>: ⏱ Minutes (5-120) / 📖 Chapters (1-10) / 🔖 Bookmark (Stop at This Bookmark)</li>
+        <li><strong>Stop Condition</strong>: ⏱ minutes only (e.g. 30 or 45). This version has no chapter-count or bookmark-position timer.</li>
         <li><strong>Fade-Out</strong>: Last 30 Sec Volume Linear Fade to 0. No Jolt, No Wake.</li>
-        <li><strong>Precise Progress Memory</strong>: Stop Instant Saves "Book+Chapter+Paragraph+Char Offset". Wake Up → Open App/Phone MP3 → Second-Level Resume.</li>
-        <li><strong>Cross-Device Sync</strong>: PC Set Timer → Export MP3 → Phone Player Sync Progress (Smart AudioBook Player Supported).</li>
+        <li><strong>Precise Progress Memory</strong>: the stop saves the book and paragraph position; five-level anchors restore the exact paragraph and second on reopen.</li>
+        <li><strong>Offline Takeaway</strong>: export chapter MP3s for phone listening; the phone player keeps its own progress (the app has no cross-device sync).</li>
       </ol>
 
       <h2>Sleep Timer Setup: Three Steps, Works Tonight</h2>
@@ -39,20 +39,20 @@ og_description: "Insomniacs tested: Sleep Timer (Time/Chapters/Bookmark), Fade-O
       <ol>
         <li>Open Book → Navigate to Comfy Spot (Chapter/Paragraph)</li>
         <li>Bottom-Right Player Area → Click "Moon Icon 🌙 Sleep Timer"</li>
-        <li>Pick Stop Condition:
+        <li>Pick the number of minutes:
           <ul>
-            <li><strong>Time Mode</strong>: 30 Min (Light Sleep Onset), 45 Min (Standard Cycle), 60 Min (Deep Relax)</li>
-            <li><strong>Chapter Mode</strong>: 1 Chapter (Short Fiction), 2-3 (Long Non-fiction), "To Book End" (Finish Book Then Sleep)</li>
-            <li><strong>Bookmark Mode</strong>: Pre-Add Bookmark "🛌 Sleep Point", Timer = "Stop at Bookmark"</li>
+            <li>Suggested durations: 30 Min (light sleep onset), 45 Min (standard cycle), 60 Min (deep relax)</li>
+            <li>Need to stop at a chapter? Pause manually near that chapter; the position is saved.</li>
+            <li>Prefer a fixed bedtime? Set the same minute value each night.</li>
           </ul>
         </li>
-        <li>✅ Check "Fade-Out Stop (30 Sec Fade)"</li>
+        <li>✅ The last 30 seconds fade out automatically; no extra toggle needed</li>
         <li>Hit "Start" → Lie Down Eyes Closed → Drift Off Listening</li>
       </ol>
 
       <h3>Mode B: Export MP3 → Phone/Feature Phone (Saves Power, Stable, No Bedside Clutter)</h3>
       <ol>
-        <li>PC: Select Book → Export Audio → MP3, Speed 0.7×, Voice <strong>Xiaoyi (Gentle Slow)</strong>/<strong>Xiaoqi (Slower Warmer)</strong>, ✅ Split by Chapter, ✅ Trim Silence, ✅ Write ID3</li>
+        <li>PC: select book → top-bar Export (or Ctrl+E) → MP3, speed 0.7×, voice <strong>Xiaoyi (Gentle Slow)</strong>/<strong>Xiaoqi (Slower Warmer)</strong> → one file per chapter; ID3 chapters/covers written automatically</li>
         <li>Transfer Phone → Smart AudioBook Player / Apple Books / NetEase Cloud Local Import</li>
         <li>Phone Sleep Timer (Smart AudioBook Player: Menu → Sleep Timer → 30 Min/Chapter End/Custom, Supports Fade-Out)</li>
         <li>Phone Flight Mode/DND → BT Earbuds/Pillow Speaker → Drift Off</li>
@@ -67,10 +67,10 @@ og_description: "Insomniacs tested: Sleep Timer (Time/Chapters/Bookmark), Fade-O
         </thead>
         <tbody>
           <tr><td>High-Stress Anxiety<br>(Brain Won't Quit)</td><td>Xiaoyi (Gentle, Breath)</td><td>0.6-0.7×</td><td>30 Min Fade</td><td>Dark Mode + Min Brightness<br>Font 18px/Line 1.8</td><td>Meditation Guides, Sleep Science, White Noise Text</td></tr>
-          <tr><td>Doomscroll Replacement<br>(Break Phone Habit)</td><td>Xiaoxiao (Standard, Enduring)</td><td>0.8-0.9×</td><td>1-2 Chapters</td><td>Eye-Care Warm Yellow Min<br>Font 20px/Line 1.6</td><td>Light Essays, Humor, Familiar Re-reads</td></tr>
-          <tr><td>Elderly/Parents Sleep Aid<br>(Presbyopia, Hearing Loss)</td><td>Yunxi (Crisp, Speed Adjustable)</td><td>0.7×</td><td>To Bookmark<br>(Pre-Set "Sleep Point")</td><td>High Contrast Black/Yellow<br>Font 36px/Line 2.2</td><td>Red Classics, Memoirs, Local Gazette, Health</td></tr>
+          <tr><td>Doomscroll Replacement<br>(Break Phone Habit)</td><td>Xiaoxiao (Standard, Enduring)</td><td>0.8-0.9×</td><td>20-30 Min</td><td>Eye-Care Warm Yellow Min<br>Font 20px/Line 1.6</td><td>Light Essays, Humor, Familiar Re-reads</td></tr>
+          <tr><td>Elderly/Parents Sleep Aid<br>(Presbyopia, Hearing Loss)</td><td>Yunxi (Crisp, Speed Adjustable)</td><td>0.7×</td><td>30-45 Min</td><td>High Contrast Black/Yellow<br>Font 36px/Line 2.2</td><td>Red Classics, Memoirs, Local Gazette, Health</td></tr>
           <tr><td>English Learner Sleep Immersion<br>(Subconscious Input)</td><td>Aria/Jenny (US Standard)</td><td>0.7×</td><td>45 Min</td><td>Dark Mode / Screen Off</td><td>Familiar English Originals, Graded Readers, Slow News</td></tr>
-          <tr><td>Kids/Parent-Child Bedtime<br>(Bonding)</td><td>Xiaoxuan (Childlike, Storyteller Mom)</td><td>0.8×</td><td>1 Chapter / To Bookmark</td><td>Eye-Care Warm Yellow + Large Font<br>Parent Supervised</td><td>Picture Books, Fairy Tales, Fables, Classics</td></tr>
+          <tr><td>Kids/Parent-Child Bedtime<br>(Bonding)</td><td>Xiaoxuan (Childlike, Storyteller Mom)</td><td>0.8×</td><td>15-20 Min</td><td>Eye-Care Warm Yellow + Large Font<br>Parent Supervised</td><td>Picture Books, Fairy Tales, Fables, Classics</td></tr>
         </tbody>
       </table>
 
@@ -94,7 +94,7 @@ og_description: "Insomniacs tested: Sleep Timer (Time/Chapters/Bookmark), Fade-O
       <ul>
         <li>PC: Wake → Open App → Library Shows "Last Read: Ch 3, Para 2, 12:34" → Click "Continue" Instant Resume</li>
         <li>Phone: Smart AudioBook Player Auto-Saves Progress. Open App → "Continue Playback" Direct</li>
-        <li>Cross-Device: PC Stopped Mid Ch 3 → Export MP3 → Phone Import Auto-Detects Chapter → Resume at Ch 3 12:34 (Manual Seek to Exact Spot or Bookmark Sync)</li>
+        <li>Offline Takeaway: PC stopped mid Ch 3 → export chapter MP3s → phone player detects chapters → manually seek to the same spot (no automatic progress sync)</li>
       </ul>
 
       <h2>Edge Cases Solved</h2>
@@ -118,7 +118,7 @@ og_description: "Insomniacs tested: Sleep Timer (Time/Chapters/Bookmark), Fade-O
 
       <h3>Scene 4: Capture "Pre-Sleep Insights/Dream Seeds"</h3>
       <ul>
-        <li>Touched by Sentence → Before Timer Ends → `Ctrl+Shift+N` Quick Note (Voice Input/Handwriting Supported)</li>
+        <li>Touched by sentence → right-click the paragraph → "Add Note" (voice input/handwriting not available in this version)</li>
         <li>Wake Up Export Notes → Organize into "Sleep Journal" / "Idea Inbox"</li>
         <li>Or Phone "Voice Memo" While Listening (Flight Mode ON Prevents Disturbance)</li>
       </ul>
@@ -126,11 +126,11 @@ og_description: "Insomniacs tested: Sleep Timer (Time/Chapters/Bookmark), Fade-O
       <h2>Quick FAQ</h2>
       <details class="faq-item">
         <summary>Does PC Lid Close/Screen Off/Lock Stop Playback?</summary>
-        <div class="faq-answer"><p>Default No. App Requests "System Required" Power Request. Lid/Screen/Lock → Continues. If Need Lid=Stop: Power Settings → "Lid Action" → Sleep/Hibernate. Recommend: Plugged In, Screen Off Only (Win+L Lock Most Stable).</p></div>
+        <div class="faq-answer"><p>Usually no: Windows allows audio to continue with the screen off or locked. If closing the lid stops playback, check Windows power settings. If Need Lid=Stop: Power Settings → "Lid Action" → Sleep/Hibernate. Recommend: Plugged In, Screen Off Only (Win+L Lock Most Stable).</p></div>
       </details>
       <details class="faq-item">
         <summary>Can I "Give Me 5 More Minutes" During Fade-Out?</summary>
-        <div class="faq-answer"><p>During Fade-Out Click Player "Expand" → Click "Extend 5 Min" / "Cancel Timer". Or Shortcut `Ctrl+Shift+S` Quick Extend. Phone Same.</p></div>
+        <div class="faq-answer"><p>During Fade-Out Click Player "Expand" → Click "Extend 5 Min" / "Cancel Timer". The in-app "Extend 5 Min" action is available; phone player controls vary by app.</p></div>
       </details>
       <details class="faq-item">
         <summary>Wake Up: Timer Didn't Stop / Stopped Early / Progress Off?</summary>
@@ -144,7 +144,7 @@ og_description: "Insomniacs tested: Sleep Timer (Time/Chapters/Bookmark), Fade-O
       <h2>Summary: Tonight's "Sleep Well" Three-Piece Kit</h2>
       <ol>
         <li><strong>Content</strong>: Pick Familiar Essay/Random/Re-read, Voice Xiaoyi/Xiaoqi, Speed 0.7×</li>
-        <li><strong>Timer</strong>: Sleep Timer 30-45 Min + ✅ Fade-Out + ✅ Progress Memory</li>
+        <li><strong>Timer</strong>: Sleep Timer 30-45 Min + ✅ 30-second fade-out + ✅ Progress Memory</li>
         <li><strong>Environment</strong>: Eye-Care Min Brightness + BT Earbuds/Bone Conduction + Flight/DND Mode</li>
       </ol>
       <p>Microsoft Store Install <strong>Ebook Voice Player</strong>. Tonight In Bed: Open Book → Moon Icon → 30 Min → Start → Eyes Closed. Wake Up Open App/Phone → Progress Exactly Where Paused. No "Where Was I", No "Ran All Night", No "Lost Chapter". Bedtime Listening Freedom = These Three Steps.</p>
@@ -167,7 +167,7 @@ og_description: "Insomniacs tested: Sleep Timer (Time/Chapters/Bookmark), Fade-O
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Sleep Timer Audiobook App: Auto-Stop + Progress Save + Resume Next Morning",
-  "description": "Insomniacs/bedtime listeners tested: Built-in Sleep Timer (Time/Chapters/Bookmark), Fade-Out Stop, Precise Progress Memory, Auto-Resum. Pair with 0.7× Slow Xiaoyi/Xiaoqi, Eye-Care Mode, MP3 Export.",
+  "description": "Insomniacs/bedtime listeners tested: Built-in Sleep Timer (minutes only), 30-second fade-out stop, precise progress memory, auto-resume. Pair with 0.7× Slow Xiaoyi/Xiaoqi, Eye-Care Mode, MP3 Export.",
   "datePublished": "2026-10-27",
   "author": { "@type": "Person", "name": "Ebook Voice Player Team" },
   "keywords": "Sleep Timer Audiobook, Bedtime Listening App, Sleep Aid Audiobook, Auto-Stop Playback, Progress Resume"

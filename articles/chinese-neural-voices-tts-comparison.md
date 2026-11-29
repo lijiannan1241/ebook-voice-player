@@ -95,7 +95,7 @@ og_description: "实测微软Edge TTS 10+中文神经网络语音：晓晓通用
           <tr><td>多音字准确率</td><td>95%+</td><td>60% 左右</td></tr>
           <tr><td>风格切换</td><td>支持（新闻/故事/情感）</td><td>不支持</td></tr>
           <tr><td>部署成本</td><td>零配置，联网即用</td><td>下载 500MB+、注册 COM、配置注册表</td></tr>
-          <tr><td>离线可用性</td><td>❌ 需联网合成（可导出 MP3 离线听）</td><td>✅ 完全离线</td></tr>
+          <tr><td>离线可用性</td><td>☁️ 神经语音需联网合成；断网回退 Windows SAPI（句级高亮），缓存/导出 MP3 可离线听</td><td>✅ SAPI5 本地语音包，完全离线</td></tr>
           <tr><td>隐私</td><td>仅合成文本上云，书籍本地</td><td>完全本地</td></tr>
         </tbody>
       </table>

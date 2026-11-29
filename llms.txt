@@ -3,7 +3,7 @@
 ---
 # Ebook Voice Player
 
-> Ebook Voice Player is a Windows 10/11 (x64) text-to-speech ebook reader and dubbing studio. It opens 13 ebook format families (26 extensions) — EPUB, PDF, MOBI/AZW3/KF8, KFX, TXT, DOCX/DOC, RTF, FB2, ODT, HTML and ZIP — reads them aloud with 322 neural voices across 75 languages and 142 regional locales, highlights the spoken sentence and word, and exports narration to MP3 with SRT/LRC subtitles.
+> Ebook Voice Player is a Windows 10/11 (x64) text-to-speech ebook reader and dubbing studio. It opens 13 ebook format families (26 extensions) — TXT, EPUB, PDF, MOBI, AZW3, DOCX, DOC, RTF, FB2, ODT, HTML, ZIP, KFX (plus AZW/PRC, DOCM, MD and HTM/XHTML variants) — reads them aloud with 322 neural voices across 75 languages and 142 regional locales, highlights the spoken sentence and word, and exports narration to MP3 with SRT/LRC subtitles.
 
 ## Key facts
 
@@ -12,7 +12,7 @@
 - **Platform:** Windows 10 version 1809 (build 17763) or later, Windows 11; x64
 - **Distribution:** signed MSIX package in the Microsoft Store; a per-user Windows installer is also available
 - **Publisher:** {{ site.publisher }}
-- **Supported book formats:** 13 families / 26 extensions: EPUB, PDF, MOBI, AZW, AZW3/KF8, KFX, TXT, DOCX/DOC, RTF, FB2, ODT, HTML, ZIP; wrong extensions are handled by header sniffing
+- **Supported book formats:** 13 families / 26 extensions: TXT, EPUB, PDF, MOBI, AZW3, DOCX, DOC, RTF, FB2, ODT, HTML, ZIP, KFX (plus AZW/PRC, DOCM, MD and HTM/XHTML variants); wrong extensions are handled by header sniffing
 - **Voices:** 322 neural voices, grouped by country and region
 - **Languages:** 75 languages, 142 regional locales
 - **Interface languages:** English, Simplified Chinese

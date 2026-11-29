@@ -45,7 +45,7 @@ og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, N
 │  │   DOCX/TXT/   │    │  • Chapter Detect, Bookmarks, Notes,   │   │
 │  │   HTML)        │    │    Progress Management                │   │
 │  └──────────────┘    │  • Voice List Render, Playback Control   │   │
-│         │            │  • Settings Storage (%APPDATA%\EVP)      │   │
+│         │            │  • Settings Storage (%LOCALAPPDATA%\EbookVoice)      │   │
 │         │            └──────────────┬────────────────────────┘   │
 │         │                           │                            │
 │         │      Only "Selected       │                            │
@@ -69,7 +69,7 @@ og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, N
 │              Audio Stream (MP3)│                                   │
 │                               ▼                                   │
 │  ┌────────────────────────────────────────────────────────────┐  │
-│  │         Local Playback / Cache (%APPDATA%\...\Cache) / Export MP3│  │
+│  │         Local Playback / Cache (%LOCALAPPDATA%\EbookVoice\assets) / Export MP3│  │
 │  └────────────────────────────────────────────────────────────┘  │
 └─────────────────────────────────────────────────────────────────┘</code></pre>
 
@@ -81,10 +81,10 @@ og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, N
         </thead>
         <tbody>
           <tr><td>Original Ebook Files</td><td>User's Original Path (No Copy/Move)</td><td>❌ Never</td><td>Local Parse, Read</td><td>Full Control, App Read-Only</td></tr>
-          <tr><td>Parsed Text/Chapters</td><td>Memory + %APPDATA%\Cache</td><td>❌ Never</td><td>Render, Chapter Jump</td><td>Clear Cache Anytime</td></tr>
-          <tr><td>Progress/Bookmarks/Notes</td><td>%APPDATA%\EbookVoicePlayer\data.json</td><td>❌ Never</td><td>Resume, Export Notes</td><td>Export JSON/MD, Delete</td></tr>
-          <tr><td>Preferences (Voice/Speed/Font/Theme)</td><td>%APPDATA%\EbookVoicePlayer\settings.json</td><td>❌ Never</td><td>Personalization</td><td>Reset/Export/Import</td></tr>
-          <tr><td>Audio Cache (Synthesized Segments)</td><td>%APPDATA%\EbookVoicePlayer\Cache\</td><td>❌ Never</td><td>Replay Without Re-Synth, Save BW</td><td>Size Limit/Clear/Disable</td></tr>
+          <tr><td>Parsed Text/Chapters</td><td>Memory + %LOCALAPPDATA%\EbookVoice\assets</td><td>❌ Never</td><td>Render, Chapter Jump</td><td>Clear Cache Anytime</td></tr>
+          <tr><td>Progress/Bookmarks/Notes</td><td>%LOCALAPPDATA%\EbookVoice\library.db</td><td>❌ Never</td><td>Resume, Export Notes</td><td>Export JSON/MD, Delete</td></tr>
+          <tr><td>Preferences (Voice/Speed/Font/Theme)</td><td>%LOCALAPPDATA%\EbookVoice\library.db（settings 表）</td><td>❌ Never</td><td>Personalization</td><td>Reset/Export/Import</td></tr>
+          <tr><td>Audio Cache (Synthesized Segments)</td><td>%LOCALAPPDATA%\EbookVoice\Cache\</td><td>❌ Never</td><td>Replay Without Re-Synth, Save BW</td><td>Size Limit/Clear/Disable</td></tr>
           <tr><td>"Selected Narration" Text Chunks</td><td>Memory → Request Body</td><td>✅ Only At Synthesis Moment</td><td>Call Microsoft Edge TTS for Speech</td><td>User-Initiated, Non-Disablable (Core Feature)</td></tr>
           <tr><td>Exported MP3 Files</td><td>User-Chosen Output Folder</td><td>❌ Never</td><td>Offline Listen, Share, Archive</td><td>Full Control, App Doesn't Touch Post-Export</td></tr>
         </tbody>
@@ -105,7 +105,7 @@ og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, N
           <tr><td>TTS Synthesis</td><td>☁️ Only Selected Text to Microsoft TTS</td><td>☁️ Self-Hosted/3rd Party TTS, Full Text Upload</td><td>💻 Local TTS (Piper/Coqui) or Cloud Optional</td></tr>
           <tr><td>Data Export</td><td>✅ One-Click Notes/Bookmarks/Settings → JSON/MD</td><td>❌ Usually No / Proprietary / Paid Tier</td><td>✅ Standard Format Export</td></tr>
           <tr><td>Uninstall Cleanup</td><td>✅ Delete %APPDATA% Folder = Clean</td><td>⚠️ Account Delete Flow Tedious, Cloud Residue</td><td>✅ Portable = Clean / Delete Folder</td></tr>
-          <tr><td>Network Requests</td><td>Only TTS Synthesis + Update Check (Disableable)</td><td>Constant Heartbeat, Sync, Push, Stats, Ad Fetch</td><td>Only Update/Sync (Fully Disableable)</td></tr>
+          <tr><td>Network Requests</td><td>Only TTS synthesis; no in-app update check or telemetry</td><td>Constant Heartbeat, Sync, Push, Stats, Ad Fetch</td><td>Only Update/Sync (Fully Disableable)</td></tr>
         </tbody>
       </table>
 
@@ -151,9 +151,9 @@ og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, N
 
       <h2>How to Verify "Truly No Upload" (Geek Self-Audit Checklist)</h2>
       <ol>
-        <li><strong>Packet Capture</strong>: Wireshark/Fiddler/Charles Filter Process <code>EbookVoicePlayer.exe</code>. Only <code>edgeservices.azure.com</code> TTS Requests. Zero Other Domains.</li>
+        <li><strong>Packet Capture</strong>: Wireshark/Fiddler/Charles Filter Process <code>EbookVoice.exe</code>. Only <code>edgeservices.azure.com</code> TTS Requests. Zero Other Domains.</li>
         <li><strong>Firewall</strong>: Windows Defender Outbound → Allow Only <code>*.azure.com</code>, <code>*.microsoft.com</code>, Block Rest → Core Features (Read/Bookmarks/Export) Work. Only Online TTS Lost.</li>
-        <li><strong>Process Monitor</strong>: ProcMon File Ops → Only Reads User Book Paths, R/W <code>%APPDATA%\EbookVoicePlayer</code>. No User Dir Walk, No Browser History/Clipboard/Contacts Access.</li>
+        <li><strong>Process Monitor</strong>: ProcMon File Ops → Only Reads User Book Paths, R/W <code>%LOCALAPPDATA%\EbookVoice</code>. No User Dir Walk, No Browser History/Clipboard/Contacts Access.</li>
         <li><strong>Router Logs</strong>: Device → Only Microsoft Azure IP Ranges HTTPS. Zero Anomalous Traffic.</li>
       </ol>
 
@@ -163,8 +163,8 @@ og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, N
         <div class="faq-answer"><p>No. Only Reads Paths User Explicitly Opens via "File→Open Book" or "Add Folder". No Background Scan, No FS Watcher, No Scheduled Index.</p></div>
       </details>
       <details class="faq-item">
-        <summary>Update Check Uploads Device Info?</summary>
-      <div class="faq-answer"><p>Update Check Hits GitHub Releases API / Microsoft Store API for Latest Version Only. No Device Fingerprint, User ID, Book List, Usage Stats. Disable "Auto Check Updates" in Settings.</p></div>
+        <summary>Does the App Make Extra Network Requests?</summary>
+      <div class="faq-answer"><p>No. The app makes no update-check or telemetry connections; only speech synthesis requests go out. Updates are delivered by the Microsoft Store.</p></div>
       </details>
       <details class="faq-item">
         <summary>Exported MP3 Contains Personal Info Watermark?</summary>
@@ -172,7 +172,7 @@ og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, N
       </details>
       <details class="faq-item">
         <summary>If Microsoft TTS Down / Blocked, App Still Works?</summary>
-      <div class="faq-answer"><p>Read/Bookmarks/Notes/Export MP3 (Cached Segments)/Settings/Chapter Jump/Search All Work. Only "New Text Synthesis" and "Real-Time Playback" Unavailable. Advice: Pre-Export Frequent Books as MP3 Offline Backup.</p></div>
+      <div class="faq-answer"><p>Read/Bookmarks/Notes/Export MP3 (Cached Segments)/Settings/Chapter Jump/Search All Work. New neural synthesis unavailable; Windows SAPI fallback still reads. Advice: Pre-Export Frequent Books as MP3 Offline Backup.</p></div>
       </details>
       <details class="faq-item">
         <summary>Is It Open Source? Audited?</summary>
@@ -187,7 +187,7 @@ og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, N
         <li>🚫 <strong>Account/Ads/Telemetry/Push</strong>: None.</li>
         <li>🗑️ <strong>Uninstall</strong>: Delete One Folder. Walk Away Clean.</li>
       </ul>
-      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, Free Trial Full Features. Skeptical? Install → Disconnect Net → Import Local Book → Read → Bookmark → Export Notes → Uninstall → Check Folder. Zero Net, Zero Account, Zero Ads, Zero Residue. Privacy No Compromise, Listening No Settling.</p>
+      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, Free trial available. Skeptical? Install → Disconnect Net → Import Local Book → Read → Bookmark → Export Notes → Uninstall → Check Folder. Zero Net, Zero Account, Zero Ads, Zero Residue. Privacy No Compromise, Listening No Settling.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">
