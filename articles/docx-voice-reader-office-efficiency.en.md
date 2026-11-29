@@ -13,6 +13,7 @@ og_description: "Word Docs → Instant Audiobook: Keeps Headings/Tables/Code/Com
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Office Efficiency Tested</p>
     <h1>DOCX Voice Reader for Office: Contracts, Reports, Proposals Hands-Free, 3× Efficiency</h1>
     <p>Dozens of Word Docs daily burning eyes? Drag Contracts, Research Reports, Tech Proposals, Meeting Minutes into Ebook Voice Player: Keeps Document Structure, Chapter Jump, Bookmarks/Notes, One-Click MP3 Export. Office Reading 3× Faster. Free Trial, No Ads.</p>
+    <p><strong>v1.8.0 note:</strong> besides DOCX, the importer now handles DOC, RTF, ODT and FB2. The Reading Hub collects notes and bookmarks from all documents with Markdown/JSON export, and Voice Studio turns meeting minutes or training scripts into shareable audio.</p>
   </div>
 </section>
 

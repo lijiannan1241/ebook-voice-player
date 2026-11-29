@@ -27,7 +27,7 @@ footer_note: "Independent app. Microsoft, Windows and Microsoft Store are tradem
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective 25 October 2026 · applies to the {{ site.app_name }} Windows application and this website.</p>
+    <p class="updated">Effective 29 November 2026 · applies to {{ site.app_name }} v{{ site.app_version }} for Windows and this website.</p>
   </div>
 </section>
 
@@ -46,14 +46,16 @@ footer_note: "Independent app. Microsoft, Windows and Microsoft Store are tradem
       <h2>What the application stores on your device</h2>
       <p>{{ site.app_name }} stores the following data in your Windows user profile:</p>
       <ul>
-        <li><strong>Settings</strong> — chosen voice, speech rate, interface language, text size and similar preferences.</li>
-        <li><strong>Reading data</strong> — your position in each book, bookmarks and notes.</li>
+        <li><strong>Settings</strong> — chosen voice, speech rate, interface language, theme, text size and similar preferences.</li>
+        <li><strong>Reading data</strong> — your position in each book, bookmarks, notes, reading sessions and statistics.</li>
+        <li><strong>Library metadata</strong> — titles, authors, tags, covers and import records. Book files themselves stay where you opened them.</li>
+        <li><strong>Voice Studio scripts</strong> — text you paste or import into the dubbing editor, kept locally with the app's settings.</li>
         <li><strong>Audio cache</strong> — generated speech files, kept so that replaying a paragraph does not require downloading it again.</li>
       </ul>
-      <p>Books themselves are opened in place and are not copied into a separate library. Removing the app and deleting its data folder under <code>%APPDATA%</code> removes the data listed above.</p>
+      <p>Books themselves are opened in place and are not copied into a separate library. Data is stored under <code>%LOCALAPPDATA%\EbookVoice</code> (or <code>EBOOKVOICE_HOME</code> if set). Removing the app and deleting that folder removes the data listed above.</p>
 
       <h2>What is sent over the network</h2>
-      <p>When you press play or export audio, the text selected for narration is sent to the Microsoft Edge online text-to-speech service in order to generate speech. The request contains the text to be spoken, the selected voice name and the speaking rate.</p>
+      <p>When you press play, export audio, or synthesize lines in Voice Studio, the text selected for narration is sent to the Microsoft Edge online text-to-speech service in order to generate speech. The request contains the text to be spoken, the selected voice name and the speaking rate.</p>
       <p>This processing is necessary to provide the feature you requested. Microsoft's handling of data in that service is described in the Microsoft Privacy Statement. {{ site.app_name }} does not receive or store a copy of the generated audio on any server operated by the publisher.</p>
       <p>Book files, bookmarks, notes and reading positions are <strong>not</strong> uploaded. The app makes no other outbound connections for advertising, analytics or crash reporting.</p>
 
@@ -90,6 +92,6 @@ footer_note: "Independent app. Microsoft, Windows and Microsoft Store are tradem
   "name": "Privacy Policy — {{ site.app_name }}",
   "inLanguage": "en",
   "isPartOf": { "@id": "{{ site.url }}{{ site.baseurl }}/#website" },
-  "dateModified": "2026-10-25"
+  "dateModified": "2026-11-29"
 }
 </script>

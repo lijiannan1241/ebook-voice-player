@@ -14,6 +14,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 官方指南合集</p>
     <h1>Ebook Voice Player 深度使用指南合集：从选软件到精通的 10 篇实战教程</h1>
     <p>花半年时间踩坑、对比、实测，把 Ebook Voice Player 的 10 大核心使用场景全写透了。不管你是通勤党、英语学习者、职场人、失眠党、给长辈找软件、还是隐私极客，这篇合集都是你的「离线使用手册」。建议 <strong>Ctrl+D 收藏</strong>，用到哪场景点哪篇。</p>
+    <p><strong>v1.8.0 同步更新：</strong>应用现已支持 13 类电子书格式（EPUB / PDF / MOBI / AZW3 / KFX / TXT / DOCX / RTF / FB2 / ODT / HTML / ZIP 等）、独立的配音工坊（多语种学习 / 游戏配音 / 文字配音 / 无障碍朗读）、阅读中心（听读统计与跨书笔记）、精确断点续读和 SRT/LRC 字幕导出。下方各篇的操作步骤与格式口径已按此版本对齐。</p>
   </div>
 </section>
 
@@ -104,7 +105,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
       <h2>🎯 快速起步：三步跑通核心流程</h2>
       <ol>
         <li><strong>装软件</strong>：微软商店搜 <strong>Ebook Voice Player</strong> 或 <a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener">直链下载</a> → 免费试用全功能</li>
-        <li><strong>导书</strong>：把 EPUB/PDF/DOCX/TXT/HTML 拖进去，或「添加文件夹」批量建库</li>
+        <li><strong>导书</strong>：把 EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP 拖进去，或「添加文件夹」批量建库</li>
         <li><strong>听/导</strong>：选语音(中文晓晓/云希/云扬/晓伊，英文 Aria/Guy/Jenny) → 调语速 → 点播放 / 导出 MP3 传手机</li>
       </ol>
 
@@ -233,6 +234,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
 • 新功能发布 → 同步更新对应文章 + 合集导航表<br>
 • 重大版本(如 v1.1/v2.0) → 全文回炉重写、补充实测截图/参数<br>
 • 用户高频问法 → 补充进各文 FAQ<br>
+• v1.8.0 新增的配音工坊、阅读中心与 Kindle/KFX 支持 → 已在合集口径与相关文章中同步<br>
 建议：Star <a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noopener">GitHub 仓库</a> 或 Watch Releases 获得更新通知。</p></div>
       </details>
 

@@ -13,6 +13,7 @@ og_description: "Stop buying mismatched listening materials. Convert your favori
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> English Learning Practice</p>
     <h1>DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Sentence Loop</h1>
     <p>Market listening materials: too easy, too hard, or boring topics. Convert YOUR favorite English originals (Sapiens, Atomic Habits, Harry Potter) to MP3. Speed at will, difficult sentences loop, vocab annotated → Anki. IELTS/TOEFL/GRE prep, extensive/intensive listening, shadowing—all in one tool.</p>
+    <p><strong>v1.8.0 note:</strong> Voice Studio's multilingual-learning scenario supports <code>[en]</code> / <code>[zh]</code> line prefixes to bind separate voices to bilingual lines. Export merged, per-sentence or per-language tracks with SRT/LRC for easier shadowing.</p>
   </div>
 </section>
 

@@ -1,200 +1,214 @@
 # Ebook Voice Player
 
-A Windows **text-to-speech (TTS) ebook reader** that turns EPUB, PDF, TXT and DOCX books into natural-sounding audiobooks — with neural voices, read-along highlighting and full-book MP3 export. Built for commuters, language learners, and accessible reading for low-vision users.
+Windows 平台的**文字转语音（TTS）电子书朗读器与配音工坊**。把 EPUB、PDF、Kindle、TXT、DOCX 等电子书变成自然语音有声书，也给脚本、台词和文章配音——神经网络语音、句词级跟读高亮、阅读统计、整本导出 MP3。适合通勤听书、语言学习、游戏配音，也为低视力人群提供无障碍阅读。
 
-> **Open a 200,000-word novel and hear it read aloud—in a voice you picked.**  
-> **322 voices, 75 languages and regional accents; auto chapter detection, read-along highlighting, full-book MP3 export.**  
-> **¥7 one-time purchase. No subscription, no ads. Install on Windows 10/11 and go.**
+> **一本 20 万字的小说，点开就能听——而且是你亲自挑的声音。**<br>
+> **322 种语音、75 种语言与地区口音；13 类电子书格式；配音工坊 + 阅读中心；整本导出 MP3。**<br>
+> **¥7 买断，无订阅、无广告；Windows 10/11 装好即用。**
 
-[**Get it on Microsoft Store (free trial included) →**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
+[**在 Microsoft Store 获取（含免费试用）→**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
 
-`Available on Microsoft Store` · `Windows 10/11` · `x64` · `~194 MB` · `322 voices` · `75 languages & regional accents` · `¥7 in China, free trial`
+`Microsoft Store 已上架` · `Windows 10/11` · `x64` · `约 200 MB` · `13 类电子书格式` · `322 种语音` · `75 种语言与地区口音` · `中国区 ¥7，含免费试用`
 
 [中文](README.md) | [English](README.en.md)
 
 ---
 
-You know the moment: you find a novel you want to read, but it is a TXT file. You try the built-in narrator and get two robotic voices. You switch to an online TTS page and face copy-paste limits, ads, broken sentence pauses, and no way to save your place. Eventually, you give up.
+## 先说结论
 
-**Ebook Voice Player is not another online TTS page, and not a 4 GB offline model.** It is a Windows desktop reader: open the book, detect the chapters, pick a voice, and start from any paragraph.
-
-## The short version
-
-| It is for you if… | It may not be for you if… |
+| 适合你，如果你…… | 可能不适合你，如果你…… |
 |---|---|
-| You want to turn web novels, TXT, PDF, and EPUB into audiobooks | You need 100% offline synthesis with no internet at all |
-| You want to read and listen on Windows with automatic follow-along highlighting | You mainly use a phone and do not want a desktop app |
-| You need Chinese dialects, multiple accents, and different character voices | You need OCR for scanned PDFs |
-| You want to export a whole book as MP3 for commutes or chores | You need to remove DRM from ebooks |
-| You prefer a one-time purchase without subscriptions or ads | You need multi-track editing from a professional dubbing suite |
+| 想把网文、EPUB、PDF、Kindle 书、TXT 变成有声书 | 需要 100% 离线合成，完全不能联网 |
+| 想在 Windows 上边看边听、句词级跟读高亮 | 主要用手机，且不接受桌面版 |
+| 想给多语种台词、游戏角色或文章配音并导出 | 需要专业播客软件的多轨剪辑与效果器 |
+| 想统计听读时长、跨书管理书签和笔记 | 需要扫描版 PDF 的 OCR 识别 |
+| 想整本导出 MP3 / SRT / LRC，通勤离线听 | 需要破解 DRM 电子书 |
+| 喜欢买断制，不想被订阅和广告打扰 | 需要保留 Kindle 原始插图与版式 |
 
-## 5 frustrations you already know
+## 当前版本（v1.8.0）功能总览
 
-| Pain point | What usually happens | How Ebook Voice Player solves it |
+| 能力 | 说明 |
+|---|---|
+| 多格式导入 | 13 类格式 / 26 个扩展名：EPUB、PDF、MOBI、AZW、AZW3/KF8、KFX、TXT、DOCX/DOC、RTF、FB2、ODT、HTML、ZIP；扩展名错误时按文件头嗅探 |
+| 阅读器 | 自动分章、目录跳转、句底 + 词描边双层高亮、点击任意字符开读、跨章搜索、四套主题、字号/行距/页边距可调、睡眠定时 |
+| 配音工坊（Ctrl+6） | 独立页面，四场景：多语种学习、游戏配音、文字配音、无障碍朗读；按语言或角色绑定音色，导出合并 / 逐句 / 逐角色音频与字幕 |
+| 阅读中心（Ctrl+7） | 今日 / 近 7 天 / 累计听读时长、连续天数、按书排行；跨书笔记书签、跳回原文、Markdown / JSON 导出 |
+| 精确断点续读 | 五级文本锚点（精确 → 指纹 → 模糊 → 相对位置），重导入后回到原段落和段内毫秒 |
+| 书架治理 | 封面自动提取、标签、排序、元数据编辑与删除；搜索同时匹配书名、作者和标签 |
+| 资源发现（Ctrl+5） | 公版书与开放资源目录、详情与目录预览、正文试读、音色试听、收藏与署名留痕 |
+| 音频导出 | 整本 / 按章 / 逐句 MP3；CBR 帧拼接 + 手写 ID3v2.4（CHAP/CTOC/封面），另可导出 SRT/LRC |
+| 音频库 | SHA-256 内容寻址缓存、两级 fanout、2 GB 配额与 LRU 回收、可锁定保护 |
+| 工程能力 | 单 asyncio 循环 + 单 QThread、AIMD 自适应并发（2–12，默认 6）、离线 SAPI 降级、双 deck 播放避免断音 |
+| 无障碍 | 全键盘流程、可见焦点环、四套主题正文对比度均达 WCAG AAA（≥ 7:1） |
+
+## 页面结构
+
+顶栏按钮顺序为：**配音工坊 | 资源发现 | 导入 | 文件夹 | 阅读统计**。
+
+| 页面 | 入口 | 主要用途 |
 |---|---|---|
-| **Robotic voices** | System TTS gives you a few mechanical voices; two chapters in, you are done | 322 neural voices, including Mandarin, Cantonese, Northeastern, Shaanxi, and Taiwanese accents, plus English, Japanese, Korean, French, German, Spanish, Russian, Arabic, Thai, Vietnamese, and more |
-| **No chapters in long novels** | You can only start from the beginning; jumping means dragging a progress bar | Detects “Chapter/Volume/Part/Section” in Chinese and English; a chapter dropdown takes you straight there |
-| **Listening and reading drift apart** | You lose track of where the narrator is and have to scroll manually | Current paragraph highlight + auto-scroll + progress percentage + estimated time remaining |
-| **Split volumes must be opened one by one** | Dozens of TXT files in one folder, switched by hand | Treats an entire folder as one book; previous/next file switches with one click |
-| **Character and place names are mispronounced** | Every book forces you to endure strange pronunciations | Drop a `名词转换.txt` term map with “original → replacement” pairs; longest matches win |
+| 书架 | 启动默认页 | 封面卡片、标签筛选、排序、编辑/删除、导入文件或文件夹 |
+| 阅读视图 | 打开书后 | 正文高亮、目录/语音/笔记/音频四标签侧栏、播放条、搜索与导出 |
+| 资源发现 | `Ctrl+5` | 搜索公版书源、查看详情与目录、试读、试听、收藏 |
+| 配音工坊 | `Ctrl+6` | 脚本编辑、场景预设、按国家/地区选音色、试听、导出音频与字幕 |
+| 阅读中心 | `Ctrl+7` | 阅读统计、跨书笔记书签、跳回原文、导出标注 |
+| 设置 | `Ctrl+,` | 语音、播放、排版、缓存、无障碍等七组设置 |
+| 导出 / 转换 | `Ctrl+E` / `Ctrl+Shift+E` | 导出整本或选定范围音频、把已有音频转换为指定格式 |
 
-## 8 reasons to download
+## 格式支持
 
-### 1. 322 voices, not one robot reading everything
+v1.8.0 起内置 12 个解析器，覆盖 26 个扩展名。格式能力表统一定义在 `src/ebookvoice/infrastructure/parsers/formats.py`，UI 提示、功能自检与商店文案均以此为唯一来源。
 
-The catalog covers 75 languages and regional accents across 142 regions. Chinese is not just Mandarin: Cantonese, Northeastern, Shaanxi, and Taiwanese accents are clearly labeled. English covers US, UK, Australian, Canadian, and Indian accents. Japanese, Korean, French, German, Spanish, Russian, Arabic, Thai, Vietnamese, and more are included.
+| 级别 | 格式 | 说明 |
+|---|---|---|
+| 原生结构化 | EPUB、PDF（文字版）、TXT/Markdown、HTML/HTM/XHTML、DOCX/DOCM | 保留目录与标题层级；PDF 不做 OCR |
+| 原生结构化 | RTF、FB2、ODT | RTF 解码 `\\uN` 与代码页字节；FB2 按 `section` 分章；ODT 读取 `content.xml` |
+| Kindle 重排 | MOBI、AZW、AZW3/KF8、PRC | 本地解码 PalmDOC 与 HUFF/CDIC；混合书按 EXTH 121 取 KF8 半部；**重排为纯文字，无插图与原始版式** |
+| 尽力提取 | KFX | 本机装有 Calibre 时调用 `ebook-convert` 转 EPUB；否则提取 ION 文本串，结果可能不完整 |
+| 归档 / 旧格式 | ZIP、DOC（Word 97-2003） | ZIP 内 HTML/TXT/EPUB 等按自然顺序合并；DOC 经 OLE piece table 解码 |
 
-Search the voice list, preview a voice, and switch voices during playback—the current paragraph finishes, then the new voice takes over.
+- **DRM**：带 DRM 的 Kindle/Word 文件会被明确拒绝并给出提示，程序不做任何解密。
+- **错扩展名**：导入器先看扩展名，再按文件头（PK/OLE/%PDF/RTF/PalmDB/HTML）嗅探。
+- **扫描版 PDF**：没有文字层，需先用 OCR 工具处理。
 
-### 2. Four major formats, plus automatic encoding detection
+## 10 个值得下载的理由
 
-Supports **TXT, DOCX, PDF, and EPUB**, and also handles HTML. TXT files are tried against UTF-8, GBK, GB2312, GB18030, Big5, UTF-16, Shift-JIS, EUC-JP, and more, reducing the “open the file and see garbage characters” problem.
+### 1. 322 种声音，不是一个机器人读到底
 
-> Scanned PDFs have no text layer and must be OCR'd first. This is a shared limitation of text-based readers.
+覆盖 75 种语言与地区口音、142 个地区。中文不只普通话：粤语、东北话、陕西话、台湾腔都有明确标注；英文覆盖美/英/澳/加/印等口音；还有日语、韩语、法语、德语、西班牙语、俄语、阿拉伯语、泰语、越南语等。语音按**国家 / 地区两级**筛选，几百个音色也不用翻长列表。
 
-### 3. Auto chapters, and start from any paragraph
+### 2. 十三类格式，外加编码自动识别
 
-Chinese “第 X 章/卷/篇/话/节/集” and English Chapter/Part/Section/Volume headings are detected; secondary headings are not duplicated as chapters. You can:
+EPUB、PDF、MOBI/AZW3(KF8)、KFX、TXT、DOCX/DOC、RTF、FB2、ODT、HTML、ZIP 都能打开；Kindle 书在本地解码为重排文字。TXT 自动尝试 UTF-8、GBK、GB2312、GB18030、Big5、UTF-16、Shift-JIS、EUC-JP 等编码，减少“打开全是乱码”的尴尬。
 
-- jump directly with the chapter dropdown;
-- click any paragraph in the book to start reading from there;
-- nudge playback with previous/next paragraph;
-- resume from your last position automatically next time.
+### 3. 配音工坊：文字到音频的独立工作流
 
-### 4. Real read-along
+四种场景共用一套编辑器：多语种学习用 `[fr]` 这样的行首标签绑定语言音色；游戏配音解析 `角色：台词` / `【角色】台词` 自动错开音色；文字配音与无障碍朗读各有预设。首句试听不打断阅读播放，导出支持合并 / 逐句 / 逐角色布局，MP3 走 CBR 帧拼接，WAV 无损拼接，另有 SRT / LRC 字幕。
 
-While playing, the current paragraph is highlighted and the reading pane follows automatically. The status bar shows progress percentage, current paragraph / total paragraphs, and an estimate of time remaining based on your actual listening speed. Chapter switches keep playback and display in sync—no manual searching.
+### 4. 阅读中心：统计与标注都在一处
 
-### 5. Engineering built for long books
+累计 / 今日 / 近 7 天听读时长、连续天数与按书排行；所有书的笔记和书签汇在一个表里，支持跳回原文、删除与 Markdown/JSON 导出。精确锚点让重导入后的续读回到原段落和秒数。
 
-- Background parallel synthesis with 3 concurrent workers; playback starts while later paragraphs are generated;
-- Cache keys built from `text + voice + rate` with SHA-256, so repeated paragraphs open instantly;
-- The reading pane renders 32 paragraphs per frame with GC control, so a 10,000-paragraph book does not freeze the UI in one giant build;
-- A playback watchdog handles unreliable Windows/SDL2 end-of-audio events, preventing “it stops after the first paragraph”;
-- A chunked render pipeline keeps very large documents from blocking the interface.
+### 5. 真正的“边看边听”
 
-### 6. Term replacement for names, places, and invented techniques
+当前句底色 + 当前词描边双层高亮，阅读区自动跟随；点击任意字符即可从该处朗读。状态栏显示进度百分比、当前段/总段数与剩余时间估算。跨章搜索命中在别的章节时会自动切章并恢复高亮。
 
-Put a `名词转换.txt` file in the book's folder, one “original + Tab + replacement” pair per line. Replacements are applied longest-first, so `索菲莉亚` is not stolen by `索菲`; use `（空白符）` as the replacement to delete unwanted symbols.
+### 6. 为长文准备的工程细节
 
-```text
-# original<Tab>replacement
-索菲	索菲娅
-萧炎	萧焱
-系统	金手指
+单 asyncio 循环内并发合成，默认 6 路并按 AIMD 在 2–12 之间自适应；SHA-256 内容寻址缓存让重复段落秒开；预热开头两段、预取窗口 12 段、章末顺带合成下一章开头；双 deck `QMediaPlayer` 避免换段断音；断网时降级到 Windows SAPI。
+
+### 7. 书架与资源发现
+
+封面自动提取、标签筛选、四种排序、元数据编辑与删除；资源发现页聚合公版书目录，支持详情/目录预览、正文试读、音色试听、收藏与署名留痕。
+
+### 8. 术语替换，专治人名、地名、功法名
+
+在书所在目录放一个 `名词转换.txt`，每行“原词 + Tab + 替换词”。替换按最长词优先，把替换值写成 `（空白符）` 可以删除不需要读出的符号；只影响朗读，不改动原书。
+
+### 9. 整本导出 MP3、SRT 和 LRC
+
+按段落或按章导出编号 MP3，ID3v2.4 写入章节（CHAP/CTOC）与封面；SRT/LRC 可单独导出。合成音频缓存在本机，容量满时按 LRU 回收，也可随时手动清理。
+
+### 10. 无障碍与中英文界面
+
+全键盘可达、可见焦点环；四套主题正文对比度均达 WCAG AAA（≥ 7:1）。字号、行距、页边距、睡眠定时与慢速语音组合，让低视力与阅读疲劳的用户也能长期用。界面中英文随时切换。
+
+## 和同类软件比，我们赢在哪
+
+> 对比基于各产品公开页面与 2026 年 10 月 Microsoft Store 信息；价格、功能和体积可能随版本变化。
+
+| 产品 | 价格 | 语音与语言 | 离线 | 跟读 / 章节 | 导出 | 平台与体积 |
+|---|---|---|---|---|---|---|
+| **Ebook Voice Player（本产品）** | **¥7 买断，含免费试用** | **322 种 / 75 种语言与地区口音** | 需联网合成；缓存可离线 | **句 + 词高亮 / 自动分章** | **MP3 + ID3 + SRT/LRC** | Windows 10/11，约 200 MB |
+| Ebook to Audio | $24.99 | 9 种语言 | 完全离线 | 支持 / 支持 | 支持 | Windows，约 3.8 GB |
+| NaturalReader | 免费版有限，订阅解锁 | 150+ 种 / 20+ 种语言 | 在线为主 | 支持 / 部分 | 付费功能 | Windows / Web / 移动 |
+| Speechify | 订阅制 | 多语言高级语音，英文场景最强 | 在线 | 支持 / 部分 | 付费功能 | 多平台 |
+| @Voice Aloud Reader | 免费 + 广告/高级版 | 系统 TTS，音质取决于引擎 | 取决于引擎 | 支持 / 支持 | WAV | Android |
+| Balabolka | 免费 | 系统 SAPI 语音 | 可离线 | 较弱 / 较弱 | 支持 | Windows |
+| Edge Read Aloud | 免费 | 40+ 种语言 | 部分离线 | 支持 / 无书库 | 不支持 | 浏览器 |
+
+### 一句话选型
+
+- 要**完全离线、9 种语言、愿意承担 3.8 GB 和 $24.99**：Ebook to Audio 很合适。
+- 要**在浏览器里随手读网页**：Edge Read Aloud 更轻。
+- 要**在 Android 上用系统 TTS**：@Voice Aloud Reader 更对口。
+- 要**322 种声音、13 类格式、配音工坊、阅读中心、整本导出、¥7 买断**：选 Ebook Voice Player。
+
+### 我们主动承认的边界
+
+- **必须联网合成新段落**：语音来自 Microsoft Edge TTS；已缓存段落可离线播放，断网可回退 SAPI。
+- **不支持扫描版 PDF 的 OCR**：只有带文字层的 PDF 才能直接提取文字。
+- **不支持 DRM 电子书**：请使用无 DRM 的个人文件。
+- **Kindle/KFX 只重排纯文字**：不保留原始插图、排版与交互。
+- **不是手机原生 App**：商店版是 Windows 桌面应用，手机体验不是主战场。
+- **语音列表可能变化**：322 种语音由 edge-tts 提供，可能随 Microsoft 服务调整。
+
+## 3 分钟上手
+
+1. 从 [Microsoft Store](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN) 安装并打开。
+2. 顶栏点 `导入` 选一本书，或点 `文件夹` 把整个目录当书库；也可以直接打开资源发现找公版书。
+3. 在侧栏「语音」按国家/地区筛选、试听，选好后调整语速。
+4. 点击正文任意段落，或按底部 `▶` 开始朗读；`Space` 暂停/继续。
+5. 要给脚本配音时点 `配音工坊`（`Ctrl+6`）；要看统计与跨书笔记时点 `阅读统计`（`Ctrl+7`）。
+6. 需要离线听时按 `Ctrl+E` 导出 MP3，可整本 / 按章 / 逐句，并附带字幕。
+
+## 快捷键
+
+| 快捷键 | 功能 | 快捷键 | 功能 |
+|---|---|---|---|
+| `Space` | 播放 / 暂停 | `Ctrl + B` | 添加书签 |
+| `Ctrl + O` | 导入文件 | `Ctrl + E` | 导出有声书 |
+| `Ctrl + Shift + O` | 导入文件夹 | `Ctrl + Shift + E` | 转换为音频 |
+| `Ctrl + ← / →` | 上一段 / 下一段 | `Ctrl + ,` | 设置 |
+| `Ctrl + PgUp / PgDn` | 上一章 / 下一章 | `Ctrl + F` | 查找 |
+| `Ctrl + 1…4` | 切换侧栏标签 | `Ctrl + 0` | 重置字号 |
+| `Ctrl + 5 / 6 / 7` | 资源发现 / 配音工坊 / 阅读中心 | `F11` / `Esc` | 全屏 / 退出全屏 |
+
+## 技术栈
+
+- **界面：** Python 3 + PySide6 6.12，四套主题 token → QSS，正文 `QTextLayout` 自绘
+- **语音：** edge-tts（Microsoft Edge 神经语音）+ Windows SAPI 离线兜底
+- **文档解析：** 12 个自写解析器（EPUB / PDF / Kindle / DOC / RTF / FB2 / ODT / HTML / ZIP 等）
+- **存储：** SQLite（WAL）、两级 fanout 内容寻址音频库、2 GB LRU 配额
+- **播放：** 双 deck `QMediaPlayer`、单 asyncio 循环 + 单 QThread、AIMD 自适应并发
+- **测试：** 480 项 pytest；源码与打包版功能自检 60/60；`ruff` 全绿
+- **分发：** Microsoft Store 签名 MSIX；另提供默认英文向导、按用户安装的 Windows 安装包
+
+## 数据位置
+
+默认在 `%LOCALAPPDATA%\EbookVoice`（可用 `EBOOKVOICE_HOME` 覆盖）：
+
+```
+library.db      SQLite（WAL）：书目、章节、段落、进度、书签、笔记、阅读会话、音频索引、设置
+assets/aa/bb/   音频缓存（两级 fanout，文件名 <su_key>-<params_key>.mp3）
+logs/app.log    运行日志（2 MB × 3 滚动）
 ```
 
-The file only affects narration, never modifies the book, and is shared automatically by every book in the same folder.
+## 隐私与边界
 
-### 7. A reading workflow, not just a play button
+- 书籍文件在本地打开和解析，不上传到任何自建内容服务器；本产品没有账号体系。
+- 朗读文本会发送到 Microsoft Edge TTS 服务进行语音合成；书籍、书签、笔记和统计留在本地。
+- 合成结果缓存在本机，可在设置中清理；导出的 MP3 完全由你掌控。
+- 请只朗读你有权使用的文件；本产品不提供 DRM 破解或版权内容下载。
 
-Bookmarks, paragraph notes, full-text search, F3 find-next, sleep timer, font size, line spacing, dark/light themes, fullscreen reading, recent files, reading statistics, Chinese/English UI, and keyboard shortcuts—all in one window for finding, reading, listening, noting, and exporting.
+## 下载与价格
 
-### 8. Export a whole book as MP3 for offline listening
+[**Microsoft Store：Ebook Voice Player - Text To Speech Ebook Reader →**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
 
-Export the current book as numbered MP3 files, starting at `段落_0001.mp3`, ready for a phone, MP3 player, or car USB drive. Synthesized audio is cached locally and can be cleared at any time to free space.
-
-## How it compares
-
-> Comparison based on public product pages and Microsoft Store information as of October 2026; prices, features, and sizes may change between versions.
-
-| Product | Price | Voices & languages | Offline | Read-along / chapters | MP3 export | Platform & size |
-|---|---|---|---|---|---|---|
-| **Ebook Voice Player (this app)** | **¥7 one-time, free trial** | **322 / 75 languages & regional accents** | Internet required for synthesis | **Paragraph highlight + auto-scroll / auto chapters** | **Yes** | Windows 10/11, ~194 MB |
-| Ebook to Audio | $24.99 | 9 languages | Fully offline | Yes / Yes | Yes | Windows, ~3.8 GB |
-| NaturalReader | Limited free tier; subscription | 150+ / 20+ languages | Mostly online | Yes / Partial | Paid | Windows / Web / mobile |
-| Speechify | Subscription | Multilingual premium voices, strongest in English | Online | Yes / Partial | Paid | Multi-platform |
-| @Voice Aloud Reader | Free + ads/premium | System TTS; quality depends on engine | Depends on engine | Yes / Yes | WAV | Android |
-| Balabolka | Free | System SAPI voices | Offline | Limited / Limited | Yes | Windows |
-| Edge Read Aloud | Free | 40+ languages | Partially offline | Yes / No library | No | Browser |
-
-### One-line choice
-
-- Want **fully offline, 9 languages, and willing to accept 3.8 GB and $24.99**? Ebook to Audio is a good fit.
-- Want **to read web pages in your browser**? Edge Read Aloud is lighter.
-- Want **system TTS on Android**? @Voice Aloud Reader is the right tool.
-- Want **322 voices, Chinese dialects, chapter follow-along, full-book export, a ¥7 one-time purchase, and a Windows desktop app**? Choose Ebook Voice Player.
-
-### Where we win
-
-**Price:** ¥7 one-time, versus $24.99 upfront or a monthly subscription. Very low cost to try.
-
-**Voice coverage:** 322 voices versus 9 languages; Chinese dialects are labeled separately, so you do not have to guess among dozens of “Chinese female” entries.
-
-**Size and barrier to entry:** About 194 MB, runs on CPU, no GPU and no multi-gigabyte local model download. It installs on older PCs too.
-
-**Workflow completeness:** Many tools stop at “text to MP3.” We cover the whole chain: open book → split chapters → pick voice → read along → take notes → search → sleep timer → export.
-
-**Chinese-language details:** Chinese chapter regex, dialect labels, GBK/Big5 detection, term replacement, and a bilingual UI. These details decide whether a Chinese novel is usable for the long haul.
-
-### Boundaries we admit
-
-- **Internet is required to synthesize new paragraphs:** voices come from Microsoft Edge TTS. Cached paragraphs can play offline, but new paragraphs cannot be generated without a connection.
-- **No OCR for scanned PDFs:** only PDFs with a text layer can be extracted directly.
-- **No DRM ebooks:** use personal, DRM-free files.
-- **Not a native mobile app:** the Microsoft Store listing is the Windows desktop version. The UI adapts to narrow screens, but phones are not the primary target.
-- **The voice list may change:** the 322 voices are provided by edge-tts and may change with Microsoft's service.
-
-## Up and running in 3 minutes
-
-1. Install from [Microsoft Store](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN) and open the app.
-2. Choose `File → Open File` for one book, or `File → Open Folder Library` to treat a whole folder as one book.
-3. Search or preview voices in the right-hand panel and pick one.
-4. Click any paragraph, or press `▶` at the bottom to start; `Space` pauses/resumes.
-5. To listen offline later, use `Tools → Export to Audio Files` to export MP3s.
-
-## Keyboard shortcuts
-
-| Shortcut | Action |
-|---|---|
-| `Space` | Play / pause |
-| `Ctrl + O` | Open file |
-| `Ctrl + D` | Open folder library |
-| `Ctrl + ← / →` | Previous / next file |
-| `Ctrl + ↑ / ↓` | Previous / next paragraph |
-| `Ctrl + F` / `F3` | Search / find next |
-| `Ctrl + B` | Add bookmark |
-| `Ctrl + Shift + B` | View bookmarks |
-| `Ctrl + Shift + N` | Add note |
-| `Ctrl + Shift + M` | View notes |
-| `Ctrl + + / -` | Increase / decrease font size |
-| `F11` / `Esc` | Fullscreen / exit fullscreen |
-
-## Tech stack
-
-- **UI:** Python 3 + Kivy 2.3, responsive desktop/narrow-screen layout
-- **Speech:** edge-tts (Microsoft Edge neural voices), asyncio parallel synthesis
-- **Document parsing:** PyMuPDF / pdfplumber, python-docx, EbookLib, BeautifulSoup
-- **Caching:** SHA-256 content addressing, MP3 validity checks
-- **Performance:** chunked rendering, GC control, playback watchdog, background threads + semaphores
-- **Testing:** pytest coverage for the reader, TTS engine, voice manager, UI components, and responsive layout
-- **Distribution:** MSIX package for Windows 10 version 17763+ / Windows 11, x64
-
-## Privacy and boundaries
-
-- Book files are opened locally and are not uploaded to any self-hosted content server; the app has no account system.
-- Text to be narrated is sent to Microsoft Edge TTS for speech synthesis.
-- Synthesized audio is cached on your device and can be deleted via `Tools → Clear Audio Cache`.
-- Only narrate files you have the right to use; this app does not provide DRM circumvention or copyrighted content downloads.
-
-## Download and pricing
-
-[**Microsoft Store: Ebook Voice Player - Text To Speech Ebook Reader →**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
-
-- China Store price: **¥7**, with a **free trial**; prices in other regions follow the Store listing.
-- Requirements: Windows 10 version 17763 or later / Windows 11, x64.
-- Install size: about **194 MB**.
+- 中国区显示 **¥7**，含**免费试用**；其他地区价格以 Store 页面为准。
+- 系统要求：Windows 10 版本 17763 或更高 / Windows 11，x64。
+- 安装体积：约 **200 MB**。
 
 ---
 
-> **You do not need to wait for another “when I have time” evening.**  
-> Install now and turn your next book into company for the commute, the chores, or bedtime.  
-> [**Get Ebook Voice Player →**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
+> **你不需要再等一个“有空再看”的晚上。**<br>
+> 现在安装，把下一本书变成下一段通勤、家务或睡前的陪伴。<br>
+> [**获取 Ebook Voice Player →**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
 
 ---
 
-### Keywords
+### 关键词
 
-Windows text-to-speech, TTS ebook reader, EPUB to MP3, PDF reader with read aloud, DOCX text to speech,
-Chinese neural voices, Edge TTS desktop app, audiobook player for Windows, read-along highlighting,
-accessible reading for low-vision readers, offline audiobook export, Windows 10/11 MSIX app.
+Windows 文字转语音、TTS 电子书朗读器、EPUB 转 MP3、PDF 朗读、MOBI/AZW3/KFX 阅读器、DOCX 语音朗读、
+中文神经网络语音、Edge TTS 桌面应用、配音工坊、多语种配音、阅读统计、低视力无障碍阅读、
+离线听书导出、Windows 10/11 MSIX 应用。

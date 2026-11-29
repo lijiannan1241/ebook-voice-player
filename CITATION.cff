@@ -2,13 +2,15 @@ cff-version: 1.2.0
 message: "If you reference this project, please cite it as below."
 title: "Ebook Voice Player"
 abstract: >-
-  Ebook Voice Player is a Windows text-to-speech (TTS) ebook reader that opens
-  TXT, DOCX, PDF, EPUB and HTML books, reads them aloud with 322 neural voices
-  across 75 languages, highlights the paragraph being spoken, and exports
-  narration to MP3. This repository hosts the product website and the bilingual
-  guide library.
-version: 1.0.1.0
-date-released: "2026-10-25"
+  Ebook Voice Player is a Windows text-to-speech (TTS) ebook reader and dubbing
+  studio that opens 13 ebook format families (EPUB, PDF, MOBI/AZW3/KF8, KFX,
+  TXT, DOCX/DOC, RTF, FB2, ODT, HTML, ZIP and more), reads them aloud with 322
+  neural voices across 75 languages, highlights the spoken sentence and word,
+  and exports narration to MP3 with SRT/LRC subtitles. It also includes a Voice
+  Studio and a Reading Hub. This repository hosts the product website and the
+  bilingual guide library.
+version: 1.8.0
+date-released: "2026-11-25"
 type: software
 license: Apache-2.0
 repository-code: "https://github.com/lijiannan1241/ebook-voice-player"
@@ -22,6 +24,9 @@ keywords:
   - pdf-reader
   - chinese-tts
   - edge-tts
+  - kindle
+  - voice-studio
+  - reading-analytics
   - accessibility
   - windows-app
 authors:
@@ -31,8 +36,8 @@ authors:
 preferred-citation:
   type: software
   title: "Ebook Voice Player"
-  version: 1.0.1.0
-  date-released: "2026-10-25"
+  version: 1.8.0
+  date-released: "2026-11-25"
   repository-code: "https://github.com/lijiannan1241/ebook-voice-player"
   url: "https://lijiannan1241.github.io/ebook-voice-player/"
   authors:

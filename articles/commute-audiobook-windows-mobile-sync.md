@@ -36,7 +36,7 @@ og_description: "上班族实测：电脑端批量导入电子书→按章导出
           <tr><th>环节</th><th>工具</th><th>核心作用</th><th>关键设置</th></tr>
         </thead>
         <tbody>
-          <tr><td>电脑端<br>（重活）</td><td><strong>Ebook Voice Player</strong><br>(微软商店)</td><td>批量导入 EPUB/PDF/DOCX/TXT/HTML<br>智能识别章节、校对目录<br>按章节导出高质量 MP3<br>自动写入 ID3 标签（书名/章节/封面）</td><td>语音：晓晓/云扬<br>语速：1.1×<br>✅ 按章拆分<br>✅ 裁剪静音<br>✅ 写 ID3</td></tr>
+          <tr><td>电脑端<br>（重活）</td><td><strong>Ebook Voice Player</strong><br>(微软商店)</td><td>批量导入 EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP<br>智能识别章节、校对目录<br>按章节导出高质量 MP3<br>自动写入 ID3 标签（书名/章节/封面）</td><td>语音：晓晓/云扬<br>语速：1.1×<br>✅ 按章拆分<br>✅ 裁剪静音<br>✅ 写 ID3</td></tr>
           <tr><td>传输</td><td>数据线 / 微信传输助手 / Telegram / 网盘同步盘</td><td>把导出的 MP3 文件夹传到手机</td><td>建议：按“书名/章节.mp3”文件夹结构传输</td></tr>
           <tr><td>手机端<br>（轻活）</td><td>Android:<br><strong>Smart AudioBook Player</strong><br>iOS:<br><strong>Apple Books / Voice Audiobook Player</strong></td><td>识别章节树、倍速 0.5-3.0×<br>睡眠定时、书签、笔记<br>蓝牙耳机/车载蓝牙控制<br>进度自动保存、跨设备同步(需登录)</td><td>扫描文件夹自动建书架<br>设置：跳过静音、变调、均衡器</td></tr>
         </tbody>

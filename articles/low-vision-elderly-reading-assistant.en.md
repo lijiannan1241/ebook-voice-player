@@ -13,6 +13,7 @@ og_description: "Low vision/presbyopia/reading fatigue savior: Font 36px/Line 2.
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Accessibility Reading</p>
     <h1>Best Reading Aid for Low Vision & Elderly: Large Font + Voice Sync on Windows</h1>
     <p>Finding ebook software for parents, elders, low-vision friends? Text too small, screen too bright, UI too complex. Ebook Voice Player: Font/Line/Para Spacing Independent, Voice Sync Highlight, One-Click MP3 to Phone/Feature Phone. No Ads, No Account, Zero Config. Install → Use.</p>
+    <p><strong>v1.8.0 note:</strong> all four themes now reach WCAG AAA body contrast (≥ 7:1), with sentence fill + word outline highlighting and click-to-read. The Voice Studio accessible-reading scenario and the Reading Hub cross-book notes make long sessions easier to continue.</p>
   </div>
 </section>
 

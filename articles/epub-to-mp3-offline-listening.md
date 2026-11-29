@@ -13,6 +13,7 @@ og_description: "详细图文教程：用Ebook Voice Player把EPUB按章节导�
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 实操教程</p>
     <h1>如何把EPUB转成MP3在手机听？零成本离线听书全流程实操</h1>
     <p>别再上传隐私书籍到在线转换网站了。本文教你用本地软件把EPUB按章节导出高质量MP3，手机一传即听，通勤跑步睡前都能用。</p>
+    <p><strong>v1.8.0 补充：</strong>同一套本地导出流程也适用于 MOBI/AZW3/KF8、KFX、TXT、DOCX、RTF、FB2、ODT、HTML 和 ZIP；Kindle/KFX 会重排为纯文字，不保留插图与版式。若要给脚本或台词配音，可改用配音工坊，导出 MP3/WAV 与 SRT/LRC。</p>
   </div>
 </section>
 

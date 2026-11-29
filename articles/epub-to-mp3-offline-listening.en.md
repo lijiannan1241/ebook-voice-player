@@ -13,6 +13,7 @@ og_description: "Detailed tutorial: Convert EPUB to chapter-split MP3 with Ebook
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Practical Tutorial</p>
     <h1>How to Convert EPUB to MP3 for Offline Mobile Listening: Zero-Cost, Privacy-Safe Workflow</h1>
     <p>Stop uploading private books to online converters. This guide shows you how to use local software to export EPUBs as chapter-split MP3s, transfer to phone, and listen offline—commute, run, bedtime, all covered.</p>
+    <p><strong>v1.8.0 note:</strong> the same local export flow also works for MOBI/AZW3/KF8, KFX, TXT, DOCX, RTF, FB2, ODT, HTML and ZIP. Kindle/KFX books are reflowed to plain text without images or original layout. For scripts and dialogue, use Voice Studio to export MP3/WAV with SRT/LRC.</p>
   </div>
 </section>
 

@@ -1,12 +1,12 @@
 # Jekyll configuration for Ebook Voice Player
 title: "Ebook Voice Player"
-description: "Text-to-speech ebook reader for Windows. Turn TXT, DOCX, PDF, EPUB and HTML books into natural speech with 322 neural voices across 75 languages."
+description: "Text-to-speech ebook reader for Windows. Turn EPUB, PDF, MOBI/AZW3, KFX, TXT, DOCX, RTF, FB2, ODT, HTML and ZIP books into natural speech with 322 neural voices across 75 languages."
 url: "https://lijiannan1241.github.io"
 baseurl: "/ebook-voice-player"
 
 # Site metadata
 app_name: "Ebook Voice Player"
-app_version: "1.0.1.0"
+app_version: "1.8.0"
 publisher: "nannan2008"
 # Price shown on site and in SoftwareApplication JSON-LD offers.
 # Source: README "¥7 one-time purchase". If Store price changes, edit here only.

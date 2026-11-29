@@ -13,6 +13,7 @@ og_description: "Tested 4 Windows TTS readers on voice quality, format support, 
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> In-depth Review</p>
     <h1>Best Windows Ebook Reader with TTS: 2026 Hands-on Comparison & Pitfall Guide</h1>
     <p>Spent two weeks testing every major Windows TTS reader. This post lays out all the pits I fell into and the data I compared, so you don't have to repeat the work. Rated on <strong>voice quality, format support, export capability, privacy</strong>.</p>
+    <p><strong>v1.8.0 correction:</strong> the format row below now reflects 13 families / 26 extensions, including MOBI/AZW3/KF8, KFX, RTF, FB2, ODT and ZIP, plus the standalone Voice Studio and Reading Hub. DRM books are still rejected and scanned PDFs still need OCR.</p>
   </div>
 </section>
 
@@ -38,7 +39,7 @@ og_description: "Tested 4 Windows TTS readers on voice quality, format support, 
         </thead>
         <tbody>
           <tr><th>Chinese Voice Quality</th><td>⭐⭐⭐⭐⭐ Native Edge TTS: Xiaoxiao, Yunxi, Xiaoyi</td><td>⭐⭐⭐⭐ Same engine but no offline/export</td><td>⭐⭐ Relies on SAPI5, Chinese voices need manual setup</td><td>⭐⭐⭐ Premium voices behind subscription</td></tr>
-          <tr><th>Format Support</th><td>⭐⭐⭐⭐⭐ TXT/DOCX/PDF/EPUB/HTML native</td><td>⭐⭐ Web/PDF only, EPUB needs extension</td><td>⭐⭐⭐⭐ Many formats but EPUB parsing breaks</td><td>⭐⭐⭐ Free tier limits formats</td></tr>
+          <tr><th>Format Support</th><td>⭐⭐⭐⭐⭐ EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP native</td><td>⭐⭐ Web/PDF only, EPUB needs extension</td><td>⭐⭐⭐⭐ Many formats but EPUB parsing breaks</td><td>⭐⭐⭐ Free tier limits formats</td></tr>
           <tr><th>Chapters/Bookmarks/Notes</th><td>⭐⭐⭐⭐⭐ Native chapter tree, bookmarks, notes, search</td><td>⭐ None</td><td>⭐⭐ Bookmarks only, no notes, weak search</td><td>⭐⭐ Free tier no notes</td></tr>
           <tr><th>MP3 Export</th><td>⭐⭐⭐⭐⭐ Full book / per chapter, speed, silence trim</td><td>❌ Not supported</td><td>⭐⭐⭐ Supported but manual encoder config</td><td>⭐⭐ Free tier time-limited, watermarked</td></tr>
           <tr><th>Offline/Privacy</th><td>⭐⭐⭐⭐⭐ Local parse, only synthesis text hits cloud, no account/telemetry</td><td>⭐⭐⭐ Requires Microsoft account, browser process</td><td>⭐⭐⭐⭐ Fully offline with local voices</td><td>⭐⭐ Account required, cloud processing, telemetry</td></tr>

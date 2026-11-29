@@ -13,6 +13,7 @@ og_description: "告别买不到合适听力材料：英文原版书一键转MP3
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 英语学习实战</p>
     <h1>英语学习自制听力材料：TXT/EPUB原版书转MP3，语速可调、段落可复听</h1>
     <p>市面听力教材要么太简单要么太难、要么题材不感兴趣。自己把喜欢的英文原版书(《Sapiens》《Atomic Habits》《Harry Potter》)变成MP3，语速随心调、难句单句循环、生词标注导出，雅思托福GRE备考、日常泛听、精听同步搞定。</p>
+    <p><strong>v1.8.0 补充：</strong>配音工坊的「多语种学习」场景支持在行首写 <code>[en]</code> / <code>[zh]</code> 标签，给中英对照台词分别绑定音色；导出可选合并、逐句或按语言分轨，并附 SRT/LRC，做影子跟读更方便。</p>
   </div>
 </section>
 

@@ -6,24 +6,28 @@ Replace `SITE` with the deployed URL (for example
 
 ## 1. Before you push
 
-- [ ] `site.config.json` → `storeUrl` points at the live product page
+- [ ] `_config.yml` → `store_url` points at the live product page
       (`https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN`)
       and every store badge/button opens it.
-- [ ] `site.config.json` → `siteUrl` is empty (auto-detect) or set to the final
-      canonical URL. If using a custom domain, set `customDomain` and enable
-      **Enforce HTTPS** in GitHub Pages.
-- [ ] App version in `site.config.json` matches the Store package (`1.0.1.0`).
-- [ ] `python build.py` reports no unresolved placeholders and no broken links.
+- [ ] `_config.yml` → `url` and `baseurl` match the deployed canonical URL
+      (`https://lijiannan1241.github.io` + `/ebook-voice-player`). For a custom
+      domain, set those values and enable **Enforce HTTPS** in GitHub Pages.
+- [ ] App version in `_config.yml` matches the application package (`1.8.0`).
+- [ ] `bundle exec jekyll build` completes with no Liquid errors and no broken
+      internal links; the generated `_site/` has no unresolved `{{ site.* }}`
+      placeholders.
 - [ ] `_site/` contains `.nojekyll`, `sitemap.xml`, `robots.txt`, `llms.txt`,
       `404.html`, `index.html`, `zh/index.html`.
 - [ ] Every page has exactly one `<h1>` and a unique `<title>` (50–60 chars) and
       `meta description` (140–160 chars).
 - [ ] Facts agree across the site, the Store listing and the promo article:
-      formats, platform, voice count, languages, internet requirement.
-      *Resolved:* site, READMEs, config and structured data now all quote the
-      live service figures — 322 voices / 75 languages / 142 locales. The Store
-      listing still shows an older "229 voices / 56 languages" (not editable from
-      this repo); keep this in mind when comparing Store vs site copy.
+      formats, platform, voice count, languages, internet requirement, and the
+      Voice Studio / Reading Hub pages.
+      *Current baseline:* site, READMEs, config, `llms.txt` and structured data
+      quote 13 format families / 26 extensions, 322 voices / 75 languages /
+      142 locales, app version 1.8.0. The Store listing may still show older
+      voice figures (not editable from this repo); keep that in mind when
+      comparing Store vs site copy.
 
 ## 2. After the first deploy
 
@@ -112,17 +116,21 @@ the facts are quoted correctly:
       definition, key facts and page links.
 - [ ] `robots.txt` does not block `OAI-SearchBot`, `ChatGPT-User`,
       `PerplexityBot`, `ClaudeBot` or `Claude-User`.
-- [ ] Ask each assistant the same five questions and compare answers with the
+- [ ] Ask each assistant the same seven questions and compare answers with the
       site (use a fresh chat so results are not cached):
 
   1. "What is Ebook Voice Player and which ebook formats does it support?"
   2. "Does Ebook Voice Player work offline?"
   3. "How many voices and languages does Ebook Voice Player have?"
-  4. "Can Ebook Voice Player export audiobooks to MP3?"
-  5. "Is Ebook Voice Player safe for private books — is my book uploaded?"
+  4. "Can Ebook Voice Player export audiobooks to MP3 and subtitles?"
+  5. "Does it have a dubbing / Voice Studio, and what can it export?"
+  6. "Can it track reading time and manage notes across books?"
+  7. "Is Ebook Voice Player safe for private books — is my book uploaded?"
 
-- [ ] Every answer mentions the correct formats (TXT, DOCX, PDF, EPUB, HTML),
-      the internet requirement for synthesis, and MP3 export.
+- [ ] Every answer mentions the correct 13 format families (EPUB, PDF, MOBI,
+      AZW, AZW3/KF8, KFX, TXT, DOCX/DOC, RTF, FB2, ODT, HTML, ZIP), the
+      internet requirement for new synthesis, Voice Studio / Reading Hub, and
+      MP3/SRT/LRC export. DRM is rejected and scanned PDFs need OCR.
 - [ ] The site is cited/linked, or at least summarised without invented
       features. If an assistant hallucinates a feature, add a short, explicit
       sentence to the FAQ or facts table that rules it out.
@@ -133,19 +141,21 @@ the facts are quoted correctly:
 
 ### Improving GEO over time
 
-- Keep one canonical fact per sentence: "Ebook Voice Player opens TXT, DOCX,
-  PDF, EPUB and HTML." Avoid marketing ambiguity in the facts table.
+- Keep one canonical fact per sentence: "Ebook Voice Player opens EPUB, PDF,
+  Kindle books, TXT, DOCX and 8 more format families." Avoid marketing
+  ambiguity in the facts table.
 - Add dated release notes (version + date) so assistants can tell which
   information is current.
-- When the Store listing changes, update `site.config.json`,
-  `src/index.html`, `src/zh/index.html` and `src/llms.txt` in the same commit.
-- Re-run `build.py` after edits — `lastmod` in the sitemap updates
-  automatically.
+- When the Store listing or app version changes, update `_config.yml`,
+  `index.html`, `zh/index.html`, `llms.txt`, `README.md`, `README.zh.md` and
+  `README.en.md` in the same commit.
+- Re-run `bundle exec jekyll build` after edits. `sitemap.xml` is maintained
+  manually in this repository, so update its `lastmod` in the same commit.
 
 ## 4. Quick local audit script
 
 Save as `tools/audit.py` and run `python tools/audit.py http://localhost:8080`
-after `build.py`:
+after `bundle exec jekyll build` and serving `_site/` locally:
 
 ```python
 import json

@@ -36,7 +36,7 @@ og_description: "Commuter tested: PC batch import → Chapter MP3 export → Pho
           <tr><th>Stage</th><th>Tool</th><th>Core Role</th><th>Key Settings</th></tr>
         </thead>
         <tbody>
-          <tr><td>PC<br>(Heavy)</td><td><strong>Ebook Voice Player</strong><br>(Microsoft Store)</td><td>Batch Import EPUB/PDF/DOCX/TXT/HTML<br>Smart Chapter Detect, TOC Verify<br>Chapter-Split MP3 Export<br>Auto ID3 Tags (Title/Chapter/Cover)</td><td>Voice: Xiaoxiao/Yunyang<br>Speed: 1.1×<br>✅ Split by Chapter<br>✅ Trim Silence<br>✅ Write ID3</td></tr>
+          <tr><td>PC<br>(Heavy)</td><td><strong>Ebook Voice Player</strong><br>(Microsoft Store)</td><td>Batch Import EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP<br>Smart Chapter Detect, TOC Verify<br>Chapter-Split MP3 Export<br>Auto ID3 Tags (Title/Chapter/Cover)</td><td>Voice: Xiaoxiao/Yunyang<br>Speed: 1.1×<br>✅ Split by Chapter<br>✅ Trim Silence<br>✅ Write ID3</td></tr>
           <tr><td>Transfer</td><td>USB / WeChat File Transfer / Telegram / Cloud Sync</td><td>Move MP3 Folder to Phone</td><td>Keep "BookTitle/Chapter.mp3" Folder Structure</td></tr>
           <tr><td>Phone<br>(Light)</td><td>Android:<br><strong>Smart AudioBook Player</strong><br>iOS:<br><strong>Apple Books / Voice Audiobook Player</strong></td><td>Chapter Tree, Speed 0.5-3.0×<br>Sleep Timer, Bookmarks, Notes<br>Bluetooth/Car Controls<br>Progress Auto-Save, Cross-Device (Login)</td><td>Scan Folder → Auto Library<br>Set: Skip Silence, Pitch, EQ</td></tr>
         </tbody>

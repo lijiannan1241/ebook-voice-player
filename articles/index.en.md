@@ -14,6 +14,7 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Official Guide Collection</p>
     <h1>Ebook Voice Player Complete Guide Collection: 10 Deep-Dive Tutorials from Selection to Mastery</h1>
     <p>Six months of pitfalls, competitor testing, real-world trials with colleagues/parents/friends — distilled into 10 Core Scenarios. Commuter, English Learner, Office Worker, Insomniac, Elderly Care, Privacy Geek — this collection is your <strong>Offline Manual</strong>. <strong>Ctrl+D Bookmark</strong>, Click the Scenario You Need.</p>
+    <p><strong>Updated for v1.8.0:</strong> the app now supports 13 ebook format families (EPUB / PDF / MOBI / AZW3 / KFX / TXT / DOCX / RTF / FB2 / ODT / HTML / ZIP and more), a standalone Voice Studio (multilingual learning / game dubbing / text narration / accessible reading), a Reading Hub with listening statistics and cross-book notes, precise resume anchors, and SRT/LRC subtitle export. The steps and format wording below follow this release.</p>
   </div>
 </section>
 
@@ -104,7 +105,7 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
       <h2>🎯 Quick Start: Three Steps to Core Flow</h2>
       <ol>
         <li><strong>Install</strong>: Microsoft Store Search <strong>Ebook Voice Player</strong> or <a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener">Direct Link</a> → Free Trial Full Features</li>
-        <li><strong>Import</strong>: Drag EPUB/PDF/DOCX/TXT/HTML In, or "Add Folder" Batch Library Build</li>
+        <li><strong>Import</strong>: Drag EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP In, or "Add Folder" Batch Library Build</li>
         <li><strong>Listen/Export</strong>: Pick Voice (CN Xiaoxiao/Yunxi/Yunyang/Xiaoyi, EN Aria/Guy/Jenny) → Set Speed → Play / Export MP3 → Phone</li>
       </ol>
 
@@ -230,6 +231,7 @@ og_description: "Official 10 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
 • New Feature Release → Update Relevant Article + Collection Nav Table<br>
 • Major Version (v1.1/v2.0) → Full Rewrite, Fresh Screenshots/Params<br>
 • High-Frequency Questions → Added to Article FAQs<br>
+• v1.8.0 Voice Studio, Reading Hub and Kindle/KFX support → already reflected in this collection<br>
 Tip: Star <a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noopener">GitHub Repo</a> or Watch Releases for Update Alerts.</p></div>
       </details>
 

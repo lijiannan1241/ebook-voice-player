@@ -13,6 +13,7 @@ og_description: "深度对比4款Windows TTS阅读器，实测语音质量、格
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 深度评测</p>
     <h1>Windows电子书朗读软件哪个好用？2026年实测对比与避坑指南</h1>
     <p>花了两周时间把市面上主流的Windows TTS阅读器跑了一遍，这篇把踩过的坑、对比过的数据都摆出来，省得你重复造轮子。</p>
+    <p><strong>v1.8.0 校正：</strong>下表格式口径已更新——Ebook Voice Player 现支持 13 类 / 26 个扩展名，含 MOBI/AZW3/KF8、KFX、RTF、FB2、ODT、ZIP；并提供独立配音工坊与阅读中心。DRM 书仍会被拒绝，扫描版 PDF 仍需 OCR。</p>
   </div>
 </section>
 
@@ -38,7 +39,7 @@ og_description: "深度对比4款Windows TTS阅读器，实测语音质量、格
         </thead>
         <tbody>
           <tr><th>中文语音质量</th><td>⭐⭐⭐⭐⭐ 微软Edge TTS原生，晓晓/云希/晓伊原生语调</td><td>⭐⭐⭐⭐ 同源但无法离线、无法导出</td><td>⭐⭐ 依赖SAPI5语音包，中文语音需单独下载配置</td><td>⭐⭐⭐ 部分高级语音需付费订阅</td></tr>
-          <tr><th>格式支持</th><td>⭐⭐⭐⭐⭐ TXT/DOCX/PDF/EPUB/HTML 全原生解析</td><td>⭐⭐ 仅网页/PDF，EPUB需插件</td><td>⭐⭐⭐⭐ 支持多但EPUB解析易乱码</td><td>⭐⭐⭐ 免费版限制格式</td></tr>
+          <tr><th>格式支持</th><td>⭐⭐⭐⭐⭐ EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP 全原生解析</td><td>⭐⭐ 仅网页/PDF，EPUB需插件</td><td>⭐⭐⭐⭐ 支持多但EPUB解析易乱码</td><td>⭐⭐⭐ 免费版限制格式</td></tr>
           <tr><th>章节/书签/笔记</th><td>⭐⭐⭐⭐⭐ 原生章节树、书签笔记、全文搜索</td><td>⭐ 无章节、无书签、无笔记</td><td>⭐⭐ 有书签但无笔记、搜索弱</td><td>⭐⭐ 免费版无笔记</td></tr>
           <tr><th>MP3导出</th><td>⭐⭐⭐⭐⭐ 全书/按章导出，可选语速、静音裁剪</td><td>❌ 不支持导出</td><td>⭐⭐⭐ 支持但需手动配置编码器</td><td>⭐⭐ 免费版限时长/有水印</td></tr>
           <tr><th>离线/隐私</th><td>⭐⭐⭐⭐⭐ 书籍本地解析，仅合成请联网，无账号无遥测</td><td>⭐⭐⭐ 需登录微软账号，浏览器进程</td><td>⭐⭐⭐⭐ 完全离线（用本地语音包时）</td><td>⭐⭐ 需登录，云端处理，有遥测</td></tr>

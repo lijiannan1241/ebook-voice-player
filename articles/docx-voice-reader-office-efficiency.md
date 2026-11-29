@@ -13,6 +13,7 @@ og_description: "Word文档秒变有声书：保留标题层级/表格/代码/�
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 办公效率实测</p>
     <h1>DOCX文档语音朗读办公神器：合同报告方案听完不费眼，倍速通勤刷完</h1>
     <p>每天几十页 Word 文档刷眼睛酸？合同条款、研报分析、技术方案、会议纪要全拖进 Ebook Voice Player：保留文档结构、章节跳转、书签笔记、一键导出 MP3 通勤听。办公阅读效率提升 3 倍，免费试用无广告。</p>
+    <p><strong>v1.8.0 补充：</strong>除 DOCX 外，现在也支持 DOC、RTF、ODT 与 FB2；阅读中心可汇总所有文档的笔记和书签并导出 Markdown/JSON，配音工坊则适合把会议纪要或培训稿直接做成可分享音频。</p>
   </div>
 </section>
 

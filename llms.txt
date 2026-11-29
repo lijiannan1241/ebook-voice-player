@@ -3,24 +3,32 @@
 ---
 # Ebook Voice Player
 
-> Ebook Voice Player is a text-to-speech ebook reader for Windows 10 and Windows 11 (x64). It opens TXT, DOCX, PDF, EPUB and HTML books, reads them aloud with 322 neural voices across 75 languages, highlights the paragraph being spoken, and can export narration to MP3.
+> Ebook Voice Player is a Windows 10/11 (x64) text-to-speech ebook reader and dubbing studio. It opens 13 ebook format families (26 extensions) — EPUB, PDF, MOBI/AZW3/KF8, KFX, TXT, DOCX/DOC, RTF, FB2, ODT, HTML and ZIP — reads them aloud with 322 neural voices across 75 languages and 142 regional locales, highlights the spoken sentence and word, and exports narration to MP3 with SRT/LRC subtitles.
 
 ## Key facts
 
 - **App name:** Ebook Voice Player
 - **Current version:** {{ site.app_version }}
 - **Platform:** Windows 10 version 1809 (build 17763) or later, Windows 11; x64
-- **Distribution:** signed MSIX package in the Microsoft Store
+- **Distribution:** signed MSIX package in the Microsoft Store; a per-user Windows installer is also available
 - **Publisher:** {{ site.publisher }}
-- **Supported book formats:** TXT, DOCX, PDF, EPUB, HTML
-- **Voices:** 322 neural voices
+- **Supported book formats:** 13 families / 26 extensions: EPUB, PDF, MOBI, AZW, AZW3/KF8, KFX, TXT, DOCX/DOC, RTF, FB2, ODT, HTML, ZIP; wrong extensions are handled by header sniffing
+- **Voices:** 322 neural voices, grouped by country and region
 - **Languages:** 75 languages, 142 regional locales
 - **Interface languages:** English, Simplified Chinese
-- **Core features:** paragraph highlighting, automatic chapter detection, chapter and paragraph navigation, adjustable speed, text size and line spacing, bookmarks, notes, in-book search, sleep timer, MP3 export
-- **Internet:** required for speech synthesis; exported MP3 files play offline
+- **Pages:** library, reader, resource discovery, Voice Studio, Reading Hub, settings, export/convert dialogs
+- **Core reading features:** automatic chapter detection, TOC and paragraph navigation, sentence + word highlighting, click-to-read, cross-chapter search, precise five-level resume anchors, four high-contrast themes, adjustable typography, sleep timer
+- **Voice Studio (`Ctrl+6`):** four scenarios — multilingual learning, game dubbing, plain-text narration, accessible reading; language- or character-to-voice binding; merged, per-sentence or per-role MP3/WAV export with optional SRT/LRC
+- **Reading Hub (`Ctrl+7`):** today / 7-day / lifetime listening time, streaks, per-book rankings, cross-book notes and bookmarks with Markdown/JSON export
+- **Library:** covers, tags, sorting, metadata editing and deletion; title/author/tag search
+- **Resource discovery (`Ctrl+5`):** public-domain catalogs, details and TOC previews, text samples, voice previews, favorites and attribution
+- **Audio export:** whole book, per chapter or per sentence MP3; CBR frame joining, ID3v2.4 chapters and covers; separate SRT/LRC subtitles
+- **Performance:** single asyncio loop + single QThread, AIMD adaptive concurrency (2–12, default 6), SHA-256 content-addressed cache with 2 GB LRU quota, pre-warming and prefetching, dual-deck playback
+- **Internet:** required for new speech synthesis; cached audio and exports play offline; Windows SAPI fallback when offline
 - **Accounts:** none required
-- **Data handling:** books are parsed locally; only the text selected for narration is sent to the Microsoft Edge online text-to-speech service. No telemetry or advertising SDKs.
-- **System requirements:** Windows 10 1809+ or Windows 11, x64 processor, internet connection, audio output device
+- **Data handling:** books are parsed locally; only the text selected for narration is sent to the Microsoft Edge online text-to-speech service. No telemetry or advertising SDKs. Data lives in `%LOCALAPPDATA%\EbookVoice`.
+- **Boundaries:** no DRM removal, no OCR for scanned PDFs, Kindle/KFX are reflowed plain text without original images or layout
+- **System requirements:** Windows 10 1809+ or Windows 11, x64 processor, internet connection for synthesis, audio output device
 
 ## Pages
 
@@ -28,12 +36,14 @@
 - [中文首页]({{ site.url }}{{ site.baseurl }}/zh/): Simplified Chinese version of the product page.
 - [Support]({{ site.url }}{{ site.baseurl }}/support/): system requirements, troubleshooting missing audio, book formats, MP3 export, contact.
 - [Privacy policy]({{ site.url }}{{ site.baseurl }}/privacy/): what stays on the device and what is sent to the speech service.
+- [Guide library (EN)]({{ site.url }}{{ site.baseurl }}/articles/): 10 English hands-on guides.
+- [指南合集（中文）]({{ site.url }}{{ site.baseurl }}/zh/articles/): 10 篇中文实战指南。
 - [Product facts]({{ site.url }}{{ site.baseurl }}/#facts): compact specification table.
-- [FAQ]({{ site.url }}{{ site.baseurl }}/#faq): direct answers about formats, offline use, voices, export and system requirements.
+- [FAQ]({{ site.url }}{{ site.baseurl }}/#faq): direct answers about formats, offline use, voices, Voice Studio, Reading Hub, export and system requirements.
 
 ## About the product
 
-Ebook Voice Player is aimed at readers who want to keep reading while commuting, doing chores, studying or resting their eyes. Unlike tools that convert a book into an audio file before playback begins, the app reads the visible text in place: the current paragraph is highlighted as it is spoken, chapters are detected from the book structure, and playback can start from any paragraph.
+Ebook Voice Player is aimed at readers who want to keep reading while commuting, doing chores, studying or resting their eyes, and at creators who need to turn scripts or dialogue into local audio files. Unlike tools that convert a book into an audio file before playback begins, the app reads the visible text in place: the current sentence and word are highlighted, chapters are detected from the book structure, and playback can start from any character. Voice Studio separates dubbing from reading, while the Reading Hub keeps lifetime statistics and annotations across the whole library.
 
 Speech is generated on demand by an online neural text-to-speech service, so the app does not ship voice models locally and needs a network connection for new audio. Books themselves are opened and parsed on the device. Users who need offline listening can export chapters or the whole book to MP3.
 

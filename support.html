@@ -37,9 +37,9 @@ footer_note: "Independent app. Microsoft, Windows and Microsoft Store are tradem
       <h2>Getting started</h2>
       <ol>
         <li>Install {{ site.app_name }} from the Microsoft Store and open it.</li>
-        <li>Choose <strong>File → Open book</strong> and select a TXT, DOCX, PDF, EPUB or HTML file.</li>
-        <li>Pick a voice in the voice panel and set the speed you like.</li>
-        <li>Press play, or click any paragraph to start reading from there.</li>
+        <li>Use the top bar <strong>Import</strong> or <strong>Folder</strong> button, then select an EPUB, PDF, Kindle, TXT, DOCX, RTF, FB2, ODT, HTML or ZIP file.</li>
+        <li>Pick a voice in the voice panel by country and region, preview it, and set the speed.</li>
+        <li>Press play, or click any paragraph to start reading from there. Use <strong>Voice Studio</strong> (`Ctrl+6`) for scripts and <strong>Reading stats</strong> (`Ctrl+7`) for your reading history.</li>
       </ol>
 
       <h2>System requirements</h2>
@@ -49,7 +49,7 @@ footer_note: "Independent app. Microsoft, Windows and Microsoft Store are tradem
         <li>An internet connection for speech synthesis</li>
         <li>An audio output device</li>
       </ul>
-      <p>The app is installed as a signed MSIX package. Updates are delivered through the Microsoft Store.</p>
+      <p>The Microsoft Store build is a signed MSIX package; a per-user Windows installer is also available. Speech can fall back to the local Windows SAPI engine when the network is unavailable, with sentence-level rather than word-level highlighting.</p>
 
       <h2>No sound when I press play</h2>
       <ul>
@@ -61,20 +61,27 @@ footer_note: "Independent app. Microsoft, Windows and Microsoft Store are tradem
 
       <h2>A book will not open or looks empty</h2>
       <ul>
-        <li><strong>DRM-protected</strong> EPUB and PDF files cannot be opened. Use a DRM-free copy.</li>
+        <li><strong>DRM-protected</strong> books are rejected with a clear message. Use a DRM-free copy of the file.</li>
         <li>A PDF that contains only scanned page images has no text layer to read. Ebook Voice Player does not perform OCR.</li>
+        <li>Kindle and KFX books are decoded locally into reflowed plain text; original images and layout are not preserved. If a KFX book extracts poorly, convert it to EPUB with Calibre first.</li>
         <li>Very large books can take a few seconds to parse. Wait for the chapter list to appear before pressing play.</li>
         <li>If the layout looks wrong, try re-opening the file; if it persists, the file structure may be unusual.</li>
       </ul>
 
+      <h2>How do I dub a script instead of a book?</h2>
+      <p>Open <strong>Voice Studio</strong> with <code>Ctrl+6</code>. Choose one of four scenarios — multilingual learning, game dubbing, plain-text narration or accessible reading. Use <code>[fr]</code>-style line prefixes for languages or <code>角色：台词</code> for characters, select the country/region voice for each line, preview the first sentence, then export merged, per-sentence or per-role MP3/WAV with optional SRT/LRC subtitles.</p>
+
+      <h2>Where can I see reading time and notes?</h2>
+      <p>Open the <strong>Reading Hub</strong> with <code>Ctrl+7</code>. It shows today, 7-day and lifetime listening time, streaks and per-book rankings. Notes and bookmarks from every book are collected in one list with jump-back, deletion and Markdown/JSON export. Book positions use five-level text anchors, so re-importing a book still restores the exact paragraph and second.</p>
+
       <h2>Where are exported MP3 files saved?</h2>
-      <p>Exports are written to the folder you choose in the export dialog. If you cannot find a file, search for the book title in File Explorer or export again and note the destination folder.</p>
+      <p>Exports are written to the folder you choose in the export dialog. You can export the whole book, per chapter or per sentence; ID3v2.4 chapter markers and covers are written into the MP3, and SRT/LRC subtitles are separate files. If you cannot find a file, search for the book title in File Explorer or export again and note the destination folder.</p>
 
       <h2>How do I change the interface language?</h2>
       <p>Open the <strong>Language</strong> menu and choose English or 简体中文. The change applies immediately and is remembered for the next session.</p>
 
       <h2>How do I remove my data?</h2>
-      <p>Books are not copied into the app; they stay wherever you opened them. Settings, bookmarks, notes and the speech cache are stored in your Windows user profile. Uninstalling the app removes the program; to remove the remaining data, delete the app's data folder under <code>%APPDATA%</code> after uninstalling.</p>
+      <p>Books are not copied into the app; they stay wherever you opened them. Settings, bookmarks, notes, reading sessions and the speech cache are stored in <code>%LOCALAPPDATA%\EbookVoice</code> (or the folder set by <code>EBOOKVOICE_HOME</code>). Uninstalling the app removes the program; to remove the remaining data, delete that folder after uninstalling.</p>
 
       <h2>Contact</h2>
       <p>For installation problems, refunds or account questions, use the support link on the {{ site.app_name }} product page in the Microsoft Store. When reporting a problem, include the app version ({{ site.app_version }}), your Windows version, the book format, and what you expected to happen.</p>
