@@ -3,6 +3,7 @@ source "https://rubygems.org"
 # Jekyll version for GitHub Pages compatibility
 gem "jekyll", "~> 3.9"
 gem "base64"
+gem "bigdecimal"
 gem "csv" 
 gem "logger"
 
