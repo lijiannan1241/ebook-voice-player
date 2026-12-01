@@ -2,6 +2,9 @@ source "https://rubygems.org"
 
 # Jekyll version for GitHub Pages compatibility
 gem "jekyll", "~> 3.9"
+gem "base64"
+gem "csv" 
+gem "logger"
 
 # GitHub Pages compatible plugins
 group :jekyll_plugins do
