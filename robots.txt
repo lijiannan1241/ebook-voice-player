@@ -1,3 +1,11 @@
+---
+# The Cloudflare Pages build regenerates these two files by stripping the
+# front matter and copying the body verbatim (no Liquid pass), so the front
+# matter must stay: without it that step emits an empty file. Keep the URLs
+# below hard-coded; layout:null stops GitHub Pages from wrapping the body in
+# the site layout.
+layout: null
+---
 # robots.txt for the official Ebook Voice Player website.
 # AI search and assistant crawlers are welcome; see /llms.txt for a summary.
 
