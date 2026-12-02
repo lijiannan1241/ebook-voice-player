@@ -64,6 +64,9 @@ og_description: "语言、音色、语速、停顿四列，写清楚之后，任
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：按章拆轨 + 字幕同步导出，多语言版本可复用同一结构。</figcaption>
 </figure>
 
+<h2>另一个场景里的同一个问题</h2>
+<p>这张表能省事，靠的其实是上游一个更朴素的习惯：参数当场定、当场记，别留在谁的记忆里。做内部资料库的人把同一件事叫"流程记录"——200 份文件、五步流程、每一步都写产出物；听起来比建表笨，但没有这一步，多语种版本一样会在第二次改稿时从头试音色。那条流程怎么跑，见<a href="{{ site.baseurl }}/articles/institutional-document-audio-library/">200 份制度文件做成可检索有声库</a>。</p>
+
 <h2>配图与素材说明</h2>
 <div class="callout">
   <p><strong>建议配图一</strong>：四列对照表的真实截图（脱敏），字体放大到能在手机上读清。</p>
@@ -77,6 +80,7 @@ og_description: "语言、音色、语速、停顿四列，写清楚之后，任
   <li><a href="{{ site.baseurl }}/articles/long-form-audiobook-voice-consistency/">同一本书 20 章，怎么听起来像同一个人</a></li>
   <li><a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure/">发行规格之前，先把文件结构做对</a></li>
   <li><a href="{{ site.baseurl }}/articles/british-american-accent-same-text/">同一段话生成英音和美音</a></li>
+  <li><a href="{{ site.baseurl }}/articles/institutional-document-audio-library/">200 份制度文件做成可检索有声库：一条能交接的五步流程</a></li>
 </ul>
 
       <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>

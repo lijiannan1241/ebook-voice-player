@@ -63,6 +63,9 @@ og_description: "Four columns — language, voice, rate, pause — written down 
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: chapter tracks plus simultaneous subtitles — the same structure carries every language.</figcaption>
 </figure>
 
+<h2>The same problem in another scene</h2>
+<p>What makes the table pay off is really an older habit upstream: decide the parameter on the spot and write it down, rather than leaving it in someone's head. The people building internal audio libraries call the same thing a process record — 200 files, five steps, an artefact for each — which sounds clumsier than a table, but without it a multilingual release ends up auditioning voices from scratch the second time round. That process is written up in <a href="{{ site.baseurl }}/articles/institutional-document-audio-library.en/">turning 200 policy files into a searchable audio library</a>.</p>
+
 <h2>Art brief and clip notes</h2>
 <div class="callout">
   <p><strong>Image one</strong>: the four-column table as a real screenshot, redacted, set large enough to read on a phone.</p>
@@ -71,7 +74,7 @@ og_description: "Four columns — language, voice, rate, pause — written down 
   <p><strong>Edit note</strong>: this suits a "table plus A/B listen" short. Bring the table up at 0–5 s, alternate the two language tracks from 5–13 s, and hold the last two seconds on "decide once, write it down".</p>
 </div>
 
-      <p class="related-reading">Related reading: <a href="{{ site.baseurl }}/articles/long-form-audiobook-voice-consistency.en/">Twenty chapters, one narrator</a>, <a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure.en/">File structure before delivery specs</a>, <a href="{{ site.baseurl }}/articles/british-american-accent-same-text.en/">British and American accents from one passage</a>.</p>
+      <p class="related-reading">Related reading: <a href="{{ site.baseurl }}/articles/long-form-audiobook-voice-consistency.en/">Twenty chapters, one narrator</a>, <a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure.en/">File structure before delivery specs</a>, <a href="{{ site.baseurl }}/articles/british-american-accent-same-text.en/">British and American accents from one passage</a>, <a href="{{ site.baseurl }}/articles/institutional-document-audio-library.en/">200 policy files into a searchable audio library</a>.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">

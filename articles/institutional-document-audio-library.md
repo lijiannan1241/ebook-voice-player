@@ -64,6 +64,9 @@ og_description: "导入核对、章节校准、参数锁定、按章导出、差
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：书库、缓存在本地，无需账号；合成环节默认使用在线语音服务。</figcaption>
 </figure>
 
+<h2>另一个场景里的同一个问题</h2>
+<p>这套"清单—核对—锁参数—命名—抽查"的循环，在有声书的多语种版本里会原样再出现一次，只是把"单位编号"换成"语言 × 音色 × 语速"三列。区别在于：出版那边语言一多，参数组合会指数增长，不建表根本管不住；内部资料库这边通常只有一两种语言，靠流程记录就能撑住。两边其实在解决同一件事——把一次性的判断变成可复用的档案，细节见<a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix/">多语种版本最该建的那张表</a>。</p>
+
 <h2>配图与素材说明</h2>
 <div class="callout">
   <p><strong>建议配图一</strong>：五步流程示意图（可用纯 HTML/CSS 画，不必用位图），每步下方标注"产出物"。</p>

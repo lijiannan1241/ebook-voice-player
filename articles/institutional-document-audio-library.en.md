@@ -63,6 +63,9 @@ og_description: "Import inventory, chapter calibration, parameter lock, chapter 
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: library and cache are local and need no account; synthesis itself uses an online speech service.</figcaption>
 </figure>
 
+<h2>The same problem in another scene</h2>
+<p>This loop — inventory, verify, lock parameters, name by chapter, sample — shows up again almost unchanged in multilingual audiobook production, except the numbering scheme is replaced by three columns: language, voice, rate. The difference is scale: once a publisher covers several languages the parameter combinations multiply and nothing short of a table holds them; an internal library usually runs one or two languages and a written process record is enough. Both are doing the same thing, turning a one-off decision into a document someone else can reuse. The table itself is in <a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix.en/">the one table every multilingual release needs</a>.</p>
+
 <h2>Art brief and clip notes</h2>
 <div class="callout">
   <p><strong>Image one</strong>: the five-step flow as a plain HTML/CSS diagram — no bitmap needed — with the artefact labelled under each step.</p>
