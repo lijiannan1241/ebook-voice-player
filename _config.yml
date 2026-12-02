@@ -86,12 +86,6 @@ twitter:
   username: ""
   card: "summary_large_image"
 
-# Google Search Console verification, emitted by jekyll-seo-tag into <head>.
-# Kept in the repo so both deployments (Cloudflare Pages and GitHub Pages)
-# carry it, instead of relying on a build-time injection.
-webmaster_verifications:
-  google: "google62978c85f5e67e5d"
-
 social:
   name: "Ebook Voice Player"
   links:
