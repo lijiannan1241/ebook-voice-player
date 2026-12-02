@@ -1,5 +1,8 @@
 ---
-# site.webmanifest - processed by Jekyll to resolve {{ site.baseurl }}
+# site.webmanifest - Jekyll renders {{ site.baseurl }} here, but this is a
+# manifest, not a page: without layout:null the site default layout wraps
+# it in HTML and every browser fails to parse the manifest.
+layout: null
 ---
 {
   "name": "Ebook Voice Player",

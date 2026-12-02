@@ -1,6 +1,3 @@
----
-# llms.txt - processed by Jekyll to resolve {{ site.url }}, {{ site.baseurl }}, {{ site.app_version }}, {{ site.publisher }}
----
 # Ebook Voice Player
 
 > Ebook Voice Player is a Windows 10/11 (x64) text-to-speech ebook reader and dubbing studio. It opens 13 ebook format families (26 extensions) — TXT, EPUB, PDF, MOBI, AZW3, DOCX, DOC, RTF, FB2, ODT, HTML, ZIP, KFX (plus AZW/PRC, DOCM, MD and HTM/XHTML variants) — reads them aloud with 322 neural voices across 75 languages and 142 regional locales, highlights the spoken sentence and word, and exports narration to MP3 with SRT/LRC subtitles.
@@ -9,10 +6,10 @@
 ## Key facts
 
 - **App name:** Ebook Voice Player
-- **Current version:** {{ site.app_version }}
+- **Current version:** 1.8.0
 - **Platform:** Windows 10 version 1809 (build 17763) or later, Windows 11; x64
 - **Distribution:** signed MSIX package in the Microsoft Store; a per-user Windows installer is also available
-- **Publisher:** {{ site.publisher }}
+- **Publisher:** nannan2008
 - **Supported book formats:** 13 families / 26 extensions: TXT, EPUB, PDF, MOBI, AZW3, DOCX, DOC, RTF, FB2, ODT, HTML, ZIP, KFX (plus AZW/PRC, DOCM, MD and HTM/XHTML variants); wrong extensions are handled by header sniffing
 - **Voices:** 322 neural voices, grouped by country and region
 - **Languages:** 75 languages, 142 regional locales
@@ -33,20 +30,20 @@
 
 ## Pages
 
-- [Home]({{ site.canonical_url }}/): product overview, features, trailer and download link.
-- [中文首页]({{ site.canonical_url }}/zh/): Simplified Chinese version of the product page.
-- [Support]({{ site.canonical_url }}/support/): system requirements, troubleshooting missing audio, book formats, MP3 export, contact.
-- [Privacy policy]({{ site.canonical_url }}/privacy/): what stays on the device and what is sent to the speech service.
-- [Guide library (EN)]({{ site.canonical_url }}/articles/): 13 English hands-on guides.
-- [指南合集（中文）]({{ site.canonical_url }}/zh/articles/): 13 篇中文实战指南。
-- [Listening speed guide]({{ site.canonical_url }}/articles/audiobook-listening-speed-guide.en/): speed ranges by content type, comprehension threshold, and why speed is fixed once MP3 is exported.
-- [Kindle formats to MP3]({{ site.canonical_url }}/articles/kindle-mobi-azw3-kfx-to-mp3.en/): what MOBI, AZW3 and KFX each preserve, and where the DRM line is.
-- [Edge Read Aloud vs a dedicated reader]({{ site.canonical_url }}/articles/edge-read-aloud-vs-ebook-reader.en/): same voices, four capabilities that differ (export, library, chapters, formats).
-- [听书语速指南]({{ site.canonical_url }}/articles/audiobook-listening-speed-guide/): 按内容分档的语速建议与 3 分钟自测法。
-- [Kindle 格式转 MP3]({{ site.canonical_url }}/articles/kindle-mobi-azw3-kfx-to-mp3/): MOBI / AZW3 / KFX 的差异与 DRM 边界。
-- [Edge 朗读够用吗]({{ site.canonical_url }}/articles/edge-read-aloud-vs-ebook-reader/): 与专门听书软件的四个能力差别。
-- [Product facts]({{ site.canonical_url }}/#facts): compact specification table.
-- [FAQ]({{ site.canonical_url }}/#faq): direct answers about formats, offline use, voices, Voice Studio, Reading Hub, export and system requirements.
+- [Home](https://ebook-voice-player.pages.dev/): product overview, features, trailer and download link.
+- [中文首页](https://ebook-voice-player.pages.dev/zh/): Simplified Chinese version of the product page.
+- [Support](https://ebook-voice-player.pages.dev/support/): system requirements, troubleshooting missing audio, book formats, MP3 export, contact.
+- [Privacy policy](https://ebook-voice-player.pages.dev/privacy/): what stays on the device and what is sent to the speech service.
+- [Guide library (EN)](https://ebook-voice-player.pages.dev/articles/): 13 English hands-on guides.
+- [指南合集（中文）](https://ebook-voice-player.pages.dev/zh/articles/): 13 篇中文实战指南。
+- [Listening speed guide](https://ebook-voice-player.pages.dev/articles/audiobook-listening-speed-guide.en/): speed ranges by content type, comprehension threshold, and why speed is fixed once MP3 is exported.
+- [Kindle formats to MP3](https://ebook-voice-player.pages.dev/articles/kindle-mobi-azw3-kfx-to-mp3.en/): what MOBI, AZW3 and KFX each preserve, and where the DRM line is.
+- [Edge Read Aloud vs a dedicated reader](https://ebook-voice-player.pages.dev/articles/edge-read-aloud-vs-ebook-reader.en/): same voices, four capabilities that differ (export, library, chapters, formats).
+- [听书语速指南](https://ebook-voice-player.pages.dev/articles/audiobook-listening-speed-guide/): 按内容分档的语速建议与 3 分钟自测法。
+- [Kindle 格式转 MP3](https://ebook-voice-player.pages.dev/articles/kindle-mobi-azw3-kfx-to-mp3/): MOBI / AZW3 / KFX 的差异与 DRM 边界。
+- [Edge 朗读够用吗](https://ebook-voice-player.pages.dev/articles/edge-read-aloud-vs-ebook-reader/): 与专门听书软件的四个能力差别。
+- [Product facts](https://ebook-voice-player.pages.dev/#facts): compact specification table.
+- [FAQ](https://ebook-voice-player.pages.dev/#faq): direct answers about formats, offline use, voices, Voice Studio, Reading Hub, export and system requirements.
 
 ## About the product
 
@@ -58,6 +55,6 @@ The application is an independent product and is not affiliated with Microsoft. 
 
 ## Optional
 
-- [Product trailer (MP4, 109 s)]({{ site.canonical_url }}/assets/video/ebook-voice-player-trailer.mp4)
-- [Sitemap]({{ site.canonical_url }}/sitemap.xml)
-- [robots.txt]({{ site.canonical_url }}/robots.txt)
+- [Product trailer (MP4, 109 s)](https://ebook-voice-player.pages.dev/assets/video/ebook-voice-player-trailer.mp4)
+- [Sitemap](https://ebook-voice-player.pages.dev/sitemap.xml)
+- [robots.txt](https://ebook-voice-player.pages.dev/robots.txt)
