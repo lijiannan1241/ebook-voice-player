@@ -43,7 +43,7 @@ og_description: "深度对比4款Windows TTS阅读器，实测语音质量、格
           <tr><th>章节/书签/笔记</th><td>⭐⭐⭐⭐⭐ 原生章节树、书签笔记、全文搜索</td><td>⭐ 无章节、无书签、无笔记</td><td>⭐⭐ 有书签但无笔记、搜索弱</td><td>⭐⭐ 免费版无笔记</td></tr>
           <tr><th>MP3导出</th><td>⭐⭐⭐⭐⭐ 全书/按章导出，可选语速、静音裁剪</td><td>❌ 不支持导出</td><td>⭐⭐⭐ 支持但需手动配置编码器</td><td>⭐⭐ 免费版限时长/有水印</td></tr>
           <tr><th>离线/隐私</th><td>⭐⭐⭐⭐⭐ 书籍本地解析，仅合成请联网，无账号无遥测</td><td>⭐⭐⭐ 需登录微软账号，浏览器进程</td><td>⭐⭐⭐⭐ 完全离线（用本地语音包时）</td><td>⭐⭐ 需登录，云端处理，有遥测</td></tr>
-          <tr><th>广告/会员</th><td>⭐⭐⭐⭐⭐ 一次性买断，提供免费试用，无广告</td><td>⭐⭐⭐⭐⭐ 无广告但功能受限</td><td>⭐⭐⭐⭐⭐ 免费开源无广告</td><td>⭐ 免费版广告多、功能阉割严重</td></tr>
+          <tr><th>广告/会员</th><td>⭐⭐⭐⭐⭐ 一次性买断，无广告</td><td>⭐⭐⭐⭐⭐ 无广告但功能受限</td><td>⭐⭐⭐⭐⭐ 免费开源无广告</td><td>⭐ 免费版广告多、功能阉割严重</td></tr>
         </tbody>
       </table>
 
@@ -93,8 +93,8 @@ og_description: "深度对比4款Windows TTS阅读器，实测语音质量、格
 
       <h2>常见问题快答</h2>
       <details class="faq-item">
-        <summary>Q: Ebook Voice Player 免费试用有什么限制？</summary>
-        <div class="faq-answer"><p>微软商店提供免费试用，一次性买断、无订阅。MP3 导出、书签笔记、睡眠定时器都是应用内功能；具体试用条件以 Microsoft Store 商品页为准。</p></div>
+        <summary>Q: Ebook Voice Player 有试用版吗？</summary>
+        <div class="faq-answer"><p>没有试用。Microsoft Store 是一次性买断 US$5.69（中国区 ¥40），无订阅；MP3 导出、书签笔记、睡眠定时器都包含在内。价格随地区与汇率浮动，以商品页为准。</p></div>
       </details>
       <details class="faq-item">
         <summary>Q: 断网后还能朗读吗？</summary>
@@ -106,7 +106,7 @@ og_description: "深度对比4款Windows TTS阅读器，实测语音质量、格
       </details>
 
       <h2>总结</h2>
-      <p>如果你在Windows上有“把书听完”的刚需——不管是通勤听小说、备考听教材、整理听报告、还是给长辈找个大字体语音同步的看书工具——<strong>Ebook Voice Player 是目前体验最完整、折腾最少、隐私最好的选择</strong>。微软商店搜“Ebook Voice Player”或点下面链接直接跳转，有免费试用，不好用卸载就行，不留痕迹。</p>
+      <p>如果你在Windows上有“把书听完”的刚需——不管是通勤听小说、备考听教材、整理听报告、还是给长辈找个大字体语音同步的看书工具——<strong>Ebook Voice Player 是目前体验最完整、折腾最少、隐私最好的选择</strong>。微软商店搜“Ebook Voice Player”或点下面链接直接跳转，一次买断，不好用卸载就行，不留痕迹。</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">

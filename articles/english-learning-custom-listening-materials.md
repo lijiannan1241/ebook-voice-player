@@ -25,7 +25,7 @@ og_description: "告别买不到合适听力材料：英文原版书一键转MP3
         <li><strong>题材自己定</strong>：喜欢科普听《Sapiens》、喜欢商业听《Atomic Habits》、喜欢小说听《Harry Potter》，兴趣驱动输入效率最高</li>
         <li><strong>难度自己控</strong>：同一本书，泛听用 1.2×，精听用 0.7×，跟读用 0.9×，一份材料多维度利用</li>
         <li><strong>进度自己管</strong>：章节对应书籍章节，听到哪读到哪，生词标注导出 Anki/Notion，形成完整输入-输出闭环</li>
-        <li><strong>成本极低</strong>：买本 Kindle 原版书 $10-15，配合免费试用软件，无限生成听力材料，比报班买课划算两个数量级</li>
+        <li><strong>成本极低</strong>：买本 Kindle 原版书 $10-15，配合买断制软件（US$5.69 / ¥40），无限生成听力材料，比报班买课划算两个数量级</li>
       </ul>
 
       <h2>核心工具：Ebook Voice Player + 英语神经网络语音</h2>
@@ -155,13 +155,13 @@ og_description: "告别买不到合适听力材料：英文原版书一键转MP3
         <li>生词进笔记 → 导出 Anki → 间隔重复巩固</li>
         <li>坚持 3 个月，听力/词汇/语感/口语同步起飞</li>
       </ol>
-      <p>微软商店搜 <strong>Ebook Voice Player</strong>，免费试用全功能，今晚把那本想读很久的英文原版书导进去，明早通勤就能开始精听了。</p>
+      <p>微软商店搜 <strong>Ebook Voice Player</strong>，一次性买断、功能全开，今晚把那本想读很久的英文原版书导进去，明早通勤就能开始精听了。</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">免费试用</span>
+            <span class="store-badge-kicker">一次性买断</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

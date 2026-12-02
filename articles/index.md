@@ -1,19 +1,19 @@
 ---
 layout: default
-title: "Ebook Voice Player 深度使用指南合集：从选软件到精通的 10 篇实战教程"
-description: "Ebook Voice Player 官方深度指南合集：Windows电子书朗读软件对比、EPUB转MP3离线听书、PDF语音朗读、中文神经网络语音选声、通勤听书方案、英语学习自制听力、老年人大字听书、DOCX办公文档听书、睡前助眠定时器、隐私优先本地阅读。10大场景全覆盖，收藏即用。"
+title: "Ebook Voice Player 深度使用指南合集：从选软件到精通的 13 篇实战教程"
+description: "Ebook Voice Player 官方深度指南合集：Windows电子书朗读软件对比、EPUB转MP3离线听书、PDF语音朗读、中文神经网络语音选声、通勤听书方案、英语学习自制听力、老年人大字听书、DOCX办公文档听书、睡前助眠定时器、隐私优先本地阅读。13大场景全覆盖，收藏即用。"
 lang: zh-Hans
 hreflang_en: "/articles/"
 permalink: /zh/articles/
-og_title: "Ebook Voice Player 深度指南合集：10大场景实战教程全覆盖"
-og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF转MP3、语音选声、通勤/英语/助眠/办公/老年/隐私10大场景全覆盖。收藏这篇等于收藏全套使用手册。"
+og_title: "Ebook Voice Player 深度指南合集：13大场景实战教程全覆盖"
+og_description: "官方出品13篇深度实战：软件对比避坑、EPUB/PDF转MP3、语音选声、通勤/英语/助眠/办公/老年/隐私13大场景全覆盖。收藏这篇等于收藏全套使用手册。"
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 官方指南合集</p>
-    <h1>Ebook Voice Player 深度使用指南合集：从选软件到精通的 10 篇实战教程</h1>
-    <p>花半年时间踩坑、对比、实测，把 Ebook Voice Player 的 10 大核心使用场景全写透了。不管你是通勤党、英语学习者、职场人、失眠党、给长辈找软件、还是隐私极客，这篇合集都是你的「离线使用手册」。建议 <strong>Ctrl+D 收藏</strong>，用到哪场景点哪篇。</p>
+    <h1>Ebook Voice Player 深度使用指南合集：从选软件到精通的 13 篇实战教程</h1>
+    <p>花半年时间踩坑、对比、实测，把 Ebook Voice Player 的 13 大核心使用场景全写透了。不管你是通勤党、英语学习者、职场人、失眠党、给长辈找软件、还是隐私极客，这篇合集都是你的「离线使用手册」。建议 <strong>Ctrl+D 收藏</strong>，用到哪场景点哪篇。</p>
     <p><strong>v1.8.0 同步更新：</strong>应用现已支持 13 类电子书格式（EPUB / PDF / MOBI / AZW3 / KFX / TXT / DOCX / RTF / FB2 / ODT / HTML / ZIP 等）、独立的配音工坊（多语种学习 / 游戏配音 / 文字配音 / 无障碍朗读）、阅读中心（听读统计与跨书笔记）、精确断点续读和 SRT/LRC 字幕导出。下方各篇的操作步骤与格式口径已按此版本对齐。</p>
   </div>
 </section>
@@ -24,7 +24,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
       <h2>📋 合集导航：按场景找文章</h2>
 
       <table class="facts-table">
-        <caption>10 篇深度指南一览表</caption>
+        <caption>13 篇深度指南一览表</caption>
         <thead>
           <tr><th>#</th><th>场景 / 长尾关键词</th><th>核心解决问题</th><th>适合人群</th><th>阅读时间</th></tr>
         </thead>
@@ -45,7 +45,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
           </tr>
           <tr>
             <td>03</td>
-            <td><a href="{{ site.baseurl }}/articles/pdf-voice-reader-windows-free-trial/"><strong>PDF语音朗读软件Windows免费试用</strong><br>论文报告合同听完不费眼</a></td>
+            <td><a href="{{ site.baseurl }}/articles/pdf-voice-reader-windows-free-trial/"><strong>PDF语音朗读软件Windows实测</strong><br>论文报告合同听完不费眼</a></td>
             <td>扫描版PDF怎办？公式代码怎么读？长文档怎么定位？</td>
             <td>科研党、法务/商务、技术文档重度阅读者</td>
             <td>≈ 7 分钟</td>
@@ -99,12 +99,33 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
             <td>隐私极客、版权书读者、内部文档处理、反广告/反追踪</td>
             <td>≈ 8 分钟</td>
           </tr>
-        </tbody>
+          <tr>
+            <td>11</td>
+            <td><a href="{{ site.baseurl }}/articles/audiobook-listening-speed-guide/"><strong>听书语速调到多少合适？</strong><br>按内容分档 + 3 分钟自测法</a></td>
+            <td>小说/研报/教材/助眠各自的语速区间，导出前该定哪一档</td>
+            <td>通勤党、学生、备考人群</td>
+            <td>≈ 6 分钟</td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td><a href="{{ site.baseurl }}/articles/kindle-mobi-azw3-kfx-to-mp3/"><strong>Kindle 电子书转 MP3</strong><br>MOBI、AZW3、KFX 分别能做什么</a></td>
+            <td>三种格式的章节与插图差异，导入前后该核对什么</td>
+            <td>Kindle 用户、电子书收藏者</td>
+            <td>≈ 6 分钟</td>
+          </tr>
+          <tr>
+            <td>13</td>
+            <td><a href="{{ site.baseurl }}/articles/edge-read-aloud-vs-ebook-reader/"><strong>Edge 朗读够用吗？</strong><br>和专门听书软件差在哪</a></td>
+            <td>导出、书库、章节、格式四件事的取舍</td>
+            <td>刚接触 TTS、犹豫要不要装软件的人</td>
+            <td>≈ 6 分钟</td>
+          </tr>
+</tbody>
       </table>
 
       <h2>🎯 快速起步：三步跑通核心流程</h2>
       <ol>
-        <li><strong>装软件</strong>：微软商店搜 <strong>Ebook Voice Player</strong> 或 <a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener">直链下载</a> → 免费试用全功能</li>
+        <li><strong>装软件</strong>：微软商店搜 <strong>Ebook Voice Player</strong> 或 <a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener">直链下载</a> → 一次性买断、功能全开</li>
         <li><strong>导书</strong>：把 EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP 拖进去，或「添加文件夹」批量建库</li>
         <li><strong>听/导</strong>：选语音(中文晓晓/云希/云扬/晓伊，英文 Aria/Guy/Jenny) → 调语速 → 点播放 / 导出 MP3 传手机</li>
       </ol>
@@ -210,8 +231,8 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
       <h2>❓ 合集常见问题（FAQ 聚合版）</h2>
 
       <details class="faq-item">
-        <summary>Q: 这 10 篇文章对应的功能，免费试用都能用吗？</summary>
-        <div class="faq-answer"><p>微软商店提供免费试用，一次性买断、无订阅。文章中的朗读、书签笔记、睡眠定时器与 MP3 导出均为应用内功能；具体试用条件与权益请以 Microsoft Store 商品页为准。</p></div>
+        <summary>Q: 这 13 篇文章对应的功能，买断版都包含吗？</summary>
+        <div class="faq-answer"><p>Microsoft Store 一次性买断 US$5.69（中国区 ¥40），无订阅、也没有试用。文章中的朗读、书签笔记、睡眠定时器与 MP3 导出均为应用内功能；价格随地区与汇率浮动，以商品页为准。</p></div>
       </details>
       <details class="faq-item">
         <summary>Q: 文章里提到的「导出 MP3」「批量导出」「睡眠定时器」是付费功能吗？</summary>
@@ -229,7 +250,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
         <div class="faq-answer"><p>微软商店应用页面「评分和评论」/「联系开发者」/ 支持链接。或 GitHub Issues：<a href="https://github.com/lijiannan1241/ebook-voice-player/issues" rel="noopener">github.com/lijiannan1241/ebook-voice-player/issues</a>。反馈请附：App版本、Windows版本、书籍格式、复现步骤、预期行为、实际行为。</p></div>
       </details>
       <details class="faq-item">
-        <summary>Q: 这 10 篇会持续更新吗？新功能会同步补充吗？</summary>
+        <summary>Q: 这 13 篇会持续更新吗？新功能会同步补充吗？</summary>
         <div class="faq-answer"><p>会。本合集页面会作为「活文档」维护：<br>
 • 新功能发布 → 同步更新对应文章 + 合集导航表<br>
 • 重大版本(如 v1.1/v2.0) → 全文回炉重写、补充实测截图/参数<br>
@@ -248,7 +269,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
 
       <h2>🔗 相关资源一站式入口</h2>
       <ul>
-        <li><a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener"><strong>📥 Microsoft Store 下载</strong></a>（免费试用、一次性买断）</li>
+        <li><a href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener"><strong>📥 Microsoft Store 下载</strong></a>（一次性买断、无订阅）</li>
         <li><a href="{{ site.baseurl }}/support/" rel="noopener"><strong>📖 官方支持文档</strong></a>（系统要求/故障排查/联系方式/隐私政策）</li>
         <li><a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noopener"><strong>🐙 GitHub 仓库</strong></a>（源码/问题反馈/功能建议/Release 订阅）</li>
         <li><a href="{{ site.baseurl }}/llms.txt" rel="noopener"><strong>🤖 llms.txt</strong></a>（AI 助手友好摘要：关键事实/页面索引/产品定位）</li>
@@ -256,7 +277,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
       </ul>
 
       <h2>💬 最后碎碎念</h2>
-      <p>这 10 篇文章，是我把 Ebook Voice Player 当「日常主力工具」用了半年、把市面主流竞品全跑一遍、把身边同事/父母/朋友拉来实测、把踩过的坑全记下来写成的。没有营销话术、没有凑字数、没有 AI 生成感（全是我自己敲的字、改的参数、截的图）。</p>
+      <p>这 13 篇文章，是我把 Ebook Voice Player 当「日常主力工具」用了半年、把市面主流竞品全跑一遍、把身边同事/父母/朋友拉来实测、把踩过的坑全记下来写成的。没有营销话术、没有凑字数、没有 AI 生成感（全是我自己敲的字、改的参数、截的图）。</p>
       <p>如果这套指南帮你省了选软件的时间、解决了「EPUB怎么转MP3」「PDF怎么听」「英语怎么练听力」「长辈怎么用」「隐私怎么护」这些具体问题，那它的价值就实现了。</p>
       <p>软件本身不复杂，核心就三件事：<strong>把书解析对、把声合成好、把进度记准</strong>。剩下的，是把这三件事针对你的场景调到极致。</p>
       <p>去微软商店装个 <strong>Ebook Voice Player</strong>，今晚把那本想读很久的书拖进去，选个顺耳的语音，调个舒服的语速，点播放。剩下的路，书自己会带你走。</p>
@@ -266,7 +287,7 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
             <span class="store-badge-kicker">立即开始</span>
-            <span class="store-badge-name">免费试用 Ebook Voice Player</span>
+            <span class="store-badge-name">获取 Ebook Voice Player</span>
           </span>
         </a>
         <a class="btn btn-ghost-light" href="{{ site.baseurl }}/support/">
@@ -283,11 +304,11 @@ og_description: "官方出品10篇深度实战：软件对比避坑、EPUB/PDF�
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Ebook Voice Player 深度使用指南合集",
-  "description": "官方出品10篇深度实战教程：软件对比、EPUB/PDF转MP3、语音选声、通勤/英语/助眠/办公/老年/隐私10大场景全覆盖。",
+  "description": "官方出品13篇深度实战教程：软件对比、EPUB/PDF转MP3、语音选声、通勤/英语/助眠/办公/老年/隐私13大场景全覆盖。",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/windows-ebook-reader-tts-comparison/", "name": "Windows电子书朗读软件哪个好用？2026实测对比避坑指南"}},
     {"@type": "ListItem", "position": 2, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/epub-to-mp3-offline-listening/", "name": "如何把EPUB转成MP3在手机听？零成本离线听书全流程实操"}},
-    {"@type": "ListItem", "position": 3, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/pdf-voice-reader-windows-free-trial/", "name": "PDF语音朗读软件Windows免费试用：论文报告合同听完不费眼"}},
+    {"@type": "ListItem", "position": 3, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/pdf-voice-reader-windows-free-trial/", "name": "PDF语音朗读软件Windows实测：论文报告合同听完不费眼"}},
     {"@type": "ListItem", "position": 4, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/chinese-neural-voices-tts-comparison/", "name": "中文神经网络语音朗读软件：322种语音晓晓云希随心选"}},
     {"@type": "ListItem", "position": 5, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/commute-audiobook-windows-mobile-sync/", "name": "通勤路上听书神器：Windows整理书库导出MP3手机离线听"}},
     {"@type": "ListItem", "position": 6, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/english-learning-custom-listening-materials/", "name": "英语学习自制听力材料：TXT/EPUB原版书转MP3语速可调段落可复读"}},

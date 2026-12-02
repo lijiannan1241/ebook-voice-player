@@ -25,7 +25,7 @@ og_description: "Stop buying mismatched listening materials. Convert your favori
         <li><strong>Content You Choose</strong>: Sci-fi → Sapiens, Biz → Atomic Habits, Fantasy → Harry Potter. Interest drives input efficiency.</li>
         <li><strong>Difficulty You Control</strong>: Same Book → Extensive 1.2×, Intensive 0.7×, Shadowing 0.9×. One Material, Three Training Modes.</li>
         <li><strong>Progress You Own</strong>: Chapters Map to Book Chapters. Listen Where You Read. Vocab Annotated → Export Anki/Notion. Complete Input→Output Loop.</li>
-        <li><strong>Cost Near Zero</strong>: Kindle Original $10-15 + Free Trial Software = Unlimited Listening. Beats Courses by Orders of Magnitude.</li>
+        <li><strong>Cost Near Zero</strong>: A $10-15 Kindle original plus a US$5.69 one-time reader = unlimited listening material. Beats courses by orders of magnitude.</li>
       </ul>
 
       <h2>Core Tool: Ebook Voice Player + English Neural Voices</h2>
@@ -155,13 +155,13 @@ og_description: "Stop buying mismatched listening materials. Convert your favori
         <li>Vocab → Notes → Export Anki → Spaced Repetition</li>
         <li>Stick 3 Months → Listening/Vocab/Sense/Speaking All Rise</li>
       </ol>
-      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, Free trial available. Tonight Import That English Original You've Been Meaning to Read. Tomorrow Commute Starts Intensive.</p>
+      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, one-time purchase (US$5.69 / ¥40). Tonight Import That English Original You've Been Meaning to Read. Tomorrow Commute Starts Intensive.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">Free Trial</span>
+            <span class="store-badge-kicker">One-Time Purchase</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

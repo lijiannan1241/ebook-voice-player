@@ -27,7 +27,7 @@ og_description: "详细图文教程：用Ebook Voice Player把EPUB按章节导�
         <li><strong>功能受限</strong>：免费版限文件大小、限时长、加水印、不分章节、语音只能选一种。</li>
         <li><strong>不稳定</strong>：排队久、转换失败、下载链接失效、广告弹窗满屏。</li>
       </ol>
-      <p>本地软件<strong>Ebook Voice Player</strong>（微软商店免费试用）解决这三点：书籍不出电脑、章节自动拆分、语音语速随选、导出MP3无水印。</p>
+      <p>本地软件<strong>Ebook Voice Player</strong>（微软商店，US$5.69 / ¥40 买断）解决这三点：书籍不出电脑、章节自动拆分、语音语速随选、导出MP3无水印。</p>
 
       <h2>准备工作（5分钟搞定）</h2>
       <ul>
@@ -133,7 +133,7 @@ og_description: "详细图文教程：用Ebook Voice Player把EPUB按章节导�
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">免费试用</span>
+            <span class="store-badge-kicker">一次性买断</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>
@@ -142,7 +142,7 @@ og_description: "详细图文教程：用Ebook Voice Player把EPUB按章节导�
   </div>
 </section>
 
-<script type="application/ld+json>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "HowTo",

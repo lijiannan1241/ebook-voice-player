@@ -1,18 +1,18 @@
 ---
 layout: default
-title: "Best PDF Voice Reader for Windows (Free Trial): Research Papers, Reports, Contracts—Listen, Don't Strain"
+title: "Best PDF Voice Reader for Windows: Research Papers, Reports, Contracts—Listen, Don't Strain"
 description: "Tested 4 Windows PDF readers for researchers/professionals: Ebook Voice Player, Edge, Adobe Reader, SumatraPDF."
 lang: en
 hreflang_zh: "/articles/pdf-voice-reader-windows-free-trial/"
-og_title: "PDF Voice Reader Windows Free Trial: Papers, Reports, Contracts Hands-Free"
-og_description: "Researchers/pros tested 4 PDF TTS tools. Fixes: scanned PDF OCR, formula/code handling, chapter navigation. Free trial comparison table included."
+og_title: "PDF Voice Reader for Windows: Papers, Reports, Contracts Hands-Free"
+og_description: "Researchers/pros tested 4 PDF TTS tools. Fixes: scanned PDF OCR, formula/code handling, chapter navigation. Plan comparison table included."
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Scenario Testing</p>
-    <h1>Best PDF Voice Reader for Windows (Free Trial): Research Papers, Reports, Contracts—Listen, Don't Strain</h1>
-    <p>Dozens of PDFs a day burning your eyes? Tested 4 Windows PDF TTS solutions, focusing on scanned PDFs, formulas/code, and long-doc navigation. Free trial comparison table included.</p>
+    <h1>Best PDF Voice Reader for Windows: Research Papers, Reports, Contracts—Listen, Don't Strain</h1>
+    <p>Dozens of PDFs a day burning your eyes? Tested 4 Windows PDF TTS solutions, focusing on scanned PDFs, formulas/code, and long-doc navigation. Plan comparison table included.</p>
   </div>
 </section>
 
@@ -42,7 +42,7 @@ og_description: "Researchers/pros tested 4 PDF TTS tools. Fixes: scanned PDF OCR
           <tr><th>Formula/Code Block Handling</th><td>⭐⭐⭐⭐ Code blocks "skip read/only show", formulas read as "formula" placeholder</td><td>⭐ Reads all, formulas garbled, code letter-by-letter</td><td>⭐ Same as Edge</td><td>⭐ Same as Edge</td></tr>
           <tr><th>Chapter/Bookmark/Search Jump</th><td>⭐⭐⭐⭐⭐ PDF bookmarks → chapter panel, full-text search jumps to playback</td><td>⭐ No chapters, search highlights only, no playback jump</td><td>⭐⭐ Bookmarks exist but no voice linkage</td><td>⭐ None</td></tr>
           <tr><th>MP3 Export</th><td>⭐⭐⭐⭐⭐ By chapter/page/full, speed selectable, silence trim, ID3 tags</td><td>❌ Not supported</td><td>❌ Not supported</td><td>❌ Not supported</td></tr>
-          <tr><th>Free Trial / No Ads</th><td>⭐⭐⭐⭐⭐ Free trial available, one-time purchase, no ads</td><td>⭐⭐⭐⭐⭐ Free but feature-bare</td><td>⭐⭐ Free tier has ads/promos</td><td>⭐⭐⭐⭐⭐ Open source but DIY</td></tr>
+          <tr><th>Purchase / No Ads</th><td>⭐⭐⭐⭐⭐ One-time purchase, no ads</td><td>⭐⭐⭐⭐⭐ Free but feature-bare</td><td>⭐⭐ Free tier has ads/promos</td><td>⭐⭐⭐⭐⭐ Open source but DIY</td></tr>
         </tbody>
       </table>
 
@@ -122,13 +122,13 @@ og_description: "Researchers/pros tested 4 PDF TTS tools. Fixes: scanned PDF OCR
         <li><strong>Configure</strong>: Voice Xiaoxiao/Yunxi, Speed 0.9-1.1×, Enable "Skip Code/Footnotes/Headers"</li>
         <li><strong>Produce</strong>: Chapter Export MP3 → Phone Offline; or Bookmark/Note → Export Notes for Docs</li>
       </ol>
-      <p>Microsoft Store search <strong>Ebook Voice Player</strong>, a free trial is available. Process this batch of PDFs, then decide to buy—no wasted money.</p>
+      <p>Microsoft Store search <strong>Ebook Voice Player</strong>, it is a one-time purchase (US$5.69 / ¥40). Process this batch of PDFs, then decide to buy—no wasted money.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">Free Trial</span>
+            <span class="store-badge-kicker">One-Time Purchase</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>
@@ -141,8 +141,8 @@ og_description: "Researchers/pros tested 4 PDF TTS tools. Fixes: scanned PDF OCR
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Best PDF Voice Reader for Windows (Free Trial): Research Papers, Reports, Contracts—Listen, Don't Strain",
-  "description": "Tested 4 Windows PDF TTS tools for researchers/pros. Fixes scanned PDFs, formulas/code, long-doc navigation. Free trial comparison.",
+  "headline": "Best PDF Voice Reader for Windows: Research Papers, Reports, Contracts—Listen, Don't Strain",
+  "description": "Tested 4 Windows PDF TTS tools for researchers/pros. Fixes scanned PDFs, formulas/code, long-doc navigation. Plan comparison.",
   "datePublished": "2026-10-27",
   "author": { "@type": "Person", "name": "Ebook Voice Player Team" },
   "keywords": "PDF voice reader, PDF to speech, research paper listening, scanned PDF OCR, contract voice reading"

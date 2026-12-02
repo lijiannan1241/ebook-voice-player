@@ -1,18 +1,18 @@
 ---
 layout: default
-title: "PDF语音朗读软件Windows免费试用：论文报告合同听完不费眼"
+title: "PDF语音朗读软件Windows实测：论文报告合同听完不费眼"
 description: "针对PDF文档多的科研/职场人群，实测对比Windows平台PDF朗读方案：Ebook Voice Player、Edge、Adobe Reader、SumatraPDF。重点解决扫描版PDF无法朗读、公式代码读不清、长文档定位难三大痛点。"
 lang: zh-Hans
 hreflang_en: "/articles/pdf-voice-reader-windows-free-trial.en/"
-og_title: "PDF语音朗读软件Windows免费试用：论文报告合同听完不费眼"
-og_description: "科研/职场党实测：PDF文档语音朗读避坑指南。扫描版怎么听？公式代码怎么处理？长文档怎么定位？附免费试用方案对比表。"
+og_title: "PDF语音朗读软件Windows实测：论文报告合同听完不费眼"
+og_description: "科研/职场党实测：PDF文档语音朗读避坑指南。扫描版怎么听？公式代码怎么处理？长文档怎么定位？附方案对比表。"
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 场景实测</p>
-    <h1>PDF语音朗读软件Windows免费试用：论文报告合同听完不费眼</h1>
-    <p>每天几十页PDF刷眼睛酸？本文实测4款Windows PDF朗读方案，重点解决扫描版、公式代码、长文档定位三大痛点，附免费试用对比表。</p>
+    <h1>PDF语音朗读软件Windows实测：论文报告合同听完不费眼</h1>
+    <p>每天几十页PDF刷眼睛酸？本文实测4款Windows PDF朗读方案，重点解决扫描版、公式代码、长文档定位三大痛点，附方案对比表。</p>
   </div>
 </section>
 
@@ -42,7 +42,7 @@ og_description: "科研/职场党实测：PDF文档语音朗读避坑指南。�
           <tr><th>公式/代码块处理</th><td>⭐⭐⭐⭐ 代码块可“跳过朗读/仅显示”，公式读“公式”占位</td><td>⭐ 全读，公式读成乱码，代码逐字母拼读</td><td>⭐ 同 Edge</td><td>⭐ 同 Edge</td></tr>
           <tr><th>章节/书签/搜索定位</th><td>⭐⭐⭐⭐⭐ PDF 书签树 → 章节面板，全文搜索跳转播放</td><td>⭐ 无章节、搜索仅高亮不跳转播放</td><td>⭐⭐ 有书签但无语音联动</td><td>⭐ 无</td></tr>
           <tr><th>MP3 导出</th><td>⭐⭐⭐⭐⭐ 按章/按页/全文，可选语速、静音裁剪、ID3标签</td><td>❌ 不支持</td><td>❌ 不支持</td><td>❌ 不支持</td></tr>
-          <tr><th>免费试用/无广告</th><td>⭐⭐⭐⭐⭐ 提供免费试用，买断制无广告</td><td>⭐⭐⭐⭐⭐ 免费但功能极简</td><td>⭐⭐ 免费版有广告推送</td><td>⭐⭐⭐⭐⭐ 开源免费但需折腾</td></tr>
+          <tr><th>买断/无广告</th><td>⭐⭐⭐⭐⭐ 一次性买断，无广告</td><td>⭐⭐⭐⭐⭐ 免费但功能极简</td><td>⭐⭐ 免费版有广告推送</td><td>⭐⭐⭐⭐⭐ 开源免费但需折腾</td></tr>
         </tbody>
       </table>
 
@@ -120,13 +120,13 @@ og_description: "科研/职场党实测：PDF文档语音朗读避坑指南。�
         <li><strong>配置</strong>：语音选晓晓/云希，语速 0.9-1.1×，开启“跳过代码块/脚注/页眉脚”</li>
         <li><strong>产出</strong>：章节导出 MP3 → 手机离线听；或加书签笔记 → 导出笔记整理文档</li>
       </ol>
-      <p>微软商店搜 <strong>Ebook Voice Player</strong>，提供免费试用，处理完这批 PDF 再决定买不买断，不花冤枉钱。</p>
+      <p>微软商店搜 <strong>Ebook Voice Player</strong>，一次性买断 US$5.69 / ¥40，先处理完这批 PDF 再判断值不值。</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">免费试用</span>
+            <span class="store-badge-kicker">一次性买断</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>
@@ -139,7 +139,7 @@ og_description: "科研/职场党实测：PDF文档语音朗读避坑指南。�
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "PDF语音朗读软件Windows免费试用：论文报告合同听完不费眼",
+  "headline": "PDF语音朗读软件Windows实测：论文报告合同听完不费眼",
   "description": "针对PDF文档多的科研/职场人群，实测对比Windows平台PDF朗读方案，重点解决扫描版PDF、公式代码、长文档定位三大痛点。",
   "datePublished": "2026-10-27",
   "author": { "@type": "Person", "name": "Ebook Voice Player Team" },

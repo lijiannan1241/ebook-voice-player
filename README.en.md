@@ -6,9 +6,9 @@ A Windows **text-to-speech (TTS) ebook reader and dubbing studio** that turns EP
 > **322 voices, 75 languages and regional accents; 13 ebook format families; Voice Studio + Reading Hub; full-book MP3 export.**<br>
 > **¥40 one-time purchase. No subscription, no ads. Install on Windows 10/11 and go.**
 
-[**Get it on Microsoft Store (free trial included) →**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
+[**Get it on Microsoft Store (one-time purchase) →**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
 
-`Available on Microsoft Store` · `Windows 10/11` · `x64` · `~200 MB` · `13 format families` · `322 voices` · `75 languages & regional accents` · `¥40 in China, free trial`
+`Available on Microsoft Store` · `Windows 10/11` · `x64` · `~200 MB` · `13 format families` · `322 voices` · `75 languages & regional accents` · `¥40 in China, one-time purchase`
 
 [中文](README.md) | [English](README.en.md)
 
@@ -119,7 +119,7 @@ Full keyboard access, visible focus rings and four themes whose body text reache
 
 | Product | Price | Voices & languages | Offline | Read-along / chapters | Export | Platform & size |
 |---|---|---|---|---|---|---|
-| **Ebook Voice Player (this app)** | **¥40 one-time, free trial** | **322 / 75 languages & regional accents** | Online synthesis; cache works offline | **Sentence + word highlight / auto chapters** | **MP3 + ID3 + SRT/LRC** | Windows 10/11, ~200 MB |
+| **Ebook Voice Player (this app)** | **¥40 one-time purchase** | **322 / 75 languages & regional accents** | Online synthesis; cache works offline | **Sentence + word highlight / auto chapters** | **MP3 + ID3 + SRT/LRC** | Windows 10/11, ~200 MB |
 | Ebook to Audio | $24.99 | 9 languages | Fully offline | Yes / Yes | Yes | Windows, ~3.8 GB |
 | NaturalReader | Limited free tier; subscription | 150+ / 20+ languages | Mostly online | Yes / Partial | Paid | Windows / Web / mobile |
 | Speechify | Subscription | Premium multilingual voices, strongest in English | Online | Yes / Partial | Paid | Multi-platform |
@@ -195,7 +195,7 @@ logs/app.log    Rotating logs (2 MB × 3)
 
 [**Microsoft Store: Ebook Voice Player - Text To Speech Ebook Reader →**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
 
-- China Store price: **¥40**, with a **free trial**; other regions follow the Store listing.
+- China Store price: **¥40**, one-time purchase, no trial; other regions follow the Store listing.
 - Requirements: Windows 10 version 17763 or later / Windows 11, x64.
 - Install size: about **200 MB**.
 

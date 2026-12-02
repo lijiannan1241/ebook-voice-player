@@ -141,7 +141,7 @@ og_description: "上班族实测：电脑端批量导入电子书→按章导出
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">免费试用</span>
+            <span class="store-badge-kicker">一次性买断</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

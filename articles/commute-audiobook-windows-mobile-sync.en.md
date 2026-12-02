@@ -141,7 +141,7 @@ og_description: "Commuter tested: PC batch import → Chapter MP3 export → Pho
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">Free Trial</span>
+            <span class="store-badge-kicker">One-Time Purchase</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

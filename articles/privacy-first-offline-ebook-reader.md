@@ -185,13 +185,13 @@ og_description: "隐私党实测：书籍本地解析、仅合成文本上云、
         <li>🚫 <strong>账号/广告/遥测/推送</strong>：统统没有</li>
         <li>🗑️ <strong>卸载</strong>：删个文件夹走人，不留痕迹</li>
       </ul>
-      <p>微软商店搜 <strong>Ebook Voice Player</strong>，提供免费试用。不放心？装上、断网、导入本地书、阅读、加书签、导出笔记、卸载、查文件夹——全程无网络、无账号、无广告、无残留。隐私不妥协，听书不将就。</p>
+      <p>微软商店搜 <strong>Ebook Voice Player</strong>，一次性买断 US$5.69 / ¥40。不放心？装上、断网、导入本地书、阅读、加书签、导出笔记、卸载、查文件夹——全程无网络、无账号、无广告、无残留。隐私不妥协，听书不将就。</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">免费试用</span>
+            <span class="store-badge-kicker">一次性买断</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

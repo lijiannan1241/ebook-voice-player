@@ -12,7 +12,7 @@ og_description: "Word Docs → Instant Audiobook: Keeps Headings/Tables/Code/Com
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Office Efficiency Tested</p>
     <h1>DOCX Voice Reader for Office: Contracts, Reports, Proposals Hands-Free, 3× Efficiency</h1>
-    <p>Dozens of Word Docs daily burning eyes? Drag Contracts, Research Reports, Tech Proposals, Meeting Minutes into Ebook Voice Player: Keeps Document Structure, Chapter Jump, Bookmarks/Notes, One-Click MP3 Export. Office Reading 3× Faster. Free Trial, No Ads.</p>
+    <p>Dozens of Word Docs daily burning eyes? Drag Contracts, Research Reports, Tech Proposals, Meeting Minutes into Ebook Voice Player: Keeps Document Structure, Chapter Jump, Bookmarks/Notes, One-Click MP3 Export. Office Reading 3× Faster. One-Time Purchase, No Ads.</p>
     <p><strong>v1.8.0 note:</strong> besides DOCX, the importer now handles DOC, RTF, ODT and FB2. The Reading Hub collects notes and bookmarks from all documents with Markdown/JSON export, and Voice Studio turns meeting minutes or training scripts into shareable audio.</p>
   </div>
 </section>
@@ -160,13 +160,13 @@ og_description: "Word Docs → Instant Audiobook: Keeps Headings/Tables/Code/Com
         <li>Full Doc: Batch Export MP3 → Phone Offline → 1.5× Speed Commute Done</li>
         <li>Friday Batch Next Week's Docs → Monday AM Commute Already Listening</li>
       </ol>
-      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, Free trial available. That 80-Page Contract/Report/Proposal You Got This Week — Drag In Tonight, Tomorrow Commute Listened.</p>
+      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, one-time purchase (US$5.69 / ¥40). That 80-Page Contract/Report/Proposal You Got This Week — Drag In Tonight, Tomorrow Commute Listened.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">Free Trial</span>
+            <span class="store-badge-kicker">One-Time Purchase</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

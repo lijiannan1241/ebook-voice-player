@@ -93,8 +93,8 @@ og_description: "Tested 4 Windows TTS readers on voice quality, format support, 
 
       <h2>Quick FAQ</h2>
       <details class="faq-item">
-        <summary>Q: What limits does the free trial have?</summary>
-        <div class="faq-answer"><p>A free trial is available in the Microsoft Store and the app is a one-time purchase with no subscription. MP3 export, bookmarks/notes and the sleep timer are core in-app features; see the Store listing for current trial terms.</p></div>
+        <summary>Q: Is there a trial version?</summary>
+        <div class="faq-answer"><p>No. The Microsoft Store listing has no trial; it is a one-time purchase of US$5.69 (CN ¥40) with no subscription. MP3 export, bookmarks/notes and the sleep timer are included; regional prices may change with the market.</p></div>
       </details>
       <details class="faq-item">
         <summary>Q: Can I use offline voice packs (Microsoft Speech Platform)?</summary>
@@ -106,7 +106,7 @@ og_description: "Tested 4 Windows TTS readers on voice quality, format support, 
       </details>
 
       <h2>Bottom Line</h2>
-      <p>If you have a "must finish this book by listening" need on Windows—commute novels, exam prep textbooks, report skimming, or large-print+voice for elders—<strong>Ebook Voice Player is currently the most complete, least friction, most privacy-respecting choice</strong>. Search "Ebook Voice Player" in Microsoft Store or hit the link below. Free trial, uninstall if it doesn't click, zero residue.</p>
+      <p>If you have a "must finish this book by listening" need on Windows—commute novels, exam prep textbooks, report skimming, or large-print+voice for elders—<strong>Ebook Voice Player is currently the most complete, least friction, most privacy-respecting choice</strong>. Search "Ebook Voice Player" in Microsoft Store or hit the link below. One-time purchase; uninstall if it doesn't click, zero residue.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">

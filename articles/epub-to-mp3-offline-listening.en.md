@@ -27,7 +27,7 @@ og_description: "Detailed tutorial: Convert EPUB to chapter-split MP3 with Ebook
         <li><strong>Feature limits</strong>: Free tiers cap file size, duration, add watermarks, no chapter split, single voice only.</li>
         <li><strong>Unreliable</strong>: Queue times, conversion failures, dead download links, ad walls.</li>
       </ol>
-      <p>Local software <strong>Ebook Voice Player</strong> (Microsoft Store, free trial) solves all three: books never leave PC, chapters auto-split, voice/speed per book, MP3 export watermark-free.</p>
+      <p>Local software <strong>Ebook Voice Player</strong> (Microsoft Store, US$5.69 one-time) solves all three: books never leave PC, chapters auto-split, voice/speed per book, MP3 export watermark-free.</p>
 
       <h2>Prerequisites (5-Minute Setup)</h2>
       <ul>
@@ -133,7 +133,7 @@ og_description: "Detailed tutorial: Convert EPUB to chapter-split MP3 with Ebook
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">Free Trial</span>
+            <span class="store-badge-kicker">One-Time Purchase</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

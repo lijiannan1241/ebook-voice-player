@@ -5,7 +5,7 @@ description: "失眠党/睡前听书党实测：Ebook Voice Player内置睡眠�
 lang: zh-Hans
 hreflang_en: "/articles/sleep-timer-audiobook-assistant.en/"
 og_title: "睡前听书定时关闭神器：睡眠定时器+进度保存，醒来接着听"
-og_description: "失眠党必备：睡眠定时器按分钟设定、最后30秒渐弱停止、进度精准保存、醒来自动续读。配合慢速温柔语音、护眼模式、MP3导出离线听。免费试用无广告。"
+og_description: "失眠党必备：睡眠定时器按分钟设定、最后30秒渐弱停止、进度精准保存、醒来自动续读。配合慢速温柔语音、护眼模式、MP3导出离线听。买断制、无广告。"
 ---
 
 <section class="page-hero">
@@ -153,7 +153,7 @@ og_description: "失眠党必备：睡眠定时器按分钟设定、最后30秒�
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">免费试用</span>
+            <span class="store-badge-kicker">一次性买断</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

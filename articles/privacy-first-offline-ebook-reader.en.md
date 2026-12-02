@@ -187,13 +187,13 @@ og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, N
         <li>🚫 <strong>Account/Ads/Telemetry/Push</strong>: None.</li>
         <li>🗑️ <strong>Uninstall</strong>: Delete One Folder. Walk Away Clean.</li>
       </ul>
-      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, Free trial available. Skeptical? Install → Disconnect Net → Import Local Book → Read → Bookmark → Export Notes → Uninstall → Check Folder. Zero Net, Zero Account, Zero Ads, Zero Residue. Privacy No Compromise, Listening No Settling.</p>
+      <p>Microsoft Store Search <strong>Ebook Voice Player</strong>, one-time purchase (US$5.69 / ¥40). Skeptical? Install → Disconnect Net → Import Local Book → Read → Bookmark → Export Notes → Uninstall → Check Folder. Zero Net, Zero Account, Zero Ads, Zero Residue. Privacy No Compromise, Listening No Settling.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">Free Trial</span>
+            <span class="store-badge-kicker">One-Time Purchase</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

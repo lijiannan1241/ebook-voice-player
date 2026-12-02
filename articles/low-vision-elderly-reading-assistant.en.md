@@ -152,7 +152,7 @@ og_description: "Low vision/presbyopia/reading fatigue savior: Font 36px/Line 2.
 
       <h2>Summary: Elder Reading Freedom — Cheap, Simple, Zero Fuss</h2>
       <ol>
-        <li>Microsoft Store Install <strong>Ebook Voice Player</strong> (Free Trial)</li>
+        <li>Microsoft Store Install <strong>Ebook Voice Player</strong> (US$5.69 / ¥40)</li>
         <li>One-Time Config: Large Font, Sparse Lines, High Contrast, Slow Speed, Xiaoxiao Voice</li>
         <li>Batch Export MP3 → Transfer to Elder Phone/Feature Phone/MP3 Player</li>
         <li>Teach Three Keys: Play/Pause, Prev/Next Chapter, Vol ±</li>
@@ -164,7 +164,7 @@ og_description: "Low vision/presbyopia/reading fatigue savior: Font 36px/Line 2.
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">Free Trial</span>
+            <span class="store-badge-kicker">One-Time Purchase</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

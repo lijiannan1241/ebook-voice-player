@@ -152,7 +152,7 @@ og_description: "低视力/老花眼/阅读疲劳救星：字号行距随心调�
 
       <h2>总结：给长辈的阅读自由，不贵、不难、不折腾</h2>
       <ol>
-        <li>微软商店装 <strong>Ebook Voice Player</strong>（免费试用）</li>
+        <li>微软商店装 <strong>Ebook Voice Player</strong>（US$5.69 / ¥40 买断）</li>
         <li>一次性配置：大字、疏行、高对比、慢速、晓晓语音</li>
         <li>批量导出 MP3 → 传长辈手机/老人机/MP3 播放器</li>
         <li>教三个键：播放/暂停、上一章/下一章、音量±</li>
@@ -164,7 +164,7 @@ og_description: "低视力/老花眼/阅读疲劳救星：字号行距随心调�
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">免费试用</span>
+            <span class="store-badge-kicker">一次性买断</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>

@@ -101,13 +101,13 @@ og_description: "Tested 10+ Microsoft Edge TTS Chinese voices: Xiaoxiao, Yunxi, 
       </table>
 
       <h2>Bottom Line: Stop Settling for Robotic Voices</h2>
-      <p>Microsoft Store → <strong>Ebook Voice Player</strong> → Voice Panel Click → Xiaoxiao/Yunxi/Yunyang/Xiaoyi At Your Fingertips. Novels→Xiaoxiao, News→Yunxi, Stories→Yunyang, Sleep→Xiaoyi. Free trial available. Don't Like? Uninstall, Zero Residue.</p>
+      <p>Microsoft Store → <strong>Ebook Voice Player</strong> → Voice Panel Click → Xiaoxiao/Yunxi/Yunyang/Xiaoyi At Your Fingertips. Novels→Xiaoxiao, News→Yunxi, Stories→Yunyang, Sleep→Xiaoyi. One-time purchase (US$5.69 / ¥40). Don't like it? Uninstall, zero residue.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">
           <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
           <span class="store-badge-text">
-            <span class="store-badge-kicker">Free Trial</span>
+            <span class="store-badge-kicker">One-Time Purchase</span>
             <span class="store-badge-name">Microsoft Store</span>
           </span>
         </a>
