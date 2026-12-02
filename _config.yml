@@ -72,6 +72,17 @@ defaults:
     values:
       layout: "default"
   # Note: lang is set per-file in front matter (en for .en.md, zh-Hans for others)
+  # The error page and the Search Console token file are not content pages.
+  # Submitting them invites "crawled - currently not indexed" noise, and the
+  # error page would be probed as a 404 straight from the sitemap.
+  - scope:
+      path: "404.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "google62978c85f5e67e5d.html"
+    values:
+      sitemap: false
 
 # Collections
 collections:
