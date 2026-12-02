@@ -57,8 +57,9 @@ og_description: "规格会变，结构不会。先把结构做对，改规格时
 <p>处理办法是在后期统一做一次响度归一化（例如按平台要求的目标响度处理）。工具负责生成与导出，这一步仍属于后期工序，别指望导出即合规。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：整本一个文件，或按章节拆成音轨，字幕同步生成。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：整本一个文件，或按章节拆成音轨，字幕同步生成。</figcaption>
 </figure>

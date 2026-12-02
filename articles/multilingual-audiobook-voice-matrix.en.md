@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "The One Table Every Multilingual Audiobook Needs: Language × Voice × Rate"
-description: "Producing the same book in several languages fails on per-chapter voice inconsistency, not on translation. Listeners cannot name what is wrong, but they hear the narrator change. One reference table turns multilingual work from trial and error into parameter management."
+title: "Multilingual Audiobook: Language, Voice and Rate"
+description: "Producing one book in several languages fails on per-chapter voice inconsistency, not translation. Listeners hear the narrator change; a table prevents it."
 lang: en
 hreflang_zh: "/articles/multilingual-audiobook-voice-matrix/"
 og_title: "Parameter Management for Multilingual Audiobooks: One Table, Ten Reworks Saved"
@@ -57,14 +57,16 @@ og_description: "Four columns — language, voice, rate, pause — written down 
 <p>Subtitles also serve bilingual editions directly — one audio track, two subtitle files — which language learners value highly.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: chapter tracks plus simultaneous subtitles — the same structure carries every language.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: chapter tracks plus simultaneous subtitles — the same structure carries every language.</figcaption>
 </figure>
 
 <h2>The same problem in another scene</h2>
 <p>What makes the table pay off is really an older habit upstream: decide the parameter on the spot and write it down, rather than leaving it in someone's head. The people building internal audio libraries call the same thing a process record — 200 files, five steps, an artefact for each — which sounds clumsier than a table, but without it a multilingual release ends up auditioning voices from scratch the second time round. That process is written up in <a href="{{ site.baseurl }}/articles/institutional-document-audio-library.en/">turning 200 policy files into a searchable audio library</a>.</p>
+<p>The table settles which voice to use; it does not settle whether chapter twelve sounds like chapter one. Any of the four parameters nudged on a single chapter gives it away on a continuous listen, and no amount of per-chapter auditioning catches it. Locking all four once, then auditioning chapters one, ten and twenty before running the batch, is in <a href="{{ site.baseurl }}/articles/long-form-audiobook-voice-consistency.en/">twenty chapters, one narrator</a>.</p>
 
 <h2>Art brief and clip notes</h2>
 <div class="callout">

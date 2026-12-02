@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Batch DOCX to Audio Archive: Split by Chapter and Ship Subtitles, or You Will Rebuild It"
-description: "Rendering a folder of DOCX into one long MP3 feels efficient until someone edits a sentence. Chapter tracks, chapter filenames and audio-plus-subtitle export are what keep a batch job maintainable."
+title: "Batch DOCX to Audio: Split by Chapter, Ship Subtitles"
+description: "Rendering a folder of DOCX into one long MP3 feels efficient until someone edits a sentence. Chapter tracks and filenames keep it maintainable."
 lang: en
 hreflang_zh: "/articles/docx-batch-to-audiobook-chapters/"
 og_title: "Batch DOCX to Audio: Why One Big MP3 Is a Trap"
@@ -46,8 +46,9 @@ og_description: "Batch jobs fail on rework, not on speed. Per-chapter tracks, ch
 <p>Writing that into the acceptance criteria is worth far more than writing "good audio quality".</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: library and cache live in local folders; exported files are yours to keep.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: library and cache live in local folders; exported files are yours to keep.</figcaption>
 </figure>

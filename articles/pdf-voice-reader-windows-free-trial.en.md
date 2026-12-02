@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Best PDF Voice Reader for Windows: Research Papers, Reports, Contracts—Listen, Don't Strain"
+title: "PDF Voice Reader for Windows: Papers and Contracts"
 description: "Tested 4 Windows PDF readers for researchers/professionals: Ebook Voice Player, Edge, Adobe Reader, SumatraPDF."
 lang: en
 hreflang_zh: "/articles/pdf-voice-reader-windows-free-trial/"

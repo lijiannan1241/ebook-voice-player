@@ -49,8 +49,9 @@ og_description: "台词表改成一行一句、角色锁音色、按句导出—
 <p>引擎侧的命名规范、事件绑定、音量曲线，仍由项目自己定义。把这条边界写进需求文档，能避免"以为工具能一键接入"的预期落差。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：配音工坊的四种模式——语言学习、游戏配音、文字转语音、无障碍朗读。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：配音工坊的四种模式——语言学习、游戏配音、文字转语音、无障碍朗读。</figcaption>
 </figure>

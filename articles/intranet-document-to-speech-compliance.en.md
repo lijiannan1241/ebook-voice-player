@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Passing a Compliance Review for Intranet Document-to-Speech: Separate the Three Stages"
-description: "Most document-to-audio projects do not fail on technology, they fail on due diligence. Split import, synthesis and export apart, state what happens on the machine and what needs the network, and the review has something to work with."
+title: "Intranet Document-to-Speech: Passing a Compliance Review"
+description: "Most document-to-audio projects fail on due diligence, not technology. Split import, synthesis and export, and say plainly what needs the network."
 lang: en
 hreflang_zh: "/articles/intranet-document-to-speech-compliance/"
 og_title: "Document-to-Speech Under Compliance Review: Three Stages, Six Questions"
@@ -63,8 +63,9 @@ og_description: "Import and parsing, speech synthesis, export and archiving — 
 <p>One thing to be explicit about: whether this fits a classified environment depends on the organisation's own security rules and on how the synthesis endpoint is deployed. The tool makes no compliance claim either way. What this article offers is an auditable description of a workflow, not a compliance verdict.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: the library and audio cache stay on the machine, with no account required.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: the library and audio cache stay on the machine, with no account required.</figcaption>
 </figure>

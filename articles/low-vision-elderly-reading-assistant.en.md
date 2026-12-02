@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Best Reading Aid for Low Vision & Elderly: Large Font + Voice Sync on Windows"
+title: "Reading Aid for Low Vision: Large Font and Voice Sync"
 description: "For low vision, presbyopia, reading fatigue: Ebook Voice Player offers independent font size/line/paragraph spacing, voice-sync highlight."
 lang: en
 hreflang_zh: "/articles/low-vision-elderly-reading-assistant/"

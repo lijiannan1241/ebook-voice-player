@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Highlight"
+title: "DIY English Listening Material from Your Own EPUB"
 description: "English learners tested: Ebook Voice Player turns original English ebooks (Sapiens, Atomic Habits, Harry Potter) into adjustable-speed MP3."
 lang: en
 hreflang_zh: "/articles/english-learning-custom-listening-materials/"

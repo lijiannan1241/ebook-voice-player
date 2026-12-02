@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Best Windows Ebook Reader with TTS: 2026 Hands-on Comparison & Pitfall Guide"
+title: "Best Windows Ebook Reader with TTS: 2026 Comparison"
 description: "Comparison of 4 Windows TTS readers — Ebook Voice Player, Edge Read Aloud, Balabolka, NaturalReader — on voice quality, formats and privacy."
 lang: en
 hreflang_zh: "/articles/windows-ebook-reader-tts-comparison/"

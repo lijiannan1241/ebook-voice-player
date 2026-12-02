@@ -54,11 +54,15 @@ og_description: "神经合成需要联网，播放和分发不需要。导出到
 <p>另外，合成语音在处理多音字、专有名词时可能读错，导出后建议抽查一遍人名、地名与学科术语。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：课件整包导入，自动识别章节，导出后即可带走。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：课件整包导入，自动识别章节，导出后即可带走。</figcaption>
 </figure>
+
+<h2>另一个场景里的同一个问题</h2>
+<p>材料做完只是开始：学生要的不是一段能播的音频，而是一段能反复定位、放慢、重听的材料。这两件事的差别很大——老师按"讲完一课"组织内容，学生按"这一句没听懂"使用内容。把定位、倍速、字幕锁定时间轴串成闭环的做法，见<a href="{{ site.baseurl }}/articles/intensive-listening-highlight-and-lrc/">精听的最小闭环</a>。如果班上有听障学生或阅读障碍学生，字幕那一段比音频本身更关键。</p>
 
 <h2>配图与素材说明</h2>
 <div class="callout">

@@ -57,11 +57,16 @@ og_description: "当前句底色 + 当前词描边 + 点击任意字符起读，
 <p>对精听来说，这意味着"今天练到第 7 章第 3 段"这件事不会因为关掉程序而丢失。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：句底色 + 词描边，声音走到哪就亮到哪。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：句底色 + 词描边，声音走到哪就亮到哪。</figcaption>
 </figure>
+
+<h2>另一个场景里的同一个问题</h2>
+<p>精听材料最好来自学生正在学的那一课，而不是通用语料库；但一个班三五十人、三五档水平，备课端必须能批量出材料，否则老师宁可去网上找现成的、不对版的音频。从词表或课文到分档音频的流程，见<a href="{{ site.baseurl }}/articles/teacher-listening-material-from-wordlist/">教师用词表十分钟做听力材料</a>。这里面真正卡人的不是音质，是把重复出现的词先砍掉。</p>
+<p>"明天从同一句继续"这件事，在长文档阅读里叫"回到上次的位置"，难度高一个量级：文件重导入、书源换版、程序升级，都可能让记录的百分比失效。五级锚点从精确到兜底怎么设计，见<a href="{{ site.baseurl }}/articles/long-document-audio-resume-reliability/">长文档的续读可靠性</a>。</p>
 
 <h2>配图与素材说明</h2>
 <div class="callout">

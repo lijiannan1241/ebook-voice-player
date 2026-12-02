@@ -59,8 +59,9 @@ og_description: "慢速版练听辨、常速版练理解、快速版练反应—
 <p>把工具的适用范围说清楚，比宣称"什么都能读"更有说服力。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：课件与讲义整包导入，自动识别章节，按需导出。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：课件与讲义整包导入，自动识别章节，按需导出。</figcaption>
 </figure>

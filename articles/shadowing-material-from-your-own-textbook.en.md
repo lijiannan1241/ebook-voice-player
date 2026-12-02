@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Shadow the Page You Are Actually Studying, Not Someone Else's Sample Sentences"
-description: "Ready-made apps have clean example sentences, but they are rarely the passage you have to read tomorrow. Paste your text one line per row into the language-learning mode, pick the regional voice, slow it down and leave a gap to speak into."
+title: "Shadow the Page You Are Actually Studying"
+description: "Ready-made apps bring clean example sentences, rarely the passage you must read tomorrow. Paste your own text, pick a regional voice, slow it down."
 lang: en
 hreflang_zh: "/articles/shadowing-material-from-your-own-textbook/"
 og_title: "Make Your Own Shadowing Material: It Should Follow Your Syllabus"
@@ -58,8 +58,9 @@ og_description: "One line per row, regional voice, slow rate with long pauses, s
 <p>So reading, listening and practising become one activity, with no text shuttled between two tools.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: the current sentence is tinted, the current word outlined — the highlight follows the voice.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: the current sentence is tinted, the current word outlined — the highlight follows the voice.</figcaption>
 </figure>

@@ -47,8 +47,9 @@ og_description: "批量任务最怕返工。按章分轨 + 章节化命名 + SRT
 <p>把这条写进验收标准，比写"音质良好"有用得多。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：书库、缓存都在本地目录，导出文件由使用方自己保管。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：书库、缓存都在本地目录，导出文件由使用方自己保管。</figcaption>
 </figure>

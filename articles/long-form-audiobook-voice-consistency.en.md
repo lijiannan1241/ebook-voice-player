@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Twenty Chapters, One Narrator: Keeping Voice Consistent Across a Long Audiobook"
-description: "The defect listeners catch first in a long book is voice drift — bright in chapter one, oddly low by chapter twelve. The cause is almost always a fresh voice choice per chapter. Lock the parameters, write them into the delivery note."
+title: "Twenty Chapters, One Narrator: Voice Consistency"
+description: "The defect listeners catch first is voice drift — bright in chapter one, oddly low by twelve. It is almost always a fresh voice choice made per chapter."
 lang: en
 hreflang_zh: "/articles/long-form-audiobook-voice-consistency/"
 og_title: "Voice Consistency in Long Audiobooks: Put the Parameters in Writing"
@@ -56,11 +56,16 @@ og_description: "Lock voice, rate, pitch and paragraph pause once, and twenty ch
 <p>The library defaults to a 2 GB quota with LRU eviction beyond that; chapters you care about can be pinned so they are never reclaimed.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: filter voices by language and region, audition, then lock.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: filter voices by language and region, audition, then lock.</figcaption>
 </figure>
+
+<h2>The same problem in another scene</h2>
+<p>Consistency across languages rests on a table, not on memory — here that is only a reminder. How the table is designed (language × voice × rate, why one rate cannot serve every language, what to do with mixed-language paragraphs) is its own subject: <a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix.en/">the one table every multilingual release needs</a>. With several languages the parameter combinations multiply past what anyone remembers chapter by chapter.</p>
+<p>In games the same failure arrives in different units: not one narrator across twenty chapters, but five people voicing five characters with no voice director in the room. The tool changes from locking one parameter set to writing a voice card per character, and the symptom is identical — every line passes alone, and back to back you cannot tell who is speaking. That thread is in <a href="{{ site.baseurl }}/articles/small-team-character-voice-consistency.en/">making five characters sound distinct</a>.</p>
 
 <h2>Art brief and clip notes</h2>
 <div class="callout">

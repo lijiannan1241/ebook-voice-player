@@ -57,11 +57,16 @@ og_description: "音色、语速、音调、段间停顿四项一旦锁定，20 
 <p>音频库默认配额 2 GB，超出后按 LRU 回收；重要的章节可以锁定保护，避免被回收掉。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：按语言与地区筛选音色，试听后再锁定。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：按语言与地区筛选音色，试听后再锁定。</figcaption>
 </figure>
+
+<h2>另一个场景里的同一个问题</h2>
+<p>多语种版本的一致性靠表，不靠记忆——这句话在这里只是一个提醒，那张表本身怎么设计（语言 × 音色 × 语速四列，为什么语速不能一套通用，混排段落怎么处理）是另一篇文章的主题：<a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix/">多语种版本最该建的那张表</a>。语言一多，参数组合会指数增长，靠单章试听记不住，只能落表。</p>
+<p>同一个问题在游戏里换了单位：不是一个人读二十章，而是五个人演五个角色，且没有配音导演把关。手段从"锁死一套参数"变成"给每个角色一张声线卡"，但失败的形态一模一样——单句听着都行，连起来分不清谁在说话。这条线索见<a href="{{ site.baseurl }}/articles/small-team-character-voice-consistency/">小团队怎么让五个角色听得出区别</a>。</p>
 
 <h2>配图与素材说明</h2>
 <div class="callout">

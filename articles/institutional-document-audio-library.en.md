@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "200 Policy Files into a Searchable Audio Library: A Five-Step Handover Process"
-description: "The hard part of audio publishing a policy set is not synthesis, it is making the process reproducible by whoever inherits it. Five steps, one checkable artefact per step, and the two steps everyone skips."
+title: "200 Policy Files into a Searchable Audio Library"
+description: "The hard part of audio-publishing a policy set is not synthesis, it is making the process reproducible by whoever inherits it. Five steps, one artefact each."
 lang: en
 hreflang_zh: "/articles/institutional-document-audio-library/"
 og_title: "Audio Publishing Policy Documents: Five Steps and Their Artefacts"
@@ -57,14 +57,16 @@ og_description: "Import inventory, chapter calibration, parameter lock, chapter 
 <p>Neither step produces a single second of audio. Both decide whether the audio can still be maintained in six months.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: library and cache are local and need no account; synthesis itself uses an online speech service.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: library and cache are local and need no account; synthesis itself uses an online speech service.</figcaption>
 </figure>
 
 <h2>The same problem in another scene</h2>
 <p>This loop — inventory, verify, lock parameters, name by chapter, sample — shows up again almost unchanged in multilingual audiobook production, except the numbering scheme is replaced by three columns: language, voice, rate. The difference is scale: once a publisher covers several languages the parameter combinations multiply and nothing short of a table holds them; an internal library usually runs one or two languages and a written process record is enough. Both are doing the same thing, turning a one-off decision into a document someone else can reuse. The table itself is in <a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix.en/">the one table every multilingual release needs</a>.</p>
+<p>Once the same files reach a reader the problem turns: archiving is about finding, while a person working through one document is about picking up where they stopped. Policy files run long and interruptions are normal, so resuming mid-sentence matters more than a table of contents. That thread is broken into five anchor levels in <a href="{{ site.baseurl }}/articles/long-document-audio-resume-reliability.en/">resume reliability for long documents</a>, which is also what survives a re-import or a re-issued source file.</p>
 
 <h2>Art brief and clip notes</h2>
 <div class="callout">

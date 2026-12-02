@@ -50,8 +50,9 @@ og_description: "按字符计费的平台，成本 = 字数 × 版本数。这�
 <p>第三，把参数（音色、语速、停顿）写进项目档案。第三个版本换人接手时，这一条能省掉整轮返工。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：音色先试听再决定，按语言与地区分组筛选。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：音色先试听再决定，按语言与地区分组筛选。</figcaption>
 </figure>

@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Casting and Naming Game Voice Lines: From Script Table to Engine-Ready Audio"
-description: "The fragile part of voice delivery is not audio quality, it is filenames. Get the naming rule wrong and importing becomes a listening exercise. Fix the character identity first, then batch export, then subtitles."
+title: "Casting and Naming Game Voice Lines"
+description: "The fragile part of voice delivery is not audio quality, it is filenames. Fix character identity first, then batch export — or importing becomes listening."
 lang: en
 hreflang_zh: "/articles/game-dialogue-voice-casting-and-naming/"
 og_title: "Naming Conventions for Game Voice: One Regex Saves a Whole Pass of Manual Matching"
@@ -59,8 +59,9 @@ og_description: "Character identity, index and chapter kept consistent is what l
 <p>One folder per chapter makes updates incremental: revise a chapter's dialogue and only that folder changes, which keeps the diff readable in version control.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: game dubbing mode assigns a voice per character and keeps naming consistent on export.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: game dubbing mode assigns a voice per character and keeps naming consistent on export.</figcaption>
 </figure>

@@ -60,8 +60,9 @@ og_description: "音色按语言与国家/地区分组，选定地区再挑具�
 <p>工具在这里的作用只是"提供可控的对照材料"——它不评价哪种口音更好。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：音色按地区分组，可先试听再选定，配合词级高亮跟读。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：音色按地区分组，可先试听再选定，配合词级高亮跟读。</figcaption>
 </figure>

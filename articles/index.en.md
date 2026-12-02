@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Ebook Voice Player Complete Guide Collection: 34 Deep-Dive Tutorials (Foundation + 7 Industry Scenarios)"
-description: "Official Ebook Voice Player Guide Collection: Windows Ebook TTS Comparison, EPUB→MP3 Offline Listening, PDF Voice Reading, Chinese Neural Voice Selection."
+title: "Ebook Voice Player Guides: 34 Tutorials"
+description: "34 official guides: Windows TTS comparison, EPUB to MP3 offline listening, PDF voice reading, plus 21 industry-scenario walkthroughs."
 lang: en
 hreflang_zh: "/zh/articles/"
 permalink: /articles/

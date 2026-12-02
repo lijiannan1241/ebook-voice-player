@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "DOCX Voice Reader for Office: Contracts, Reports, Proposals Hands-Free, 3× Efficiency"
+title: "DOCX Voice Reader for Contracts and Reports"
 description: "Office workers tested: Drag Word DOCX into Ebook Voice Player → Instant Audiobook. Preserves Heading Hierarchy, Table Text, Code Blocks, Comments."
 lang: en
 hreflang_zh: "/articles/docx-voice-reader-office-efficiency/"

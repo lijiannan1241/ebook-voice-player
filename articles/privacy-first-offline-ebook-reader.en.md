@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Privacy-First Offline Ebook Reader: Books Never Leave Device, Only Synthesis Text to Cloud"
+title: "Privacy-First Ebook Reader: Books Stay Local"
 description: "Privacy test: Ebook Voice Player parses EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP locally. Only selected narration text sent to Microsoft Edge TTS."
 lang: en
 hreflang_zh: "/articles/privacy-first-offline-ebook-reader/"

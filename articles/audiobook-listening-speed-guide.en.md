@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "What Speed Should You Listen to Audiobooks At? Match the Content, Not a Number"
-description: "Faster is not automatically better. Novels, reports, textbooks and bedtime reading each have a workable range — plus a three-minute test and one thing to decide before exporting MP3."
+title: "What Speed Should You Listen to Audiobooks At?"
+description: "Faster is not automatically better. Novels, reports and textbooks have different workable ranges — plus a three-minute test and one export decision."
 lang: en
 hreflang_zh: "/articles/audiobook-listening-speed-guide/"
 og_title: "Audiobook Listening Speed: Ranges by Content and a 3-Minute Test"

@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "One Passage, British and American Voices: How to Train Accent Differences"
-description: "Regional voice differences get skipped in listening practice. The question is not which accent is more standard, it is that you will hear many of them. Generate two regional versions from the same text and compare; it beats memorising rules."
+title: "British vs American Voices from One Passage"
+description: "Regional differences get skipped in listening practice. Generate the same text in two accents, then work out which features you actually hear."
 lang: en
 hreflang_zh: "/articles/british-american-accent-same-text/"
 og_title: "British vs American English: An A/B Listening Drill From One Text"
@@ -59,8 +59,9 @@ og_description: "Voices are grouped by language, then country or region, then in
 <p>The tool's role here is only to supply controlled comparison material. It does not rank accents.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: voices grouped by region, auditioned before selection, with word-level highlighting for shadowing.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: voices grouped by region, auditioned before selection, with word-level highlighting for shadowing.</figcaption>
 </figure>

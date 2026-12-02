@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Word-Level Highlighting, 0.5–3.0× Speed and LRC: The Smallest Closed Loop for Intensive Listening"
-description: "When intensive listening stalls, the problem is often not comprehension but not catching where the stress and linking land. Timed subtitles locate the sentence, word highlighting narrows it to the word, and speed control lets you hear that word again."
+title: "Word-Level Highlight, 0.5-3x Speed and LRC"
+description: "Intensive listening stalls not on comprehension but on missing where stress and linking land. Timed subtitles locate the sentence; highlight narrows the word."
 lang: en
 hreflang_zh: "/articles/intensive-listening-highlight-and-lrc/"
 og_title: "Three Controls for Intensive Listening: Locate, Slow Down, Replay"
@@ -56,11 +56,16 @@ og_description: "Sentence tint, word outline, click any character to start readi
 <p>For intensive listening that means "I got to chapter seven, paragraph three today" survives closing the app.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: sentence tint plus word outline, following the voice as it moves.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: sentence tint plus word outline, following the voice as it moves.</figcaption>
 </figure>
+
+<h2>The same problem in another scene</h2>
+<p>Shadowing material works best when it comes from the lesson actually being studied, not a generic corpus — but a class of thirty-five across four levels means material has to be batch-produced, or the teacher falls back on a downloadable clip that does not match the syllabus. Turning a word list or a textbook page into levelled audio is in <a href="{{ site.baseurl }}/articles/teacher-listening-material-from-wordlist.en/">word lists to listening material in ten minutes</a>. The bottleneck there is not audio quality; it is cutting the repeated words before synthesis.</p>
+<p>"Tomorrow, from the same sentence" is called resuming in long-document reading, and it is an order of magnitude harder: re-importing a file, re-issuing a source or upgrading the app can all invalidate a stored percentage. How five anchor levels degrade from precise to fallback is in <a href="{{ site.baseurl }}/articles/long-document-audio-resume-reliability.en/">resume reliability for long documents</a>.</p>
 
 <h2>Art brief and clip notes</h2>
 <div class="callout">

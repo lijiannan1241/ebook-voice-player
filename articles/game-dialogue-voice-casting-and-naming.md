@@ -60,8 +60,9 @@ og_description: "角色名、序号、章节信息保持一致，是批量导出
 <p>按章分目录的好处是增量更新：某一章改了台词，只替换那个目录，版本管理里能看清 diff。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：游戏配音模式按角色分配音色，导出时保持命名一致。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：游戏配音模式按角色分配音色，导出时保持命名一致。</figcaption>
 </figure>

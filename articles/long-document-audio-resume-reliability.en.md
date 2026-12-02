@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Long Documents Fail Midway: Chapter Structure and Exact Resume Are What Make Them Usable"
-description: "For anyone who depends on listening, reliability matters more than timbre. Losing a three-hundred-page document halfway costs more than time. Real chapter structure and position resolution that survives a re-import are the baseline for accessible reading."
+title: "Long Documents Fail Midway: Chapter Structure and Resume"
+description: "For anyone who depends on listening, reliability beats timbre. Real chapter structure and position resolution that survives a re-import are the difference."
 lang: en
 hreflang_zh: "/articles/long-document-audio-resume-reliability/"
 og_title: "Reliability in Accessible Reading: Chapter Structure and Five-Level Resume"
@@ -58,11 +58,16 @@ og_description: "Close the app at page 300 — can you get back to the same para
 <p>Pass all three and it is usable for long-form listening. Run that test before you come to depend on the tool.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: close your eyes and let the app read — long documents keep going.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: close your eyes and let the app read — long documents keep going.</figcaption>
 </figure>
+
+<h2>The same problem in another scene</h2>
+<p>In an organisation the same requirement turns into a delivery problem: once 200 files are archived, someone has to reach chapter twelve three years later from the filename alone rather than scrubbing a player, and the reader's "resume" has to survive a reinstall or a second machine. How those files go from import to a searchable library is in <a href="{{ site.baseurl }}/articles/institutional-document-audio-library.en/">turning 200 policy files into a searchable audio library</a>. Archiving settles the structure, resuming settles the experience; either one missing and the thing collapses halfway.</p>
+<p>Another group is not reading to finish but listening to understand: the same sentence on repeat, at half speed, with word-level highlight — they need a precise anchor, not a coarse percentage. That loop is in <a href="{{ site.baseurl }}/articles/intensive-listening-highlight-and-lrc.en/">the smallest closed loop for intensive listening</a>. Both are the same demand for anchor precision at two different scales.</p>
 
 <h2>Art brief and clip notes</h2>
 <div class="callout">

@@ -58,14 +58,16 @@ og_description: "语言、音色、语速、停顿四列，写清楚之后，任
 <p>字幕还能直接用于双语版本：一条音频、两套字幕，对语言学习者特别有用。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：按章拆轨 + 字幕同步导出，多语言版本可复用同一结构。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：按章拆轨 + 字幕同步导出，多语言版本可复用同一结构。</figcaption>
 </figure>
 
 <h2>另一个场景里的同一个问题</h2>
 <p>这张表能省事，靠的其实是上游一个更朴素的习惯：参数当场定、当场记，别留在谁的记忆里。做内部资料库的人把同一件事叫"流程记录"——200 份文件、五步流程、每一步都写产出物；听起来比建表笨，但没有这一步，多语种版本一样会在第二次改稿时从头试音色。那条流程怎么跑，见<a href="{{ site.baseurl }}/articles/institutional-document-audio-library/">200 份制度文件做成可检索有声库</a>。</p>
+<p>表建好只解决"选对"，不解决"每章都一样"。同一本书二十章，音色、语速、停顿任意一项在某一章被微调，连着听就露馅——而且单章试听永远发现不了。怎么把四项参数一次锁死、跑之前先做三章对听，写在<a href="{{ site.baseurl }}/articles/long-form-audiobook-voice-consistency/">同一本书 20 章怎么听起来像同一个人</a>。</p>
 
 <h2>配图与素材说明</h2>
 <div class="callout">

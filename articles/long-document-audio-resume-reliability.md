@@ -59,11 +59,16 @@ og_description: "读到第 300 页关掉程序，第二天能不能回到同一�
 <p>这三项都通过，才算能用于长时间阅读。建议在正式依赖这个工具之前，先做一次这样的测试。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：闭上眼，让程序替你读——长文档也能连续听下去。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：闭上眼，让程序替你读——长文档也能连续听下去。</figcaption>
 </figure>
+
+<h2>另一个场景里的同一个问题</h2>
+<p>同样的要求在机构里会变成交付问题：200 份文件归档之后，三年后得能从文件名直接定位到某一章，而不是打开播放器一格格拖；而读者端的"回到上次"要能跨设备、跨重装生效。那批文件怎么从导入走到可检索有声库，见<a href="{{ site.baseurl }}/articles/institutional-document-audio-library/">200 份制度文件做成可检索有声库</a>。归档定结构，续读定体验，缺一头都会在半路塌掉。</p>
+<p>另一类用户的目标不是"读完"而是"听懂"：同一句反复听、0.5 倍速、词级高亮，需要的是精确定位而不是粗粒度进度。这套闭环见<a href="{{ site.baseurl }}/articles/intensive-listening-highlight-and-lrc/">精听的最小闭环</a>。两者对锚点的精度要求其实是同一件事的两个刻度。</p>
 
 <h2>配图与素材说明</h2>
 <div class="callout">

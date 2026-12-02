@@ -58,14 +58,16 @@ og_description: "导入核对、章节校准、参数锁定、按章导出、差
 <p>这两步都不产生音频，但它们决定了这套音频半年后还能不能被维护。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：书库、缓存在本地，无需账号；合成环节默认使用在线语音服务。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4" type="video/mp4">
+      <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：书库、缓存在本地，无需账号；合成环节默认使用在线语音服务。</figcaption>
 </figure>
 
 <h2>另一个场景里的同一个问题</h2>
 <p>这套"清单—核对—锁参数—命名—抽查"的循环，在有声书的多语种版本里会原样再出现一次，只是把"单位编号"换成"语言 × 音色 × 语速"三列。区别在于：出版那边语言一多，参数组合会指数增长，不建表根本管不住；内部资料库这边通常只有一两种语言，靠流程记录就能撑住。两边其实在解决同一件事——把一次性的判断变成可复用的档案，细节见<a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix/">多语种版本最该建的那张表</a>。</p>
+<p>同一批文件交到读者手里，问题会换个方向：归档的目标是"找得到"，一个人把其中一份听完，目标变成"接得上"。制度文件动辄几十页，中途被打断是常态，于是"回到上次那句"比目录更实用。这条线索在<a href="{{ site.baseurl }}/articles/long-document-audio-resume-reliability/">长文档的续读可靠性</a>里被拆成五级锚点，文件重导入、书源换版之后仍然有效。</p>
 
 <h2>配图与素材说明</h2>
 <div class="callout">

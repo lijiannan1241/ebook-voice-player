@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "If the Keyboard Cannot Finish the Job, It Is Not Actually Comfortable"
-description: "A mouse is not the only way in. Play and pause, chapter changes, opening the library, settings, search and bookmarks all have shortcuts, so the whole loop can run without a pointer. All four themes clear WCAG AAA contrast."
+description: "A mouse is not the only way in. Play, chapter changes, library, settings, search and bookmarks all have shortcuts, so the loop runs without a pointer."
 lang: en
 hreflang_zh: "/articles/keyboard-only-reading-workflow/"
 og_title: "Full Keyboard Operation and High-Contrast Themes: Accessibility Is Not a Separate Mode"
@@ -58,8 +58,9 @@ og_description: "Space to play, Ctrl+B for a bookmark, Ctrl+F to search, Ctrl+1â
 <p>That turns "reading only at the computer" into "listening whenever", with no dependency on an account or cloud state â€” the exports are local files.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: listen with eyes closed, or let the text light up in step with the voice.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: listen with eyes closed, or let the text light up in step with the voice.</figcaption>
 </figure>

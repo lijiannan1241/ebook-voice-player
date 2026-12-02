@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Self-Publishing an Audiobook? Validate the Manuscript Before You Book a Studio"
-description: "On a limited budget the sensible order is to turn the manuscript into something listenable, test the pacing, and only then decide about a human narrator. One caveat up front: most retail platforms require human narration."
+title: "Self-Publishing an Audiobook: Test the Draft First"
+description: "On a limited budget, turn the manuscript into something listenable and test pacing before booking a studio. Note: retail platforms want human narration."
 lang: en
 hreflang_zh: "/articles/self-published-audiobook-first-sample/"
 og_title: "A First Audiobook for Independent Authors: Sample First, Studio Later"
@@ -51,8 +51,9 @@ og_description: "Export chapter one, listen to it end to end, note where it drag
 <p>Per-chapter export plus SRT or LRC subtitles gives listeners something to download and gives people who read along something to follow. The cost structure is simpler too: produce once, distribute for as long as the book sells.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: one file for the whole book, or one track per chapter with subtitles generated alongside.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: one file for the whole book, or one track per chapter with subtitles generated alongside.</figcaption>
 </figure>

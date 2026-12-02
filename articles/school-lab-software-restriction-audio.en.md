@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Locked-Down Computer Labs: Generate at Home, Carry the Audio on a USB Stick"
-description: "Many school labs forbid installing software, yet the lesson still needs audio. Split the work into generating and playing and the restriction stops being a wall: produce files where you can install things, play them anywhere that reads an MP3."
+title: "Locked-Down Computer Labs: Audio on a USB Stick"
+description: "Many school labs forbid installing software, yet the lesson needs audio. Split generating from playing and the restriction stops being a wall."
 lang: en
 hreflang_zh: "/articles/school-lab-software-restriction-audio/"
 og_title: "Audio for Restricted Classrooms: Generate First, Play Later"
@@ -53,11 +53,15 @@ og_description: "Neural synthesis needs a network; playback and distribution do 
 <p>Also, synthesis can mispronounce polyphonic characters and proper nouns. Spot-check names, places and subject terminology after export.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: import a whole courseware package, chapters detected, exported and ready to carry away.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: import a whole courseware package, chapters detected, exported and ready to carry away.</figcaption>
 </figure>
+
+<h2>The same problem in another scene</h2>
+<p>Producing the material is only half of it: a student does not want ten minutes of audio, they want the one sentence they missed, repeated and slowed down. Teachers organise by lesson; learners navigate by confusion. Chaining locate, slow down and replay into a loop — with subtitles pinning the timeline — is set out in <a href="{{ site.baseurl }}/articles/intensive-listening-highlight-and-lrc.en/">the smallest closed loop for intensive listening</a>. Where a class includes a hard-of-hearing or dyslexic student, the subtitle track matters more than the audio.</p>
 
 <h2>Art brief and clip notes</h2>
 <div class="callout">

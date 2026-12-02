@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Best Chinese Neural TTS Voices for Ebook Reading: 10+ Voices Tested (Xiaoxiao, Yunxi, Yunyang, Xiaoyi...)"
+title: "Chinese Neural TTS Voices Tested for Ebook Reading"
 description: "Hands-on test of Microsoft Edge TTS Chinese voices in Ebook Voice Player: Xiaoxiao (general), Yunxi (news), Yunyang (storytelling), Xiaoyi (emotive)."
 lang: en
 hreflang_zh: "/articles/chinese-neural-voices-tts-comparison/"

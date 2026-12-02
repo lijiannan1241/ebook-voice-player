@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Per-Word Pricing Punishes Long Audiobooks: Count Revision Rounds, Not Just Words"
-description: "Cloud TTS cost scales with word count and again with revision count. A 300,000-word book revised three times costs three times. Break the structure open and it becomes clear which part of a long project actually needs containing."
+title: "Audiobook TTS Cost: Per-Word Pricing and Revisions"
+description: "Cloud TTS bills by word, then again by revision. A 300,000-word book revised three times costs three times — unless you change what you pay for."
 lang: en
 hreflang_zh: "/articles/audiobook-cost-per-word-vs-local-render/"
 og_title: "The Cost Structure of Long Audiobooks: Word Quota vs Revision Rounds"
@@ -49,8 +49,9 @@ og_description: "On a per-character platform, cost = words × versions. That for
 <p>Third, record the parameters — voice, rate, pause — in the project file. When the third version lands on someone new, that line saves an entire round of rework.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto">
+  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: audition a voice before committing, filtered by language and region.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4" type="video/mp4">
+      <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: audition a voice before committing, filtered by language and region.</figcaption>
 </figure>

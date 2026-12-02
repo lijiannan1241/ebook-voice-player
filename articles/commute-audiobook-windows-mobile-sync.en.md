@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Commute Audiobook Setup: Windows Library → MP3 Export → Phone Offline Playback"
+title: "Commute Audiobook Setup: Windows to Phone, Offline"
 description: "Complete commuter workflow: PC Ebook Voice Player batch imports EPUB/PDF → Chapter-split MP3 export → Phone Smart AudioBook Player / Apple Books offline."
 lang: en
 hreflang_zh: "/articles/commute-audiobook-windows-mobile-sync/"

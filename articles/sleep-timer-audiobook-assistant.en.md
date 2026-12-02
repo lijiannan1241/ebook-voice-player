@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Sleep Timer Audiobook App: Auto-Stop + Progress Save + Resume Next Morning"
+title: "Sleep Timer for Audiobooks: Auto-Stop and Resume"
 description: "Insomniacs/bedtime listeners tested: Ebook Voice Player built-in Sleep Timer (by minutes), 30-second fade-out stop."
 lang: en
 hreflang_zh: "/articles/sleep-timer-audiobook-assistant/"
