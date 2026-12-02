@@ -1076,7 +1076,13 @@ strong { font-weight: 650; }
   body { background: #fff; font-size: 12pt; }
 }
 
-/* Comparison tables in guides: scroll inside the block instead of widening the page */
+/* Comparison tables in guides: fit the column on narrow screens and wrap instead of overflowing */
 .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 0 8px; }
-.table-scroll table { min-width: 540px; }
+.table-scroll table { width: 100%; min-width: 0; }
+.facts-table.compare { table-layout: fixed; }
+.facts-table.compare th,
+.facts-table.compare td { padding: 10px 6px; word-break: break-word; }
 .facts-table.compare th { width: auto; }
+.facts-table.compare th:nth-child(1) { width: 34%; }
+.facts-table.compare th:nth-child(2) { width: 24%; }
+.facts-table.compare th:nth-child(3) { width: 42%; }
