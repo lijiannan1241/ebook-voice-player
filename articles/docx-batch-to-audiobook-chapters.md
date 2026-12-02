@@ -4,6 +4,7 @@ title: "一堆 DOCX 批量转有声归档：按章分轨 + 字幕，才叫可维
 description: "把一个文件夹的 DOCX 合成一个大 MP3，看起来省事，改一个字就要从头再来。按章分轨、按章命名、音频与字幕同步导出，才能让批量任务不返工、可检索、可交接。"
 lang: zh-Hans
 hreflang_en: "/articles/docx-batch-to-audiobook-chapters.en/"
+hreflang_zh: "/articles/docx-batch-to-audiobook-chapters/"
 og_title: "DOCX 批量转有声：为什么不要导出成一个整包 MP3"
 og_description: "批量任务最怕返工。按章分轨 + 章节化命名 + SRT/LRC 同步导出，让替换某一章只需要动一个文件。"
 ---

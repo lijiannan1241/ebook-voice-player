@@ -4,6 +4,7 @@ title: "单词表转听力材料：老师 10 分钟做完一节课的量"
 description: "做听力材料的时间，大部分花在粘贴、朗读、导出、重命名上。把单词表整理成一行一个词，选定语速与停顿，字幕同步生成，省下的时间该用在备课上。"
 lang: zh-Hans
 hreflang_en: "/articles/teacher-listening-material-from-wordlist.en/"
+hreflang_zh: "/articles/teacher-listening-material-from-wordlist/"
 og_title: "教师自制听力材料：从单词表到音频 + 字幕的十分钟"
 og_description: "单词表一行一个、语速 0.8× 起、段间留够跟读时间、SRT 同步导出——这套流程不需要音频工作站。"
 ---

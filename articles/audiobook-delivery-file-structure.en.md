@@ -28,6 +28,7 @@ og_description: "Specs change, structure does not. Build the structure once and 
 <h2>Specs belong to someone else; structure belongs to you</h2>
 <p>Technical requirements differ between platforms and get revised. If every spec change forces you to reorganise your assets, the problem is not the spec — it is the structure.</p>
 <p>With the structure right, a spec change is a re-export with different settings: sources are intact, chapters are intact, naming is intact. With everything already flattened together, the only option is manual rebuilding.</p>
+<p>This structure is not only for retail platforms. When the recipient is an internal library, a training archive or a course pack, the technical requirements get looser — but naming and the manifest cost nothing to keep and save everything later. Only the numbering scheme changes, not the thinking. For where the boundaries sit in a public-sector deployment, see <a href="{{ site.baseurl }}/articles/intranet-document-to-speech-compliance.en/">the compliance review walkthrough</a>.</p>
 
 <h2>What the structure looks like</h2>
 <pre style="overflow-x:auto;background:rgba(16,23,38,0.06);padding:14px 16px;border-radius:10px;font-size:0.86rem;line-height:1.6">book-title/

@@ -4,6 +4,7 @@ title: "同一段话生成英音和美音：口音差异怎么练"
 description: "学听力时，地区音色差异常被忽略。问题不是「哪个更标准」，而是你将来会听到很多种口音。用同一段文字生成两个地区版本，对比效果比背规则直观得多。"
 lang: zh-Hans
 hreflang_en: "/articles/british-american-accent-same-text.en/"
+hreflang_zh: "/articles/british-american-accent-same-text/"
 og_title: "英音 vs 美音：用同一段文字做 A/B 听辨"
 og_description: "音色按语言与国家/地区分组，选定地区再挑具体声音，还能先试听。对比训练比规则记忆更有效。"
 ---

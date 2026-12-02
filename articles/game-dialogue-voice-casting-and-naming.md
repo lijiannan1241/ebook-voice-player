@@ -4,6 +4,7 @@ title: "角色音色分配与文件命名：从台词表到能导入引擎的音
 description: "交付给引擎的音频最怕命名混乱：台词表里叫「守卫 A」，文件里变成 guard_final_3。先把角色名规范下来，再谈批量导出与字幕，导入脚本才能稳定工作。"
 lang: zh-Hans
 hreflang_en: "/articles/game-dialogue-voice-casting-and-naming.en/"
+hreflang_zh: "/articles/game-dialogue-voice-casting-and-naming/"
 og_title: "游戏配音的命名规范：一条正则省掉一整轮人工对表"
 og_description: "角色名、序号、章节信息保持一致，是批量导出能被程序消费的前提。工具负责生成与导出，引擎接入规范仍由项目定义。"
 ---

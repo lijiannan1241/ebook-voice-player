@@ -4,6 +4,7 @@ title: "有声书按字数计费，长篇越做越亏？先算清改稿成本"
 description: "云端 TTS 平台的成本随字数线性增长，还随改稿次数叠加。30 万字的书改三遍就是三倍。把成本结构拆开看，才知道长篇项目真正该省的是哪一段。"
 lang: zh-Hans
 hreflang_en: "/articles/audiobook-cost-per-word-vs-local-render.en/"
+hreflang_zh: "/articles/audiobook-cost-per-word-vs-local-render/"
 og_title: "长篇有声书的成本结构：字数额度 vs 改稿次数"
 og_description: "按字符计费的平台，成本 = 字数 × 版本数。这条公式决定了长篇项目最容易失控的地方不是录制，而是第三遍改稿。"
 ---

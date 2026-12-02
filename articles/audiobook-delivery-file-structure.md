@@ -4,6 +4,7 @@ title: "发行规格之前，先把文件结构做对"
 description: "平台对音频规格各有要求，工具不替你做最终合规检查。但有一件事可以提前做好：每章一个音频、一份对应字幕、文件名带序号和标题，上传前列一遍清单就能发现缺章。"
 lang: zh-Hans
 hreflang_en: "/articles/audiobook-delivery-file-structure.en/"
+hreflang_zh: "/articles/audiobook-delivery-file-structure/"
 og_title: "有声书交付前的文件结构：按章分轨 + 字幕 + 清单"
 og_description: "规格会变，结构不会。先把结构做对，改规格时只重导一次，而不是重新整理一遍素材。"
 ---
@@ -28,6 +29,7 @@ og_description: "规格会变，结构不会。先把结构做对，改规格时
 <h2>规格是别人的，结构是自己的</h2>
 <p>不同平台对音频的技术要求不一致，而且会调整。如果每次改规格都要重新整理素材，说明问题不在规格，在结构。</p>
 <p>把结构做对之后，规格变化只是一次参数重导：源文件在、章节在、命名在，改完重新导出就行。反过来，如果源文件已经混在一起，就只能手工重做。</p>
+<p>这套结构不只服务于零售平台。如果交付对象是内部资料库、培训档案或课程包，技术要求会宽松很多，但命名与清单这两件事一点都不能省——换的只是编号规则，不是思路。政企场景下的三段边界划分见<a href="{{ site.baseurl }}/articles/intranet-document-to-speech-compliance/">内网文档转语音的合规评审</a>。</p>
 
 <h2>标准结构长什么样</h2>
 <pre style="overflow-x:auto;background:rgba(16,23,38,0.06);padding:14px 16px;border-radius:10px;font-size:0.86rem;line-height:1.6">书名/

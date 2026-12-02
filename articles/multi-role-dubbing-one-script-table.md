@@ -4,6 +4,7 @@ title: "推文工作室的多角色配音：一张台词表锁住 N 个音色"
 description: "多角色推文最怕的不是音色不够多，而是角色和音色对不上号。把台词写成角色冒号格式、给每个角色锁一个音色、导出时按角色布局，改稿范围自然就清楚了。"
 lang: zh-Hans
 hreflang_en: "/articles/multi-role-dubbing-one-script-table.en/"
+hreflang_zh: "/articles/multi-role-dubbing-one-script-table/"
 og_title: "多角色配音工作流：台词表、音色卡、按角色导出"
 og_description: "角色一致性不是审美问题，是项目管理问题。配音工坊的四种模式里，游戏配音与文字转语音这两条最常用在推文生产线上。"
 ---

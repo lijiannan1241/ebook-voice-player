@@ -4,6 +4,7 @@ title: "一句台词改三次，独立游戏配音最贵的不是录音"
 description: "独立游戏里台词改到第三版是常态。真正拖慢进度的是每次改动都要重新约人、重新录、重新对表。把返工成本降下来，比追求音色表现力更能救项目排期。"
 lang: zh-Hans
 hreflang_en: "/articles/indie-game-npc-voice-iteration.en/"
+hreflang_zh: "/articles/indie-game-npc-voice-iteration/"
 og_title: "独立游戏 NPC 配音：先解决返工，再谈表现力"
 og_description: "台词表改成一行一句、角色锁音色、按句导出——三步把「改一句重录一遍」变成「改一句重导一句」。"
 ---

@@ -4,6 +4,7 @@ title: "键盘能走完的流程，才算真的顺手"
 description: "鼠标不是唯一入口。播放暂停、章节切换、打开书目、设置、查找、添加书签，这些动作都有快捷键，完整流程可以不用鼠标走完。四套主题对比度均达 WCAG AAA。"
 lang: zh-Hans
 hreflang_en: "/articles/keyboard-only-reading-workflow.en/"
+hreflang_zh: "/articles/keyboard-only-reading-workflow/"
 og_title: "全键盘操作与高对比主题：无障碍不是单独做一个模式"
 og_description: "空格播放、Ctrl+B 书签、Ctrl+F 查找、Ctrl+1–4 切侧栏——把主流程本身做成可被不同方式使用的。"
 ---

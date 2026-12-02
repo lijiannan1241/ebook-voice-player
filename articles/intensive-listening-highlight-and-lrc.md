@@ -4,6 +4,7 @@ title: "词级高亮 + 0.5–3.0 倍速 + LRC：精听的最小闭环"
 description: "精听卡住时，问题常常不是听不懂意思，而是没抓住重音和连读的位置。带时间轴的字幕把句子定位出来，词级高亮把位置精确到词，倍速让你反复听同一处。"
 lang: zh-Hans
 hreflang_en: "/articles/intensive-listening-highlight-and-lrc.en/"
+hreflang_zh: "/articles/intensive-listening-highlight-and-lrc/"
 og_title: "精听的三个控件：定位、放慢、重听"
 og_description: "当前句底色 + 当前词描边 + 点击任意字符起读，把「听不清」从模糊感受变成可定位的文本位置。"
 ---

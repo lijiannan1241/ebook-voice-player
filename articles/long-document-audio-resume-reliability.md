@@ -4,6 +4,7 @@ title: "长文朗读最怕读到一半卡住：章节结构与精确续读"
 description: "对依赖听觉阅读的人来说，稳定性比音色更重要。几十万字的文档读到一半崩溃，损失的不只是时间。保留真实章节结构、支持精确续读，才是无障碍工具的基本盘。"
 lang: zh-Hans
 hreflang_en: "/articles/long-document-audio-resume-reliability.en/"
+hreflang_zh: "/articles/long-document-audio-resume-reliability/"
 og_title: "无障碍朗读的稳定性：章节结构 + 五级锚点续读"
 og_description: "读到第 300 页关掉程序，第二天能不能回到同一段？这不是小功能，是长文档可用的前提。"
 ---

@@ -4,6 +4,7 @@ title: "同一篇课文三种语速：分层教学的最小实现"
 description: "一个班里既有跟得上的学生，也有需要慢一拍的学生。准备两三个速度版本，比反复解释更有效。语速 0.5–3.0× 可调，停顿与字幕单独设置，差异化教学不一定非要做三套课件。"
 lang: zh-Hans
 hreflang_en: "/articles/differentiated-listening-speed-tiers.en/"
+hreflang_zh: "/articles/differentiated-listening-speed-tiers/"
 og_title: "分层听力教学：三个速度版本怎么给"
 og_description: "慢速版练听辨、常速版练理解、快速版练反应——同一份材料，三种用法，备课成本几乎不增加。"
 ---

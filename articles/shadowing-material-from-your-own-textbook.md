@@ -4,6 +4,7 @@ title: "用你正在学的那页课文做跟读，而不是 App 里那几句"
 description: "现成 App 的例句很好，但和你正在学的内容往往不是同一套。把课文按行贴进配音工坊的语言学习模式，选对应地区的音色，调慢语速留出句间停顿，就得到一套自己的跟读材料。"
 lang: zh-Hans
 hreflang_en: "/articles/shadowing-material-from-your-own-textbook.en/"
+hreflang_zh: "/articles/shadowing-material-from-your-own-textbook/"
 og_title: "自制跟读材料：材料来自学习进度，练习才不会跑偏"
 og_description: "一行一句、地区音色、慢速 + 长停顿、字幕对照——四个设置决定一套跟读材料好不好用。"
 ---

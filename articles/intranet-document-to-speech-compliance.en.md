@@ -42,6 +42,7 @@ og_description: "Import and parsing, speech synthesis, export and archiving — 
 <h2>Stage three: export and archiving, the files belong to you</h2>
 <p>Finished audio exports as a whole book or one track per chapter, with subtitles as SRT or LRC. MP3 output carries ID3v2.4 chapter marks and cover art. Files land on local disk and are distributed by the organisation, with no account system in the path.</p>
 <p>This stage pays off at acceptance: the deliverable is a set of predictably named files, not "an audio clip inside some system". The latter becomes a black box the moment staff change or the vendor goes away.</p>
+<p>The naming rules do not need inventing. Audiobook delivery already has a workable pattern — one file per chapter, audio and subtitle files paired by name, a manifest in the same bundle — and swapping the retail specs for the organisation's own numbering is all it takes. <a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure.en/">The delivery file structure for audiobooks</a> lays it out. Public-sector archiving and commercial release run into the same problem here: three years on, someone should be able to find chapter twelve from the filename alone instead of scrubbing a player.</p>
 
 <h2>The six questions a review panel should ask</h2>
 <div class="table-scroll"><table class="facts-table">
@@ -76,7 +77,7 @@ og_description: "Import and parsing, speech synthesis, export and archiving — 
   <p><strong>Edit note</strong>: cut 0–3 s of the library view as an opener, then 8–13 s of the local-storage caption, into a 15-second cut for internal training portals. Do not drop the segment that says text is sent for synthesis — a review panel that later discovers the omission will treat the whole submission as selective.</p>
 </div>
 
-      <p class="related-reading">Related reading: <a href="{{ site.baseurl }}/articles/docx-batch-to-audiobook-chapters.en/">Batch DOCX to audio, one track per chapter</a>, <a href="{{ site.baseurl }}/articles/institutional-document-audio-library.en/">Building a searchable audio library from 200 policy files</a>, <a href="{{ site.baseurl }}/articles/windows-ebook-reader-tts-comparison.en/">Windows TTS readers compared</a>.</p>
+      <p class="related-reading">Related reading: <a href="{{ site.baseurl }}/articles/docx-batch-to-audiobook-chapters.en/">Batch DOCX to audio, one track per chapter</a>, <a href="{{ site.baseurl }}/articles/institutional-document-audio-library.en/">Building a searchable audio library from 200 policy files</a>, <a href="{{ site.baseurl }}/articles/windows-ebook-reader-tts-comparison.en/">Windows TTS readers compared</a>, <a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure.en/">delivery file structure for audiobooks</a>.</p>
 
       <div class="cta-actions" style="margin-top: 2rem;">
         <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="Get Ebook Voice Player from Microsoft Store">

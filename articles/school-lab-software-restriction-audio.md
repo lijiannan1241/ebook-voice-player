@@ -4,6 +4,7 @@ title: "机房装不了软件？在自己电脑生成，拷到 U 盘就能放"
 description: "不少学校机房限制安装。与其在教室电脑上折腾，不如在自己电脑批量生成音频和字幕，拷到 U 盘带过去。把「生成」和「使用」拆开，限制就没那么死。"
 lang: zh-Hans
 hreflang_en: "/articles/school-lab-software-restriction-audio.en/"
+hreflang_zh: "/articles/school-lab-software-restriction-audio/"
 og_title: "受限机房的课件音频方案：生成在前，播放在后"
 og_description: "神经合成需要联网，播放和分发不需要。导出到本地后，教室电脑只要能放 MP3 就够。"
 ---

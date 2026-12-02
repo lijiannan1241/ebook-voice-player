@@ -4,6 +4,7 @@ title: "没有配音导演的小团队，怎么让 5 个角色不串味"
 description: "玩家对角色声音的记忆比制作组想象得强。前一章沙哑、后一章清亮，出戏只需要两秒。没有专职导演，靠角色声线卡和交叉试听也能守住一致性。"
 lang: zh-Hans
 hreflang_en: "/articles/small-team-character-voice-consistency.en/"
+hreflang_zh: "/articles/small-team-character-voice-consistency/"
 og_title: "小团队的角色声线管理：五张卡 + 一次交叉试听"
 og_description: "音色一致性不是审美问题，是项目管理问题。把声线特征写成可检查的字段，换人接手也不会崩。"
 ---

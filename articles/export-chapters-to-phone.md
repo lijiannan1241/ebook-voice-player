@@ -4,6 +4,7 @@ title: "在家合成，路上听：把章节导出到手机"
 description: "合成好的章节导出成 MP3，按章分轨、字幕同步，拷到手机或其他播放器继续听。这一步把「只能在电脑前阅读」变成「随时可以听」，阅读不再被设备绑住。"
 lang: zh-Hans
 hreflang_en: "/articles/export-chapters-to-phone.en/"
+hreflang_zh: "/articles/export-chapters-to-phone/"
 og_title: "把有声书带出电脑：按章导出 + 手机收听"
 og_description: "导出的是本地文件，不依赖账号。整本一个文件或按章拆轨，字幕随音频一起走。"
 ---

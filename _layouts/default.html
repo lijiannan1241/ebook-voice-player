@@ -26,7 +26,7 @@
   {% endcomment %}
   {% if page.hreflang_en %}
   <link rel="alternate" hreflang="en" href="{{ site.canonical_url }}{{ page.hreflang_en }}">
-  <link rel="alternate" hreflang="zh-Hans" href="{{ site.canonical_url }}{{ page.url | replace: 'index.html', '' }}">
+  {% if page.hreflang_zh %}<link rel="alternate" hreflang="zh-Hans" href="{{ site.canonical_url }}{{ page.hreflang_zh }}">{% else %}<link rel="alternate" hreflang="zh-Hans" href="{{ site.canonical_url }}{{ page.url | replace: 'index.html', '' }}">{% endif %}
   <link rel="alternate" hreflang="x-default" href="{{ site.canonical_url }}{{ page.hreflang_en }}">
   {% elsif page.hreflang_zh %}
   <link rel="alternate" hreflang="en" href="{{ site.canonical_url }}{{ page.url | replace: 'index.html', '' }}">

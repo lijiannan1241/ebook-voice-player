@@ -4,6 +4,7 @@ title: "个人作者做有声书，先别急着找录音棚"
 description: "预算有限时，最现实的路径是先把文稿变成能听的版本，验证故事节奏，再决定是否投入真人录制。另外要说清楚：多数平台要求真人朗读，合成语音更适合自有渠道与样章验证。"
 lang: zh-Hans
 hreflang_en: "/articles/self-published-audiobook-first-sample.en/"
+hreflang_zh: "/articles/self-published-audiobook-first-sample/"
 og_title: "独立作者的第一版有声书：先做样章，再谈录音棚"
 og_description: "导出第一章、完整听一遍、判断节奏问题——这套流程花不了一个周末，却能省掉后面几万块的错误录制。"
 ---

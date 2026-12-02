@@ -4,6 +4,7 @@ title: "200 份制度文件做成可检索有声库：一条能交接的五步�
 description: "把整套制度、手册、培训材料转成有声库，真正的难点不是合成，而是让人换手也能按同样顺序做出来。这里给出五步流程、每步的验收物，以及最容易被跳过的两个环节。"
 lang: zh-Hans
 hreflang_en: "/articles/institutional-document-audio-library.en/"
+hreflang_zh: "/articles/institutional-document-audio-library/"
 og_title: "制度文件有声化：五步流程与每步的验收物"
 og_description: "导入核对、章节校准、参数锁定、按章导出、差异抽查——每一步产出一个可检查的文件或清单，让流程不依赖某个人的经验。"
 ---

@@ -4,6 +4,7 @@ title: "内网文档转语音怎么过合规评审？先把三个环节的边界
 description: "很多单位不是不想把文档转成音频，而是过不了尽调。把导入解析、语音合成、导出归档三个环节拆开，逐段说明哪些在本机完成、哪些需要联网，评审时才有话可说。"
 lang: zh-Hans
 hreflang_en: "/articles/intranet-document-to-speech-compliance.en/"
+hreflang_zh: "/articles/intranet-document-to-speech-compliance/"
 og_title: "内网文档转语音的合规评审：三个环节、六个问题"
 og_description: "导入解析、语音合成、导出归档——三段流程各自的边界在哪里，评审会上最该问的六个问题，以及一条用 10 页样章就能跑完的验证路径。"
 ---
@@ -42,6 +43,7 @@ og_description: "导入解析、语音合成、导出归档——三段流程各
 <h2>第三段：导出与归档，文件归使用方</h2>
 <p>合成完的音频可以整本导出，也可以按章分轨；字幕同步导出为 SRT 或 LRC；MP3 带 ID3v2.4 章节标记和封面。导出文件落在本地磁盘，由使用方自己保管和分发，不经过任何账号体系。</p>
 <p>这一段的价值在验收时最明显：交付物是"一堆命名规则确定的文件"，不是"某个系统里的一段音频"。后者在人员变动、系统下线时会变成黑箱。</p>
+<p>命名规则不必从零设计。有声书交付那边已经有一套成熟做法——一章一个文件、音频与字幕同名配对、随包带一份清单文件；把平台规格换成单位自己的编号规则就能直接用，具体结构见<a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure/">有声书交付的文件结构</a>。政企归档和商业发布在这里是同一个问题：三年后要能从文件名直接定位到某一章，而不是打开播放器一格格拖。</p>
 
 <h2>评审会上最该问的六个问题</h2>
 <div class="table-scroll"><table class="facts-table">
@@ -81,6 +83,7 @@ og_description: "导入解析、语音合成、导出归档——三段流程各
   <li><a href="{{ site.baseurl }}/articles/docx-batch-to-audiobook-chapters/">一堆 DOCX 批量转有声归档：按章分轨才叫可维护</a></li>
   <li><a href="{{ site.baseurl }}/articles/institutional-document-audio-library/">200 份制度文件做成可检索有声库：一条能交接的五步流程</a></li>
   <li><a href="{{ site.baseurl }}/articles/windows-ebook-reader-tts-comparison/">Windows 电子书朗读软件横向对比</a></li>
+  <li><a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure/">有声书交付的文件结构：按章分轨与清单文件</a></li>
 </ul>
 
       <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>

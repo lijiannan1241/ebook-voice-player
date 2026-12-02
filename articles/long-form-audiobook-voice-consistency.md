@@ -4,6 +4,7 @@ title: "同一本书 20 章，怎么听起来像同一个人"
 description: "长篇有声书最容易被听众发现的缺陷是音色漂移：第 1 章清亮，第 12 章突然偏低。原因几乎总是每章临时重选音色。锁定参数、写进交付单，一致性才可复现。"
 lang: zh-Hans
 hreflang_en: "/articles/long-form-audiobook-voice-consistency.en/"
+hreflang_zh: "/articles/long-form-audiobook-voice-consistency/"
 og_title: "长篇有声书的音色一致性：把参数写进交付单"
 og_description: "音色、语速、音调、段间停顿四项一旦锁定，20 章就不会变成 20 个人。换语言时按国家/地区筛选，而不是在几百个音色名里翻找。"
 ---

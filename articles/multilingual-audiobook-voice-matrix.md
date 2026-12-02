@@ -4,6 +4,7 @@ title: "多语种版本最该建的一张表：语言 × 音色 × 语速"
 description: "同一本书做几种语言，最怕每章音色不一致。听众未必说得出哪里不对，但会明显感觉换人了。建一张对照表，多语种就从反复试错变成参数管理。"
 lang: zh-Hans
 hreflang_en: "/articles/multilingual-audiobook-voice-matrix.en/"
+hreflang_zh: "/articles/multilingual-audiobook-voice-matrix/"
 og_title: "多语种有声书的参数管理：一张表顶十次返工"
 og_description: "语言、音色、语速、停顿四列，写清楚之后，任何一个人接手都能导出同一种听感。"
 ---
