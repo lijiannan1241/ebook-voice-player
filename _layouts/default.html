@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | default: site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
-  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: 'index.html', '' }}">
+  <link rel="canonical" href="{{ site.canonical_url }}{{ page.url | replace: 'index.html', '' }}">
   {% comment %}
   hreflang: only the language pair that actually exists for THIS page.
   - Home pages (and the two collection index pages) have a real en/zh pair.
@@ -15,21 +15,21 @@
     the homepage — that is a conflicting, ignored signal in Search Console.
   {% endcomment %}
   {% if page.hreflang_en %}
-  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}{{ page.hreflang_en }}">
-  <link rel="alternate" hreflang="zh-Hans" href="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: 'index.html', '' }}">
-  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl }}{{ page.hreflang_en }}">
+  <link rel="alternate" hreflang="en" href="{{ site.canonical_url }}{{ page.hreflang_en }}">
+  <link rel="alternate" hreflang="zh-Hans" href="{{ site.canonical_url }}{{ page.url | replace: 'index.html', '' }}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.canonical_url }}{{ page.hreflang_en }}">
   {% elsif page.hreflang_zh %}
-  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: 'index.html', '' }}">
-  <link rel="alternate" hreflang="zh-Hans" href="{{ site.url }}{{ site.baseurl }}{{ page.hreflang_zh }}">
-  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: 'index.html', '' }}">
+  <link rel="alternate" hreflang="en" href="{{ site.canonical_url }}{{ page.url | replace: 'index.html', '' }}">
+  <link rel="alternate" hreflang="zh-Hans" href="{{ site.canonical_url }}{{ page.hreflang_zh }}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.canonical_url }}{{ page.url | replace: 'index.html', '' }}">
   {% elsif page.url == '/index.html' or page.url == '/' %}
-  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}/">
-  <link rel="alternate" hreflang="zh-Hans" href="{{ site.url }}{{ site.baseurl }}/zh/">
-  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl }}/">
+  <link rel="alternate" hreflang="en" href="{{ site.canonical_url }}/">
+  <link rel="alternate" hreflang="zh-Hans" href="{{ site.canonical_url }}/zh/">
+  <link rel="alternate" hreflang="x-default" href="{{ site.canonical_url }}/">
   {% elsif page.url == '/zh/index.html' or page.url == '/zh/' %}
-  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}/">
-  <link rel="alternate" hreflang="zh-Hans" href="{{ site.url }}{{ site.baseurl }}/zh/">
-  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl }}/">
+  <link rel="alternate" hreflang="en" href="{{ site.canonical_url }}/">
+  <link rel="alternate" hreflang="zh-Hans" href="{{ site.canonical_url }}/zh/">
+  <link rel="alternate" hreflang="x-default" href="{{ site.canonical_url }}/">
   {% endif %}
   <meta name="robots" content="{{ page.robots | default: 'index, follow, max-image-preview:large, max-snippet:-1' }}">
   <meta name="author" content="{{ site.publisher }}">
@@ -41,8 +41,8 @@
   <meta property="og:site_name" content="{{ site.app_name }}">
   <meta property="og:title" content="{{ page.og_title | default: page.title }}">
   <meta property="og:description" content="{{ page.og_description | default: page.description }}">
-  <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: 'index.html', '' }}">
-  <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/img/og-image.png">
+  <meta property="og:url" content="{{ site.canonical_url }}{{ page.url | replace: 'index.html', '' }}">
+  <meta property="og:image" content="{{ site.canonical_url }}/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="{{ page.og_image_alt | default: 'Ebook Voice Player' }}">
@@ -58,7 +58,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page.twitter_title | default: page.title }}">
   <meta name="twitter:description" content="{{ page.twitter_description | default: page.description }}">
-  <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/assets/img/og-image.png">
+  <meta name="twitter:image" content="{{ site.canonical_url }}/assets/img/og-image.png">
   <meta name="twitter:image:alt" content="{{ page.twitter_image_alt | default: 'Ebook Voice Player app preview' }}">
 
   <!-- Favicons -->
@@ -74,38 +74,38 @@
     "@graph": [
       {
         "@type": "WebSite",
-        "@id": "{{ site.url }}{{ site.baseurl }}/#website",
-        "url": "{{ site.url }}{{ site.baseurl }}/",
+        "@id": "{{ site.canonical_url }}/#website",
+        "url": "{{ site.canonical_url }}/",
         "name": "{{ site.app_name }}",
         "description": "{{ site.description }}",
         "inLanguage": ["en", "zh-Hans"],
-        "publisher": { "@id": "{{ site.url }}{{ site.baseurl }}/#publisher" }
+        "publisher": { "@id": "{{ site.canonical_url }}/#publisher" }
       },
       {
         "@type": "Organization",
-        "@id": "{{ site.url }}{{ site.baseurl }}/#publisher",
+        "@id": "{{ site.canonical_url }}/#publisher",
         "name": "{{ site.publisher }}",
-        "url": "{{ site.url }}{{ site.baseurl }}/",
+        "url": "{{ site.canonical_url }}/",
         "sameAs": [
           "{{ site.repo_url }}",
           "{{ site.store_url }}"
         ],
         "logo": {
           "@type": "ImageObject",
-          "url": "{{ site.url }}{{ site.baseurl }}/assets/img/icon-512.png",
+          "url": "{{ site.canonical_url }}/assets/img/icon-512.png",
           "width": 512,
           "height": 512
         }
       },
       {
         "@type": "SoftwareApplication",
-        "@id": "{{ site.url }}{{ site.baseurl }}/#app",
+        "@id": "{{ site.canonical_url }}/#app",
         "name": "{{ site.app_name }}",
         "applicationCategory": "https://schema.org/MultimediaApplication",
         "applicationSubCategory": "Ebook reader",
         "operatingSystem": "Windows 10 version 1809 or later, Windows 11",
         "softwareVersion": "{{ site.app_version }}",
-        "url": "{{ site.url }}{{ site.baseurl }}/",
+        "url": "{{ site.canonical_url }}/",
         "downloadUrl": "{{ site.store_url }}",
         "installUrl": "{{ site.store_url }}",
         "inLanguage": ["en", "zh-Hans"],
@@ -133,8 +133,8 @@
           "Chapter-split MP3 export with ID3 chapters, covers and SRT/LRC subtitles",
           "English and Simplified Chinese interface"
         ],
-        "screenshot": "{{ site.url }}{{ site.baseurl }}/assets/img/og-image.png",
-        "publisher": { "@id": "{{ site.url }}{{ site.baseurl }}/#publisher" },
+        "screenshot": "{{ site.canonical_url }}/assets/img/og-image.png",
+        "publisher": { "@id": "{{ site.canonical_url }}/#publisher" },
         "datePublished": "2026-10-25",
         "dateModified": "{{ site.time | date: '%Y-%m-%d' }}"
       }

@@ -135,7 +135,7 @@ og_description: "深度对比4款Windows TTS阅读器，实测语音质量、格
   "dateModified": "2026-10-27",
   "author": { "@type": "Person", "name": "Ebook Voice Player Team" },
   "publisher": { "@type": "Organization", "name": "nannan2008" },
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://lijiannan1241.github.io/ebook-voice-player/articles/windows-ebook-reader-tts-comparison.html" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ site.canonical_url }}/articles/windows-ebook-reader-tts-comparison/" },
   "keywords": "Windows电子书朗读软件, TTS阅读器对比, 电子书语音朗读, MP3导出, 微软Edge TTS"
 }
 </script>

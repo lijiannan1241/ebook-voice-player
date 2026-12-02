@@ -4,6 +4,16 @@ description: "Text-to-speech ebook reader for Windows. Turn EPUB, PDF, MOBI/AZW3
 url: "https://lijiannan1241.github.io"
 baseurl: "/ebook-voice-player"
 
+# Primary host. This site ships to two places: Cloudflare Pages (the canonical
+# home) and a GitHub Pages mirror under url/baseurl above. Both builds emit the
+# SAME canonical, hreflang, og:url and JSON-LD @id values pointing here, so the
+# mirror never competes with the main site as duplicate content while still
+# staying browsable for anyone who lands on it.
+# The Cloudflare build overrides url/baseurl, so canonical_url must be absolute
+# and must not be composed from them. Change this one line if the primary host
+# ever moves.
+canonical_url: "https://ebook-voice-player.pages.dev"
+
 # Site metadata
 app_name: "Ebook Voice Player"
 app_version: "1.8.0"

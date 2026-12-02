@@ -540,26 +540,26 @@ footer_note: "Independent app. Microsoft, Windows and Microsoft Store are tradem
   "@graph": [
     {
       "@type": "VideoObject",
-      "@id": "{{ site.url }}{{ site.baseurl }}/#trailer",
+      "@id": "{{ site.canonical_url }}/#trailer",
       "name": "Ebook Voice Player — product trailer",
       "description": "A 109-second walkthrough of Ebook Voice Player: open an EPUB or Kindle book, choose a voice by country and region, follow sentence and word highlighting, navigate chapters, and export narration to MP3.",
-      "thumbnailUrl": "{{ site.url }}{{ site.baseurl }}/assets/img/trailer-poster.png",
-      "contentUrl": "{{ site.url }}{{ site.baseurl }}/assets/video/ebook-voice-player-trailer.mp4",
+      "thumbnailUrl": "{{ site.canonical_url }}/assets/img/trailer-poster.png",
+      "contentUrl": "{{ site.canonical_url }}/assets/video/ebook-voice-player-trailer.mp4",
       "uploadDate": "2026-10-25",
       "duration": "PT1M49S",
       "inLanguage": "en",
       "isFamilyFriendly": true,
-      "publisher": { "@id": "{{ site.url }}{{ site.baseurl }}/#publisher" }
+      "publisher": { "@id": "{{ site.canonical_url }}/#publisher" }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "{{ site.url }}{{ site.baseurl }}/#breadcrumbs",
+      "@id": "{{ site.canonical_url }}/#breadcrumbs",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "{{ site.url }}{{ site.baseurl }}/"
+          "item": "{{ site.canonical_url }}/"
         },
         {
           "@type": "ListItem",
@@ -570,7 +570,7 @@ footer_note: "Independent app. Microsoft, Windows and Microsoft Store are tradem
     },
     {
       "@type": "FAQPage",
-      "@id": "{{ site.url }}{{ site.baseurl }}/#faq",
+      "@id": "{{ site.canonical_url }}/#faq",
       "mainEntity": [
         {
           "@type": "Question",

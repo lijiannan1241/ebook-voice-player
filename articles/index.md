@@ -306,16 +306,16 @@ og_description: "官方出品13篇深度实战：软件对比避坑、EPUB/PDF�
   "name": "Ebook Voice Player 深度使用指南合集",
   "description": "官方出品13篇深度实战教程：软件对比、EPUB/PDF转MP3、语音选声、通勤/英语/助眠/办公/老年/隐私13大场景全覆盖。",
   "itemListElement": [
-    {"@type": "ListItem", "position": 1, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/windows-ebook-reader-tts-comparison/", "name": "Windows电子书朗读软件哪个好用？2026实测对比避坑指南"}},
-    {"@type": "ListItem", "position": 2, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/epub-to-mp3-offline-listening/", "name": "如何把EPUB转成MP3在手机听？零成本离线听书全流程实操"}},
-    {"@type": "ListItem", "position": 3, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/pdf-voice-reader-windows-free-trial/", "name": "PDF语音朗读软件Windows实测：论文报告合同听完不费眼"}},
-    {"@type": "ListItem", "position": 4, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/chinese-neural-voices-tts-comparison/", "name": "中文神经网络语音朗读软件：322种语音晓晓云希随心选"}},
-    {"@type": "ListItem", "position": 5, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/commute-audiobook-windows-mobile-sync/", "name": "通勤路上听书神器：Windows整理书库导出MP3手机离线听"}},
-    {"@type": "ListItem", "position": 6, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/english-learning-custom-listening-materials/", "name": "英语学习自制听力材料：TXT/EPUB原版书转MP3语速可调段落可复读"}},
-    {"@type": "ListItem", "position": 7, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/low-vision-elderly-reading-assistant/", "name": "视力不好/老年人看书神器：大字体语音同步Windows阅读辅助"}},
-    {"@type": "ListItem", "position": 8, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/docx-voice-reader-office-efficiency/", "name": "DOCX文档语音朗读办公神器：合同报告方案听完不费眼"}},
-    {"@type": "ListItem", "position": 9, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/sleep-timer-audiobook-assistant/", "name": "睡前听书定时关闭神器：睡眠定时器+进度保存醒来接着听"}},
-    {"@type": "ListItem", "position": 10, "item": {"@type": "Article", "url": "https://lijiannan1241.github.io/ebook-voice-player/articles/privacy-first-offline-ebook-reader/", "name": "本地电子书管理朗读器无广告无账号：隐私优先书籍不出设备"}}
+    {"@type": "ListItem", "position": 1, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/windows-ebook-reader-tts-comparison/", "name": "Windows电子书朗读软件哪个好用？2026实测对比避坑指南"}},
+    {"@type": "ListItem", "position": 2, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/epub-to-mp3-offline-listening/", "name": "如何把EPUB转成MP3在手机听？零成本离线听书全流程实操"}},
+    {"@type": "ListItem", "position": 3, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/pdf-voice-reader-windows-free-trial/", "name": "PDF语音朗读软件Windows实测：论文报告合同听完不费眼"}},
+    {"@type": "ListItem", "position": 4, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/chinese-neural-voices-tts-comparison/", "name": "中文神经网络语音朗读软件：322种语音晓晓云希随心选"}},
+    {"@type": "ListItem", "position": 5, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/commute-audiobook-windows-mobile-sync/", "name": "通勤路上听书神器：Windows整理书库导出MP3手机离线听"}},
+    {"@type": "ListItem", "position": 6, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/english-learning-custom-listening-materials/", "name": "英语学习自制听力材料：TXT/EPUB原版书转MP3语速可调段落可复读"}},
+    {"@type": "ListItem", "position": 7, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/low-vision-elderly-reading-assistant/", "name": "视力不好/老年人看书神器：大字体语音同步Windows阅读辅助"}},
+    {"@type": "ListItem", "position": 8, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/docx-voice-reader-office-efficiency/", "name": "DOCX文档语音朗读办公神器：合同报告方案听完不费眼"}},
+    {"@type": "ListItem", "position": 9, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/sleep-timer-audiobook-assistant/", "name": "睡前听书定时关闭神器：睡眠定时器+进度保存醒来接着听"}},
+    {"@type": "ListItem", "position": 10, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/privacy-first-offline-ebook-reader/", "name": "本地电子书管理朗读器无广告无账号：隐私优先书籍不出设备"}}
   ]
 }
 </script>
