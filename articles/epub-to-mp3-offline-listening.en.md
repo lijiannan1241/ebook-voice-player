@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "How to Convert EPUB to MP3 for Offline Mobile Listening: Zero-Cost, Privacy-Safe Workflow"
-description: "Step-by-step guide: Use Ebook Voice Player to convert EPUB to chapter-split MP3 with speed control, silence trimming, ID3 tags. No online converters, no privacy leaks, no ads/watermarks. Perfect for commute, workout, bedtime offline listening."
+description: "Step-by-step guide: Use Ebook Voice Player to convert EPUB to chapter-split MP3 with speed control, silence trimming, ID3 tags."
 lang: en
 hreflang_zh: "/articles/epub-to-mp3-offline-listening/"
 og_title: "EPUB to MP3 Offline Listening: Zero-Cost, Privacy-Safe Workflow"
-og_description: "Detailed tutorial: Convert EPUB to chapter-split MP3 with Ebook Voice Player. Speed control, silence trim, ID3 tags. Phone transfer ready. For commuters, runners, eye-strain avoiders."
+og_description: "Detailed tutorial: Convert EPUB to chapter-split MP3 with Ebook Voice Player. Speed control, silence trim, ID3 tags. Phone transfer ready."
 ---
 
 <section class="page-hero">

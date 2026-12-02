@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Ebook Voice Player Complete Guide Collection: 10 Deep-Dive Tutorials from Selection to Mastery"
-description: "Official Ebook Voice Player Guide Collection: Windows Ebook TTS Comparison, EPUB→MP3 Offline Listening, PDF Voice Reading, Chinese Neural Voice Selection, Commute Audiobook Setup, DIY English Listening, Low Vision/Elderly Reading Aid, DOCX Office Document Audio, Sleep Timer Assistant, Privacy-First Offline Reader. 10 Scenarios Covered. Bookmark = Full Manual."
+description: "Official Ebook Voice Player Guide Collection: Windows Ebook TTS Comparison, EPUB→MP3 Offline Listening, PDF Voice Reading, Chinese Neural Voice Selection."
 lang: en
 hreflang_zh: "/zh/articles/"
 permalink: /articles/

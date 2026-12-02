@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Best Chinese Neural TTS Voices for Ebook Reading: 10+ Voices Tested (Xiaoxiao, Yunxi, Yunyang, Xiaoyi...)"
-description: "Hands-on test of Microsoft Edge TTS Chinese voices in Ebook Voice Player: Xiaoxiao (general), Yunxi (news), Yunyang (storytelling), Xiaoyi (emotive), Yunjian (health), Yunxia (youth), Yunhao (lecture), Xiaoxuan (kids), Yunze (support), Xiaoqi (warm). Scene-based pick guide included."
+description: "Hands-on test of Microsoft Edge TTS Chinese voices in Ebook Voice Player: Xiaoxiao (general), Yunxi (news), Yunyang (storytelling), Xiaoyi (emotive)."
 lang: en
 hreflang_zh: "/articles/chinese-neural-voices-tts-comparison/"
 og_title: "Chinese Neural TTS Voices Tested: 10+ Voices for Ebook Reading"
-og_description: "Tested 10+ Microsoft Edge TTS Chinese voices: Xiaoxiao, Yunxi, Yunyang, Xiaoyi, Yunjian... Scene-based pick: novels→Xiaoxiao, news→Yunxi, stories→Yunyang, sleep→Xiaoyi. Native in Ebook Voice Player, zero config."
+og_description: "Tested 10+ Microsoft Edge TTS Chinese voices: Xiaoxiao, Yunxi, Yunyang, Xiaoyi, Yunjian..."
 ---
 
 <section class="page-hero">

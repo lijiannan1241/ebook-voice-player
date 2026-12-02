@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Highlight"
-description: "English learners tested: Ebook Voice Player turns original English ebooks (Sapiens, Atomic Habits, Harry Potter) into adjustable-speed MP3. Aria/Guy/Jenny/Sonia voices, 0.5-3.0× speed, sentence + word highlighting, click-to-replay, vocab annotation → Anki. IELTS/TOEFL/GRE self-made curriculum."
+description: "English learners tested: Ebook Voice Player turns original English ebooks (Sapiens, Atomic Habits, Harry Potter) into adjustable-speed MP3."
 lang: en
 hreflang_zh: "/articles/english-learning-custom-listening-materials/"
 og_title: "DIY English Listening: Original Books → MP3, Speed Control, Sentence/Word Highlight"
-og_description: "Stop buying mismatched listening materials. Convert your favorite English originals to MP3: Aria/Guy/Jenny voices, 0.7× intensive/1.3× extensive/sentence loop/vocab→Anki. IELTS/TOEFL/GRE self-made curriculum."
+og_description: "Stop buying mismatched listening materials. Convert your favorite English originals to MP3: Aria/Guy/Jenny voices."
 ---
 
 <section class="page-hero">

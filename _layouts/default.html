@@ -86,6 +86,10 @@
         "@id": "{{ site.url }}{{ site.baseurl }}/#publisher",
         "name": "{{ site.publisher }}",
         "url": "{{ site.url }}{{ site.baseurl }}/",
+        "sameAs": [
+          "{{ site.repo_url }}",
+          "{{ site.store_url }}"
+        ],
         "logo": {
           "@type": "ImageObject",
           "url": "{{ site.url }}{{ site.baseurl }}/assets/img/icon-512.png",

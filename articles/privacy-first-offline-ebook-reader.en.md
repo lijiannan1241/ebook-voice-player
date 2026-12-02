@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Privacy-First Offline Ebook Reader: Books Never Leave Device, Only Synthesis Text to Cloud"
-description: "Privacy test: Ebook Voice Player parses EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP locally. Only selected narration text sent to Microsoft Edge TTS. Bookmarks/Notes/Progress stay local. No Account, No Telemetry, No Ads. Data Flow Diagram Included. Protects Copyright Books, Internal Docs, Private Journals."
+description: "Privacy test: Ebook Voice Player parses EPUB/PDF/MOBI/AZW3/KFX/TXT/DOCX/RTF/FB2/ODT/HTML/ZIP locally. Only selected narration text sent to Microsoft Edge TTS."
 lang: en
 hreflang_zh: "/articles/privacy-first-offline-ebook-reader/"
 og_title: "Privacy-First Offline Ebook Reader: Books Stay Local, Only Synthesis to Cloud"
-og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, No Account/Telemetry/Ads. Vs Mainstream Apps Privacy Policies. Data Flow Diagram. Protects Copyright Books, Internal Docs, Private Notes."
+og_description: "Privacy deep-dive: Local Parse, Only Synthesis Text to Cloud, No Account/Telemetry/Ads. Vs Mainstream Apps Privacy Policies. Data Flow Diagram."
 ---
 
 <section class="page-hero">

@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Sleep Timer Audiobook App: Auto-Stop + Progress Save + Resume Next Morning"
-description: "Insomniacs/bedtime listeners tested: Ebook Voice Player built-in Sleep Timer (by minutes), 30-second fade-out stop, precise progress memory and automatic resume. Pair with 0.7× Slow Xiaoyi/Xiaoqi Voices, Eye-Care Mode, MP3 Export to Phone/Feature Phone. Perfect Sleep Ritual."
+description: "Insomniacs/bedtime listeners tested: Ebook Voice Player built-in Sleep Timer (by minutes), 30-second fade-out stop."
 lang: en
 hreflang_zh: "/articles/sleep-timer-audiobook-assistant/"
 og_title: "Sleep Timer Audiobook: Auto-Stop, Progress Save, Resume Next Morning"
-og_description: "Insomniacs tested: Sleep Timer (minutes only, 30s fade-out), precise progress, auto-resume. 0.7× Slow Xiaoyi/Xiaoqi, Eye-Care Mode, MP3 Export. Perfect Sleep Ritual. Free Trial, No Ads."
+og_description: "Insomniacs tested: Sleep Timer (minutes only, 30s fade-out), precise progress, auto-resume. 0.7× Slow Xiaoyi/Xiaoqi, Eye-Care Mode, MP3 Export."
 ---
 
 <section class="page-hero">

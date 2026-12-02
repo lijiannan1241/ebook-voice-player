@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Commute Audiobook Setup: Windows Library → MP3 Export → Phone Offline Playback"
-description: "Complete commuter workflow: PC Ebook Voice Player batch imports EPUB/PDF → Chapter-split MP3 export → Phone Smart AudioBook Player / Apple Books offline. Speed control, sleep timer, bookmarks; phone player keeps its own progress. Tested daily for 6 months."
+description: "Complete commuter workflow: PC Ebook Voice Player batch imports EPUB/PDF → Chapter-split MP3 export → Phone Smart AudioBook Player / Apple Books offline."
 lang: en
 hreflang_zh: "/articles/commute-audiobook-windows-mobile-sync/"
 og_title: "Commute Audiobook Setup: Windows → MP3 → Phone Offline"
-og_description: "Commuter tested: PC batch import → Chapter MP3 export → Phone offline playback. Speed, timer, bookmarks, offline phone playback. Subway/Bus no signal fear. One workflow for commute freedom."
+og_description: "Commuter tested: PC batch import → Chapter MP3 export → Phone offline playback. Speed, timer, bookmarks, offline phone playback. Subway/Bus no signal fear."
 ---
 
 <section class="page-hero">

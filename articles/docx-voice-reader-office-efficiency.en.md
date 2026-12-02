@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "DOCX Voice Reader for Office: Contracts, Reports, Proposals Hands-Free, 3× Efficiency"
-description: "Office workers tested: Drag Word DOCX into Ebook Voice Player → Instant Audiobook. Preserves Heading Hierarchy, Table Text, Code Blocks, Comments. Chapter Jump, Bookmarks/Notes, MP3 Export. Contract Review, Research Speed-Read, Architecture Eval, Meeting Minutes → 3× Faster. Free Trial, No Ads."
+description: "Office workers tested: Drag Word DOCX into Ebook Voice Player → Instant Audiobook. Preserves Heading Hierarchy, Table Text, Code Blocks, Comments."
 lang: en
 hreflang_zh: "/articles/docx-voice-reader-office-efficiency/"
 og_title: "DOCX Voice Reader Office: Contracts/Reports/Proposals Hands-Free"
-og_description: "Word Docs → Instant Audiobook: Keeps Headings/Tables/Code/Comments. Chapter Jump, Bookmarks/Notes, MP3 Export. Contract Review, Research Speed-Read, Arch Eval, Minutes → 3× Efficiency. Free Trial, No Ads."
+og_description: "Word Docs → Instant Audiobook: Keeps Headings/Tables/Code/Comments. Chapter Jump, Bookmarks/Notes, MP3 Export."
 ---
 
 <section class="page-hero">

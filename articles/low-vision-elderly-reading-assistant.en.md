@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Best Reading Aid for Low Vision & Elderly: Large Font + Voice Sync on Windows"
-description: "For low vision, presbyopia, reading fatigue: Ebook Voice Player offers independent font size/line/paragraph spacing, voice-sync highlight, one-click MP3 export for elderly phone/MP3 player. No ads, no account, zero complexity. Includes feature phone transfer guide."
+description: "For low vision, presbyopia, reading fatigue: Ebook Voice Player offers independent font size/line/paragraph spacing, voice-sync highlight."
 lang: en
 hreflang_zh: "/articles/low-vision-elderly-reading-assistant/"
 og_title: "Low Vision & Elderly Reading Aid: Large Font + Voice Sync Windows"
-og_description: "Low vision/presbyopia/reading fatigue savior: Font 36px/Line 2.2/High Contrast + Slow Xiaoyi Voice + MP3 Export for Feature Phones. No Ads/Account/Complexity. Install & Use."
+og_description: "Low vision/presbyopia/reading fatigue savior: Font 36px/Line 2.2/High Contrast + Slow Xiaoyi Voice + MP3 Export for Feature Phones. No Ads/Account/Complexity."
 ---
 
 <section class="page-hero">
