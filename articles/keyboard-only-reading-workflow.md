@@ -59,8 +59,9 @@ og_description: "空格播放、Ctrl+B 书签、Ctrl+F 查找、Ctrl+1–4 切�
 <p>这一步把"只能在电脑前阅读"变成"随时可以听"，而且不依赖任何账号或云端状态——导出的是本地文件。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：闭上眼听，也可以让文字跟着声音亮起来。">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：闭上眼听，也可以让文字跟着声音亮起来。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.zh.vtt" srclang="zh" label="中文" default>
       <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：闭上眼听，也可以让文字跟着声音亮起来。</figcaption>

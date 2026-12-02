@@ -50,8 +50,9 @@ og_description: "单词表一行一个、语速 0.8× 起、段间留够跟读�
 <p>这些内容出版社不会提供，而它们恰恰是课堂效果最直接的部分。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：整包导入、自动识别章节，课件与讲义都能直接进。">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：整包导入、自动识别章节，课件与讲义都能直接进。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.zh.vtt" srclang="zh" label="中文" default>
       <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：整包导入、自动识别章节，课件与讲义都能直接进。</figcaption>

@@ -56,8 +56,9 @@ og_description: "Lock voice, rate, pitch and paragraph pause once, and twenty ch
 <p>The library defaults to a 2 GB quota with LRU eviction beyond that; chapters you care about can be pinned so they are never reclaimed.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: filter voices by language and region, audition, then lock.">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: filter voices by language and region, audition, then lock.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.zh.vtt" srclang="zh" label="Chinese" default>
       <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: filter voices by language and region, audition, then lock.</figcaption>

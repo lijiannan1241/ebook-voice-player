@@ -59,8 +59,9 @@ og_description: "Character identity, index and chapter kept consistent is what l
 <p>One folder per chapter makes updates incremental: revise a chapter's dialogue and only that folder changes, which keeps the diff readable in version control.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: game dubbing mode assigns a voice per character and keeps naming consistent on export.">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: game dubbing mode assigns a voice per character and keeps naming consistent on export.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.zh.vtt" srclang="zh" label="Chinese" default>
       <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: game dubbing mode assigns a voice per character and keeps naming consistent on export.</figcaption>

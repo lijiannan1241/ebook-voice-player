@@ -57,8 +57,9 @@ og_description: "Import inventory, chapter calibration, parameter lock, chapter 
 <p>Neither step produces a single second of audio. Both decide whether the audio can still be maintained in six months.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: library and cache are local and need no account; synthesis itself uses an online speech service.">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: library and cache are local and need no account; synthesis itself uses an online speech service.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.zh.vtt" srclang="zh" label="Chinese" default>
       <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: library and cache are local and need no account; synthesis itself uses an online speech service.</figcaption>

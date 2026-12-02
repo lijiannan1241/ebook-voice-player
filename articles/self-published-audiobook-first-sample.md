@@ -52,8 +52,9 @@ og_description: "导出第一章、完整听一遍、判断节奏问题——这
 <p>按章导出 + SRT/LRC 字幕，既能给听众下载，也能给需要看文字的人使用。这条路的成本结构更简单：一次制作，长期分发。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：整本一个文件，或按章节拆成音轨，字幕同步生成。">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：整本一个文件，或按章节拆成音轨，字幕同步生成。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.zh.vtt" srclang="zh" label="中文" default>
       <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：整本一个文件，或按章节拆成音轨，字幕同步生成。</figcaption>

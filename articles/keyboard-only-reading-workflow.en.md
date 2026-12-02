@@ -58,8 +58,9 @@ og_description: "Space to play, Ctrl+B for a bookmark, Ctrl+F to search, Ctrl+1â
 <p>That turns "reading only at the computer" into "listening whenever", with no dependency on an account or cloud state â€” the exports are local files.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: listen with eyes closed, or let the text light up in step with the voice.">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: listen with eyes closed, or let the text light up in step with the voice.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.zh.vtt" srclang="zh" label="Chinese" default>
       <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s07-accessibility.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: listen with eyes closed, or let the text light up in step with the voice.</figcaption>

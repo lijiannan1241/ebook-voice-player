@@ -51,8 +51,9 @@ og_description: "Character consistency is a project management problem, not an a
 <p>This is the real value of the whole setup. Once the script table is standardised and the voices are locked, a revision round re-renders only the changed lines or chapters and every other file stays as it is. The responsiveness a client perceives usually comes from you not doing the parts that do not need doing.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: voices grouped by language and region, auditioned before selection.">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: voices grouped by language and region, auditioned before selection.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.zh.vtt" srclang="zh" label="Chinese" default>
       <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: voices grouped by language and region, auditioned before selection.</figcaption>

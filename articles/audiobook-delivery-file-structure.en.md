@@ -56,8 +56,9 @@ og_description: "Specs change, structure does not. Build the structure once and 
 <p>Handle it with a single loudness normalisation pass in post, against the target the platform specifies. The tool generates and exports; normalisation is still post-production. Do not expect the export to be compliant on its own.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: one file for the book, or chapter tracks, with subtitles generated at the same time.">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: one file for the book, or chapter tracks, with subtitles generated at the same time.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.zh.vtt" srclang="zh" label="Chinese" default>
       <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s03-self-publishing.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: one file for the book, or chapter tracks, with subtitles generated at the same time.</figcaption>

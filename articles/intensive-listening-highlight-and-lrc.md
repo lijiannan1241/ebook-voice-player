@@ -57,8 +57,9 @@ og_description: "当前句底色 + 当前词描边 + 点击任意字符起读，
 <p>对精听来说，这意味着"今天练到第 7 章第 3 段"这件事不会因为关掉程序而丢失。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：句底色 + 词描边，声音走到哪就亮到哪。">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：句底色 + 词描边，声音走到哪就亮到哪。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.zh.vtt" srclang="zh" label="中文" default>
       <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：句底色 + 词描边，声音走到哪就亮到哪。</figcaption>

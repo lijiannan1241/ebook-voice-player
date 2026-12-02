@@ -64,8 +64,9 @@ og_description: "导入解析、语音合成、导出归档——三段流程各
 <p>需要强调的是：是否适用于涉密环境，取决于单位自身的信息安全规定和合成接口的部署方式，工具本身不对此作任何合规承诺。本文提供的是一套可被审计的流程描述，不是合规结论。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：书库与音频缓存留在本机，不需要注册账号。">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：书库与音频缓存留在本机，不需要注册账号。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.zh.vtt" srclang="zh" label="中文" default>
       <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：书库与音频缓存留在本机，不需要注册账号。</figcaption>

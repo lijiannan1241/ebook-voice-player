@@ -58,8 +58,9 @@ og_description: "导入核对、章节校准、参数锁定、按章导出、差
 <p>这两步都不产生音频，但它们决定了这套音频半年后还能不能被维护。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：书库、缓存在本地，无需账号；合成环节默认使用在线语音服务。">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：书库、缓存在本地，无需账号；合成环节默认使用在线语音服务。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.zh.vtt" srclang="zh" label="中文" default>
       <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：书库、缓存在本地，无需账号；合成环节默认使用在线语音服务。</figcaption>

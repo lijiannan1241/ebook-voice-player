@@ -58,8 +58,9 @@ og_description: "Slow for decoding, natural for comprehension, fast for reaction
 <p>Stating the tool's scope plainly is more persuasive than claiming it reads anything well.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: courseware and handouts import as a package, chapters detected automatically, exported as needed.">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: courseware and handouts import as a package, chapters detected automatically, exported as needed.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.zh.vtt" srclang="zh" label="Chinese" default>
       <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: courseware and handouts import as a package, chapters detected automatically, exported as needed.</figcaption>

@@ -56,8 +56,9 @@ og_description: "Sentence tint, word outline, click any character to start readi
 <p>For intensive listening that means "I got to chapter seven, paragraph three today" survives closing the app.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: sentence tint plus word outline, following the voice as it moves.">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: sentence tint plus word outline, following the voice as it moves.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.zh.vtt" srclang="zh" label="Chinese" default>
       <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: sentence tint plus word outline, following the voice as it moves.</figcaption>

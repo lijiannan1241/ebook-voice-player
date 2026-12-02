@@ -54,8 +54,9 @@ og_description: "神经合成需要联网，播放和分发不需要。导出到
 <p>另外，合成语音在处理多音字、专有名词时可能读错，导出后建议抽查一遍人名、地名与学科术语。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：课件整包导入，自动识别章节，导出后即可带走。">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：课件整包导入，自动识别章节，导出后即可带走。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.zh.vtt" srclang="zh" label="中文" default>
       <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s05-teaching-courseware.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：课件整包导入，自动识别章节，导出后即可带走。</figcaption>

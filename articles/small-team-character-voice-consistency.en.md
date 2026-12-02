@@ -59,8 +59,9 @@ og_description: "Consistency is a project management problem, not a matter of ta
 <p>Which is exactly why parameters must be concrete voice names rather than adjectives — "a fairly deep male voice" maps to ten different options among several hundred.</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: a voice per character, four modes covering different stages of production.">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: a voice per character, four modes covering different stages of production.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.zh.vtt" srclang="zh" label="Chinese" default>
       <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: a voice per character, four modes covering different stages of production.</figcaption>

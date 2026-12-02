@@ -52,8 +52,9 @@ og_description: "角色一致性不是审美问题，是项目管理问题。配
 <p>这是整套流程真正的价值。台词表规范、音色锁定之后，一轮改稿只需要重跑被改动的行或章，其余文件保持不动。客户感知到的"响应快"，通常来自你少做了不需要做的那部分。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：音色按语言与地区分组，先试听再决定。">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：音色按语言与地区分组，先试听再决定。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.zh.vtt" srclang="zh" label="中文" default>
       <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s02-audiobook-studio.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：音色按语言与地区分组，先试听再决定。</figcaption>

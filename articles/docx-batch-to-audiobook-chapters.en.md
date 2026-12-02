@@ -46,8 +46,9 @@ og_description: "Batch jobs fail on rework, not on speed. Per-chapter tracks, ch
 <p>Writing that into the acceptance criteria is worth far more than writing "good audio quality".</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: library and cache live in local folders; exported files are yours to keep.">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50-second vertical clip: library and cache live in local folders; exported files are yours to keep.">
     <source src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.zh.vtt" srclang="zh" label="Chinese" default>
       <p>Your browser cannot play inline video; <a href="{{ site.baseurl }}/assets/video/scenes/s01-intranet-doc-audio.mp4">download the MP4</a> instead.</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50-second vertical clip: library and cache live in local folders; exported files are yours to keep.</figcaption>

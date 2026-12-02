@@ -59,8 +59,9 @@ og_description: "一行一句、地区音色、慢速 + 长停顿、字幕对照
 <p>这意味着"读到哪、听到哪、练到哪"是同一件事，不需要在两套工具之间搬运文本。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：当前句有底色、当前词有描边，声音走到哪就亮到哪。">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：当前句有底色、当前词有描边，声音走到哪就亮到哪。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.zh.vtt" srclang="zh" label="中文" default>
       <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s06-language-shadowing.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：当前句有底色、当前词有描边，声音走到哪就亮到哪。</figcaption>

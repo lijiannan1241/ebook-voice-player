@@ -60,8 +60,9 @@ og_description: "音色一致性不是审美问题，是项目管理问题。把
 <p>这也是为什么要把参数写成具体音色名而不是形容词——"偏低沉的男声"在三百多个音色里能被理解成十个不同的选项。</p>
 
 <figure style="margin:28px 0">
-  <video controls preload="metadata" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：按角色分配音色，四种模式覆盖不同生产环节。">
+  <video controls preload="metadata" poster="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.jpg" playsinline style="width:100%;max-width:340px;border-radius:14px;display:block;margin:0 auto" aria-label="50 秒竖版：按角色分配音色，四种模式覆盖不同生产环节。">
     <source src="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4" type="video/mp4">
+    <track kind="subtitles" src="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.zh.vtt" srclang="zh" label="中文" default>
       <p>浏览器不支持内嵌视频，可<a href="{{ site.baseurl }}/assets/video/scenes/s04-indie-game-voice.mp4">直接下载这段 MP4</a>。</p>
   </video>
   <figcaption style="text-align:center;font-size:0.85rem;color:var(--ink-soft);margin-top:10px">50 秒竖版：按角色分配音色，四种模式覆盖不同生产环节。</figcaption>
