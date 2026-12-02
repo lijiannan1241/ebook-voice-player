@@ -26,7 +26,7 @@ og_description: "小说 1.0–1.2×、研报 1.2–1.5×、教材 0.8–1.0×、
 <p>这就是为什么 TTS 的 1.5 倍速通常比播放器 1.5 倍速好听——它不是把声音压扁，而是重新说了一遍。</p>
 
 <h2>按内容分档</h2>
-<table class="facts-table">
+<div class="table-scroll"><table class="facts-table compare">
   <caption>不同内容的语速建议（中文语音）</caption>
   <thead><tr><th>内容类型</th><th>建议语速</th><th>理由</th></tr></thead>
   <tbody>
@@ -36,7 +36,7 @@ og_description: "小说 1.0–1.2×、研报 1.2–1.5×、教材 0.8–1.0×、
     <tr><td>散文、睡前、亲子</td><td>0.6–0.8×</td><td>语速本身就是内容的一部分</td></tr>
     <tr><td>英语精听材料</td><td>0.7–1.0×</td><td>低于母语速度才分辨得出连读</td></tr>
   </tbody>
-</table>
+</table></div>
 <p>这张表是起点，不是标准答案。同一本书，通勤时听和做笔记时听，合适的语速可以差 0.4 倍。</p>
 
 <h2>语速与理解率的关系</h2>

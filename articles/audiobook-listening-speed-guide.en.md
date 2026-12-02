@@ -26,7 +26,7 @@ og_description: "Novels 1.0–1.2×, reports 1.2–1.5×, textbooks 0.8–1.0×,
 <p>That is why 1.5× in a TTS reader usually sounds better than 1.5× in a player — it is not squashing the audio, it is saying it again.</p>
 
 <h2>Ranges by content</h2>
-<table class="facts-table">
+<div class="table-scroll"><table class="facts-table compare">
   <caption>Suggested listening speed by content type</caption>
   <thead><tr><th>Content</th><th>Range</th><th>Why</th></tr></thead>
   <tbody>
@@ -36,7 +36,7 @@ og_description: "Novels 1.0–1.2×, reports 1.2–1.5×, textbooks 0.8–1.0×,
     <tr><td>Essays, bedtime, kids</td><td>0.6–0.8×</td><td>The pacing is part of the content</td></tr>
     <tr><td>English intensive listening</td><td>0.7–1.0×</td><td>Below native speed is where linking becomes audible</td></tr>
   </tbody>
-</table>
+</table></div>
 <p>These are starting points, not rules. The same book can warrant a 0.4× difference between a commute listen and a note-taking session.</p>
 
 <h2>Speed and comprehension are not linear</h2>

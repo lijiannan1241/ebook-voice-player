@@ -32,7 +32,7 @@ og_description: "Same voices, different job. Edge does not export audio, manage 
 <p>If the need is "listen to this article", stop here.</p>
 
 <h2>The four things it does not do</h2>
-<table class="facts-table">
+<div class="table-scroll"><table class="facts-table compare">
   <caption>Edge Read Aloud vs a dedicated reader</caption>
   <thead><tr><th>Capability</th><th>Edge Read Aloud</th><th>Ebook Voice Player</th></tr></thead>
   <tbody>
@@ -42,7 +42,7 @@ og_description: "Same voices, different job. Edge does not export audio, manage 
     <tr><td>Library management</td><td>None</td><td>Local library, voice and speed saved per book</td></tr>
     <tr><td>Subtitle files</td><td>None</td><td>SRT / LRC export</td></tr>
   </tbody>
-</table>
+</table></div>
 
 <h2>Difference one: where the audio goes</h2>
 <p>Edge finishes and that is it — no file. Listening on a phone, on a commute, on a plane without Wi-Fi requires an audio file. That is what export means, and it is the real dividing line between "browser read-aloud" and "audiobook".</p>

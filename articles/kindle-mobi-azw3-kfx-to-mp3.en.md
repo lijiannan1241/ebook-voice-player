@@ -22,7 +22,7 @@ og_description: "AZW3 keeps chapter structure best, KFX is reflowed to plain tex
 <p>Three formats circulate in the Kindle ecosystem, and they are not simply old-versus-new. They come from different eras with different goals. Before converting anything, find out which one you have.</p>
 
 <h2>How the three formats differ</h2>
-<table class="facts-table">
+<div class="table-scroll"><table class="facts-table compare">
   <caption>Kindle format comparison</caption>
   <thead><tr><th>Format</th><th>Structure</th><th>When read aloud</th></tr></thead>
   <tbody>
@@ -30,7 +30,7 @@ og_description: "AZW3 keeps chapter structure best, KFX is reflowed to plain tex
     <tr><td>AZW3 / KF8</td><td>Fuller HTML/CSS layout support</td><td>Clearest chapter structure, order closest to the source</td></tr>
     <tr><td>KFX</td><td>Newer container, closed to third parties</td><td>Reflowed to plain text; images and original layout are not preserved</td></tr>
   </tbody>
-</table>
+</table></div>
 <p>Practical conclusion: <strong>AZW3 gives the best listening experience; KFX needs the most expectation management.</strong> If your file is KFX, what you get is a text stream, not the original layout. That is not a bug.</p>
 
 <h2>What happens after import</h2>

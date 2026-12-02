@@ -22,7 +22,7 @@ og_description: "AZW3 保留章节结构，KFX 会被重排为纯文字，MOBI �
 <p>Kindle 生态里流通三种主要格式，它们不是新旧替代关系，而是不同年代、不同目的的产物。想把它们变成有声书，先要知道手上这本是哪一种。</p>
 
 <h2>三种格式的区别</h2>
-<table class="facts-table">
+<div class="table-scroll"><table class="facts-table compare">
   <caption>Kindle 格式对照</caption>
   <thead><tr><th>格式</th><th>结构</th><th>朗读时的表现</th></tr></thead>
   <tbody>
@@ -30,7 +30,7 @@ og_description: "AZW3 保留章节结构，KFX 会被重排为纯文字，MOBI �
     <tr><td>AZW3 / KF8</td><td>支持较完整的 HTML/CSS 排版</td><td>章节结构最清楚，朗读顺序最接近原书</td></tr>
     <tr><td>KFX</td><td>较新的容器，结构对第三方封闭</td><td>会被重排为纯文字，插图与原始版式不保留</td></tr>
   </tbody>
-</table>
+</table></div>
 <p>实践上的结论：<strong>AZW3 的听书体验最好，KFX 最需要提前预期管理</strong>。如果你的书是 KFX，导入后看到的是文字流，不是原版排版，这不是 bug。</p>
 
 <h2>导入之后会发生什么</h2>

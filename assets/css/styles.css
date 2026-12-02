@@ -1075,3 +1075,8 @@ strong { font-weight: 650; }
   .site-header, .cta-band, .site-footer, .mockup-note, .video-frame { display: none; }
   body { background: #fff; font-size: 12pt; }
 }
+
+/* Comparison tables in guides: scroll inside the block instead of widening the page */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 0 8px; }
+.table-scroll table { min-width: 540px; }
+.facts-table.compare th { width: auto; }

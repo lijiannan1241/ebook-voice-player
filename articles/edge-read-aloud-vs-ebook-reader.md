@@ -32,7 +32,7 @@ og_description: "Edge 朗读不导出、不管理书库、无章节进度；专�
 <p>如果需求是「把这篇文章听完」，到此为止就够了，不必往下看。</p>
 
 <h2>四个它不做的事</h2>
-<table class="facts-table">
+<div class="table-scroll"><table class="facts-table compare">
   <caption>Edge 朗读与专门听书工具的能力差别</caption>
   <thead><tr><th>能力</th><th>Edge 朗读</th><th>Ebook Voice Player</th></tr></thead>
   <tbody>
@@ -42,7 +42,7 @@ og_description: "Edge 朗读不导出、不管理书库、无章节进度；专�
     <tr><td>书库管理</td><td>无</td><td>本地书库，按书管理语音与语速</td></tr>
     <tr><td>字幕文件</td><td>无</td><td>可导出 SRT / LRC</td></tr>
   </tbody>
-</table>
+</table></div>
 
 <h2>差别一：听完之后，音频在哪</h2>
 <p>Edge 读完就结束了，声音没有落成文件。想在手机上、在通勤路上、在没有网络的飞机上听，就必须有音频文件。这是导出能力的意义，也是「浏览器朗读」和「听书」最本质的分界。</p>
