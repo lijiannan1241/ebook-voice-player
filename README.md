@@ -4,11 +4,11 @@ Windows 平台的**文字转语音（TTS）电子书朗读器与配音工坊**�
 
 > **一本 20 万字的小说，点开就能听——而且是你亲自挑的声音。**<br>
 > **322 种语音、75 种语言与地区口音；13 类电子书格式；配音工坊 + 阅读中心；整本导出 MP3。**<br>
-> **¥7 买断，无订阅、无广告；Windows 10/11 装好即用。**
+> **¥40 买断，无订阅、无广告；Windows 10/11 装好即用。**
 
 [**在 Microsoft Store 获取（含免费试用）→**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
 
-`Microsoft Store 已上架` · `Windows 10/11` · `x64` · `约 200 MB` · `13 类电子书格式` · `322 种语音` · `75 种语言与地区口音` · `中国区 ¥7，含免费试用`
+`Microsoft Store 已上架` · `Windows 10/11` · `x64` · `约 200 MB` · `13 类电子书格式` · `322 种语音` · `75 种语言与地区口音` · `中国区 ¥40，含免费试用`
 
 [中文](README.md) | [English](README.en.md)
 
@@ -119,7 +119,7 @@ EPUB、PDF、MOBI/AZW3(KF8)、KFX、TXT、DOCX/DOC、RTF、FB2、ODT、HTML、ZI
 
 | 产品 | 价格 | 语音与语言 | 离线 | 跟读 / 章节 | 导出 | 平台与体积 |
 |---|---|---|---|---|---|---|
-| **Ebook Voice Player（本产品）** | **¥7 买断，含免费试用** | **322 种 / 75 种语言与地区口音** | 需联网合成；缓存可离线 | **句 + 词高亮 / 自动分章** | **MP3 + ID3 + SRT/LRC** | Windows 10/11，约 200 MB |
+| **Ebook Voice Player（本产品）** | **¥40 买断，含免费试用** | **322 种 / 75 种语言与地区口音** | 需联网合成；缓存可离线 | **句 + 词高亮 / 自动分章** | **MP3 + ID3 + SRT/LRC** | Windows 10/11，约 200 MB |
 | Ebook to Audio | $24.99 | 9 种语言 | 完全离线 | 支持 / 支持 | 支持 | Windows，约 3.8 GB |
 | NaturalReader | 免费版有限，订阅解锁 | 150+ 种 / 20+ 种语言 | 在线为主 | 支持 / 部分 | 付费功能 | Windows / Web / 移动 |
 | Speechify | 订阅制 | 多语言高级语音，英文场景最强 | 在线 | 支持 / 部分 | 付费功能 | 多平台 |
@@ -132,7 +132,7 @@ EPUB、PDF、MOBI/AZW3(KF8)、KFX、TXT、DOCX/DOC、RTF、FB2、ODT、HTML、ZI
 - 要**完全离线、9 种语言、愿意承担 3.8 GB 和 $24.99**：Ebook to Audio 很合适。
 - 要**在浏览器里随手读网页**：Edge Read Aloud 更轻。
 - 要**在 Android 上用系统 TTS**：@Voice Aloud Reader 更对口。
-- 要**322 种声音、13 类格式、配音工坊、阅读中心、整本导出、¥7 买断**：选 Ebook Voice Player。
+- 要**322 种声音、13 类格式、配音工坊、阅读中心、整本导出、¥40 买断**：选 Ebook Voice Player。
 
 ### 我们主动承认的边界
 
@@ -195,7 +195,7 @@ logs/app.log    运行日志（2 MB × 3 滚动）
 
 [**Microsoft Store：Ebook Voice Player - Text To Speech Ebook Reader →**](https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN)
 
-- 中国区显示 **¥7**，含**免费试用**；其他地区价格以 Store 页面为准。
+- 中国区显示 **¥40**，含**免费试用**；其他地区价格以 Store 页面为准。
 - 系统要求：Windows 10 版本 17763 或更高 / Windows 11，x64。
 - 安装体积：约 **200 MB**。
 

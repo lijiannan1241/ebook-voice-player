@@ -195,6 +195,7 @@
         <a href="{{ site.baseurl }}/#features">{{ page.features_text | default: '功能' }}</a>
         <a href="{{ site.baseurl }}/#video">{{ page.video_text | default: '预告片' }}</a>
         <a href="{{ site.baseurl }}/#how-it-works">{{ page.how_text | default: '使用方法' }}</a>
+        <a href="{{ site.baseurl }}/zh/pricing/">{{ page.pricing_text | default: '定价' }}</a>
         <a href="{{ site.baseurl }}/#faq">{{ page.faq_text | default: '常见问题' }}</a>
         <span class="lang-switch" aria-label="{{ page.lang_label | default: '语言' }}">
           <a href="{{ site.baseurl }}{{ page.hreflang_en | default: '/' }}" hreflang="en" lang="en">EN</a>
@@ -208,6 +209,7 @@
         <a href="{{ site.baseurl }}/#features">{{ page.features_text | default: 'Features' }}</a>
         <a href="{{ site.baseurl }}/#video">{{ page.video_text | default: 'Trailer' }}</a>
         <a href="{{ site.baseurl }}/#how-it-works">{{ page.how_text | default: 'How it works' }}</a>
+        <a href="{{ site.baseurl }}/pricing/">{{ page.pricing_text | default: 'Pricing' }}</a>
         <a href="{{ site.baseurl }}/#faq">{{ page.faq_text | default: 'FAQ' }}</a>
         <span class="lang-switch" aria-label="{{ page.lang_label | default: 'Language' }}">
           <a href="{{ site.baseurl }}/" aria-current="page" hreflang="en" lang="en">EN</a>
@@ -246,6 +248,7 @@
             <li><a href="{{ site.baseurl }}/#video">{{ page.video_text | default: 'Trailer' }}</a></li>
             <li><a href="{{ site.baseurl }}/#how-it-works">{{ page.how_text | default: 'How it works' }}</a></li>
             <li><a href="{{ site.baseurl }}/#faq">{{ page.faq_text | default: 'FAQ' }}</a></li>
+            <li><a href="{{ site.baseurl }}{% if page.lang == 'zh-Hans' %}/zh/pricing/{% else %}/pricing/{% endif %}">{% if page.lang == 'zh-Hans' %}定价{% else %}Pricing{% endif %}</a></li>
             <li><a href="{{ site.store_url }}" rel="noopener">Microsoft Store</a></li>
           </ul>
         </div>

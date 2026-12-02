@@ -9,9 +9,11 @@ app_name: "Ebook Voice Player"
 app_version: "1.8.0"
 publisher: "nannan2008"
 # Price shown on site and in SoftwareApplication JSON-LD offers.
-# Source: README "¥7 one-time purchase". If Store price changes, edit here only.
-price: "7.00"
-price_currency: "CNY"
+# Source: Microsoft Store listing (9nlhln1sjnbr), checked 2026-12-02:
+#   US list price $5.69; mainland China list price ¥40.
+# If the Store price changes, edit here only.
+price: "5.69"
+price_currency: "USD"
 store_url: "https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN"
 repo_url: "https://github.com/lijiannan1241/ebook-voice-player"
 
