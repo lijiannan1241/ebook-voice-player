@@ -1,19 +1,19 @@
 ---
 layout: default
-title: "Ebook Voice Player 深度使用指南合集：从选软件到精通的 13 篇实战教程"
-description: "Ebook Voice Player 官方深度指南合集：Windows电子书朗读软件对比、EPUB转MP3离线听书、PDF语音朗读、中文神经网络语音选声、通勤听书方案、英语学习自制听力、老年人大字听书、DOCX办公文档听书、睡前助眠定时器、隐私优先本地阅读。13大场景全覆盖，收藏即用。"
+title: "Ebook Voice Player 深度使用指南合集：34 篇实战教程（含 7 大行业场景）"
+description: "Ebook Voice Player 官方深度指南合集：Windows电子书朗读软件对比、EPUB转MP3离线听书、PDF语音朗读、中文神经网络语音选声、通勤听书方案、英语学习自制听力、老年人大字听书、DOCX办公文档听书、睡前助眠定时器、隐私优先本地阅读。另加 7 大行业场景 21 篇（政企归档、有声书工作室、自助出版、独立游戏、教师课件、语言学习、无障碍阅读），共 34 篇，收藏即用。"
 lang: zh-Hans
 hreflang_en: "/articles/"
 permalink: /zh/articles/
-og_title: "Ebook Voice Player 深度指南合集：13大场景实战教程全覆盖"
+og_title: "Ebook Voice Player 深度指南合集：34 篇实战教程与 7 大行业场景"
 og_description: "官方出品13篇深度实战：软件对比避坑、EPUB/PDF转MP3、语音选声、通勤/英语/助眠/办公/老年/隐私13大场景全覆盖。收藏这篇等于收藏全套使用手册。"
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 官方指南合集</p>
-    <h1>Ebook Voice Player 深度使用指南合集：从选软件到精通的 13 篇实战教程</h1>
-    <p>花半年时间踩坑、对比、实测，把 Ebook Voice Player 的 13 大核心使用场景全写透了。不管你是通勤党、英语学习者、职场人、失眠党、给长辈找软件、还是隐私极客，这篇合集都是你的「离线使用手册」。建议 <strong>Ctrl+D 收藏</strong>，用到哪场景点哪篇。</p>
+    <h1>Ebook Voice Player 深度使用指南合集：34 篇实战教程</h1>
+    <p>花半年时间踩坑、对比、实测，把 Ebook Voice Player 的 34 个核心场景全写透了——13 篇基础用法，加上 7 个行业各自的 3 篇落地文章。不管你是通勤党、英语学习者、职场人、失眠党、给长辈找软件、还是隐私极客，这篇合集都是你的「离线使用手册」。建议 <strong>Ctrl+D 收藏</strong>，用到哪场景点哪篇。</p>
     <p><strong>v1.8.0 同步更新：</strong>应用现已支持 13 类电子书格式（EPUB / PDF / MOBI / AZW3 / KFX / TXT / DOCX / RTF / FB2 / ODT / HTML / ZIP 等）、独立的配音工坊（多语种学习 / 游戏配音 / 文字配音 / 无障碍朗读）、阅读中心（听读统计与跨书笔记）、精确断点续读和 SRT/LRC 字幕导出。下方各篇的操作步骤与格式口径已按此版本对齐。</p>
   </div>
 </section>
@@ -21,6 +21,58 @@ og_description: "官方出品13篇深度实战：软件对比避坑、EPUB/PDF�
 <section class="page-body">
   <div class="container">
     <div class="prose">
+      <h2>🎯 场景解决方案：7 个行业 × 3 个角度（21 篇）</h2>
+      <p>这一组不按功能讲，按「谁在用、卡在哪」讲。每个场景三篇：一篇解决具体搜索问题（长尾关键词），一篇讲清产品能力怎么落地，一篇给出可交接的完整流程。七个场景来自真实调研，不是把「所有可能用途」铺一遍。</p>
+
+      <h3>1. 政企内网与文档归档</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/intranet-document-to-speech-compliance/">内网文档转语音怎么过合规评审？先把三个环节的边界划清</a> —— 导入解析、语音合成、导出归档，逐段交代边界</li>
+        <li><a href="{{ site.baseurl }}/articles/docx-batch-to-audiobook-chapters/">一堆 DOCX 批量转有声归档：按章分轨 + 字幕</a> —— 为什么不要导出成一个整包 MP3</li>
+        <li><a href="{{ site.baseurl }}/articles/institutional-document-audio-library/">200 份制度文件做成可检索有声库</a> —— 一条能交接的五步流程</li>
+      </ul>
+
+      <h3>2. 有声书与推文工作室</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/audiobook-cost-per-word-vs-local-render/">有声书按字数计费，长篇越做越亏？先算清改稿成本</a> —— 成本 = 字数 × 单价 × 版本数</li>
+        <li><a href="{{ site.baseurl }}/articles/multi-role-dubbing-one-script-table/">推文工作室的多角色配音：一张台词表锁住 N 个音色</a> —— 改一句不用重录整本</li>
+        <li><a href="{{ site.baseurl }}/articles/long-form-audiobook-voice-consistency/">同一本书 20 章，怎么听起来像同一个人</a> —— 四个参数一次锁死</li>
+      </ul>
+
+      <h3>3. 自助出版与独立作者</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/self-published-audiobook-first-sample/">个人作者做有声书，先别急着找录音棚</a> —— 先做一版能听的样章，再决定投入</li>
+        <li><a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure/">发行规格之前，先把文件结构做对</a> —— 一章一文件、一音频一字幕、一份清单</li>
+        <li><a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix/">多语种版本最该建的一张表：语言 × 音色 × 语速</a> —— 把反复试错变成参数管理</li>
+      </ul>
+
+      <h3>4. 独立游戏与 NPC 配音</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/indie-game-npc-voice-iteration/">一句台词改三次，独立游戏配音最贵的不是录音</a> —— 返工成本才是真实瓶颈</li>
+        <li><a href="{{ site.baseurl }}/articles/game-dialogue-voice-casting-and-naming/">角色音色分配与文件命名</a> —— 从台词表到能导入引擎的音频</li>
+        <li><a href="{{ site.baseurl }}/articles/small-team-character-voice-consistency/">没有配音导演的小团队，怎么让 5 个角色不串味</a> —— 五张声线卡 + 一次交叉试听</li>
+      </ul>
+
+      <h3>5. 教育与教师课件</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/teacher-listening-material-from-wordlist/">单词表转听力材料：老师 10 分钟做完一节课的量</a> —— 把重复劳动压到最低</li>
+        <li><a href="{{ site.baseurl }}/articles/differentiated-listening-speed-tiers/">同一篇课文三种语速：分层教学的最小实现</a> —— 分层不必做三套课件</li>
+        <li><a href="{{ site.baseurl }}/articles/school-lab-software-restriction-audio/">机房装不了软件？在自己电脑生成，拷到 U 盘就能放</a> —— 把「生成」和「使用」拆开</li>
+      </ul>
+
+      <h3>6. 语言学习与跟读</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/shadowing-material-from-your-own-textbook/">用你正在学的那页课文做跟读，而不是 App 里那几句</a> —— 材料来自学习进度</li>
+        <li><a href="{{ site.baseurl }}/articles/intensive-listening-highlight-and-lrc/">词级高亮 + 0.5–3.0 倍速 + LRC：精听的最小闭环</a> —— 定位、放慢、重听</li>
+        <li><a href="{{ site.baseurl }}/articles/british-american-accent-same-text/">同一段话生成英音和美音：口音差异怎么练</a> —— 控制变量再做 A/B 听辨</li>
+      </ul>
+
+      <h3>7. 无障碍与视障阅读</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/long-document-audio-resume-reliability/">长文朗读最怕读到一半卡住：章节结构与精确续读</a> —— 五级锚点逐级回退</li>
+        <li><a href="{{ site.baseurl }}/articles/keyboard-only-reading-workflow/">键盘能走完的流程，才算真的顺手</a> —— 全键盘路径与四套高对比主题</li>
+        <li><a href="{{ site.baseurl }}/articles/export-chapters-to-phone/">在家合成，路上听：把章节导出到手机</a> —— 阅读不被设备绑住</li>
+      </ul>
+
       <h2>📋 合集导航：按场景找文章</h2>
 
       <table class="facts-table">
