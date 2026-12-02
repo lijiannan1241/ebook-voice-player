@@ -3,6 +3,7 @@ layout: default
 title: "内网文档转语音怎么过合规评审？先把三个环节的边界划清"
 description: "很多单位不是不想把文档转成音频，而是过不了尽调。把导入解析、语音合成、导出归档三个环节拆开，逐段说明哪些在本机完成、哪些需要联网，评审时才有话可说。"
 lang: zh-Hans
+hreflang_en: "/articles/intranet-document-to-speech-compliance.en/"
 og_title: "内网文档转语音的合规评审：三个环节、六个问题"
 og_description: "导入解析、语音合成、导出归档——三段流程各自的边界在哪里，评审会上最该问的六个问题，以及一条用 10 页样章就能跑完的验证路径。"
 ---
@@ -81,6 +82,18 @@ og_description: "导入解析、语音合成、导出归档——三段流程各
   <li><a href="{{ site.baseurl }}/articles/institutional-document-audio-library/">200 份制度文件做成可检索有声库：一条能交接的五步流程</a></li>
   <li><a href="{{ site.baseurl }}/articles/windows-ebook-reader-tts-comparison/">Windows 电子书朗读软件横向对比</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

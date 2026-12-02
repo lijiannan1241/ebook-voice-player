@@ -3,6 +3,7 @@ layout: default
 title: "没有配音导演的小团队，怎么让 5 个角色不串味"
 description: "玩家对角色声音的记忆比制作组想象得强。前一章沙哑、后一章清亮，出戏只需要两秒。没有专职导演，靠角色声线卡和交叉试听也能守住一致性。"
 lang: zh-Hans
+hreflang_en: "/articles/small-team-character-voice-consistency.en/"
 og_title: "小团队的角色声线管理：五张卡 + 一次交叉试听"
 og_description: "音色一致性不是审美问题，是项目管理问题。把声线特征写成可检查的字段，换人接手也不会崩。"
 ---
@@ -78,6 +79,18 @@ og_description: "音色一致性不是审美问题，是项目管理问题。把
   <li><a href="{{ site.baseurl }}/articles/game-dialogue-voice-casting-and-naming/">角色音色分配与文件命名</a></li>
   <li><a href="{{ site.baseurl }}/articles/long-form-audiobook-voice-consistency/">长篇有声书的音色一致性</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

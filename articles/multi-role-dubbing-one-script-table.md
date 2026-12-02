@@ -3,6 +3,7 @@ layout: default
 title: "推文工作室的多角色配音：一张台词表锁住 N 个音色"
 description: "多角色推文最怕的不是音色不够多，而是角色和音色对不上号。把台词写成角色冒号格式、给每个角色锁一个音色、导出时按角色布局，改稿范围自然就清楚了。"
 lang: zh-Hans
+hreflang_en: "/articles/multi-role-dubbing-one-script-table.en/"
 og_title: "多角色配音工作流：台词表、音色卡、按角色导出"
 og_description: "角色一致性不是审美问题，是项目管理问题。配音工坊的四种模式里，游戏配音与文字转语音这两条最常用在推文生产线上。"
 ---
@@ -70,6 +71,18 @@ og_description: "角色一致性不是审美问题，是项目管理问题。配
   <li><a href="{{ site.baseurl }}/articles/long-form-audiobook-voice-consistency/">同一本书 20 章，怎么听起来像同一个人</a></li>
   <li><a href="{{ site.baseurl }}/articles/game-dialogue-voice-casting-and-naming/">角色音色分配与文件命名：从台词表到引擎</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

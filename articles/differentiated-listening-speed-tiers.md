@@ -3,6 +3,7 @@ layout: default
 title: "同一篇课文三种语速：分层教学的最小实现"
 description: "一个班里既有跟得上的学生，也有需要慢一拍的学生。准备两三个速度版本，比反复解释更有效。语速 0.5–3.0× 可调，停顿与字幕单独设置，差异化教学不一定非要做三套课件。"
 lang: zh-Hans
+hreflang_en: "/articles/differentiated-listening-speed-tiers.en/"
 og_title: "分层听力教学：三个速度版本怎么给"
 og_description: "慢速版练听辨、常速版练理解、快速版练反应——同一份材料，三种用法，备课成本几乎不增加。"
 ---
@@ -77,6 +78,18 @@ og_description: "慢速版练听辨、常速版练理解、快速版练反应—
   <li><a href="{{ site.baseurl }}/articles/intensive-listening-highlight-and-lrc/">词级高亮 + 倍速 + LRC：精听的最小闭环</a></li>
   <li><a href="{{ site.baseurl }}/articles/audiobook-listening-speed-guide/">听书语速调到多少合适</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

@@ -3,6 +3,7 @@ layout: default
 title: "单词表转听力材料：老师 10 分钟做完一节课的量"
 description: "做听力材料的时间，大部分花在粘贴、朗读、导出、重命名上。把单词表整理成一行一个词，选定语速与停顿，字幕同步生成，省下的时间该用在备课上。"
 lang: zh-Hans
+hreflang_en: "/articles/teacher-listening-material-from-wordlist.en/"
 og_title: "教师自制听力材料：从单词表到音频 + 字幕的十分钟"
 og_description: "单词表一行一个、语速 0.8× 起、段间留够跟读时间、SRT 同步导出——这套流程不需要音频工作站。"
 ---
@@ -68,6 +69,18 @@ og_description: "单词表一行一个、语速 0.8× 起、段间留够跟读�
   <li><a href="{{ site.baseurl }}/articles/school-lab-software-restriction-audio/">机房装不了软件？在自己电脑生成，拷到 U 盘</a></li>
   <li><a href="{{ site.baseurl }}/articles/shadowing-material-from-your-own-textbook/">用你正在学的那页课文做跟读</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

@@ -3,6 +3,7 @@ layout: default
 title: "发行规格之前，先把文件结构做对"
 description: "平台对音频规格各有要求，工具不替你做最终合规检查。但有一件事可以提前做好：每章一个音频、一份对应字幕、文件名带序号和标题，上传前列一遍清单就能发现缺章。"
 lang: zh-Hans
+hreflang_en: "/articles/audiobook-delivery-file-structure.en/"
 og_title: "有声书交付前的文件结构：按章分轨 + 字幕 + 清单"
 og_description: "规格会变，结构不会。先把结构做对，改规格时只重导一次，而不是重新整理一遍素材。"
 ---
@@ -74,6 +75,18 @@ og_description: "规格会变，结构不会。先把结构做对，改规格时
   <li><a href="{{ site.baseurl }}/articles/docx-batch-to-audiobook-chapters/">DOCX 批量转有声归档</a></li>
   <li><a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix/">多语种版本最该建的一张表</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

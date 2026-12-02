@@ -3,6 +3,7 @@ layout: default
 title: "有声书按字数计费，长篇越做越亏？先算清改稿成本"
 description: "云端 TTS 平台的成本随字数线性增长，还随改稿次数叠加。30 万字的书改三遍就是三倍。把成本结构拆开看，才知道长篇项目真正该省的是哪一段。"
 lang: zh-Hans
+hreflang_en: "/articles/audiobook-cost-per-word-vs-local-render.en/"
 og_title: "长篇有声书的成本结构：字数额度 vs 改稿次数"
 og_description: "按字符计费的平台，成本 = 字数 × 版本数。这条公式决定了长篇项目最容易失控的地方不是录制，而是第三遍改稿。"
 ---
@@ -68,6 +69,18 @@ og_description: "按字符计费的平台，成本 = 字数 × 版本数。这�
   <li><a href="{{ site.baseurl }}/articles/long-form-audiobook-voice-consistency/">同一本书 20 章，怎么听起来像同一个人</a></li>
   <li><a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure/">发行规格之前，先把文件结构做对</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

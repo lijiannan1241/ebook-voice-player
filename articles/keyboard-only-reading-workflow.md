@@ -3,6 +3,7 @@ layout: default
 title: "键盘能走完的流程，才算真的顺手"
 description: "鼠标不是唯一入口。播放暂停、章节切换、打开书目、设置、查找、添加书签，这些动作都有快捷键，完整流程可以不用鼠标走完。四套主题对比度均达 WCAG AAA。"
 lang: zh-Hans
+hreflang_en: "/articles/keyboard-only-reading-workflow.en/"
 og_title: "全键盘操作与高对比主题：无障碍不是单独做一个模式"
 og_description: "空格播放、Ctrl+B 书签、Ctrl+F 查找、Ctrl+1–4 切侧栏——把主流程本身做成可被不同方式使用的。"
 ---
@@ -77,6 +78,18 @@ og_description: "空格播放、Ctrl+B 书签、Ctrl+F 查找、Ctrl+1–4 切�
   <li><a href="{{ site.baseurl }}/articles/export-chapters-to-phone/">在家合成，路上听</a></li>
   <li><a href="{{ site.baseurl }}/articles/low-vision-elderly-reading-assistant/">大字体语音同步阅读辅助</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

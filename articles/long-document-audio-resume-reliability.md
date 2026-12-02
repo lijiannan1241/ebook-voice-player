@@ -3,6 +3,7 @@ layout: default
 title: "长文朗读最怕读到一半卡住：章节结构与精确续读"
 description: "对依赖听觉阅读的人来说，稳定性比音色更重要。几十万字的文档读到一半崩溃，损失的不只是时间。保留真实章节结构、支持精确续读，才是无障碍工具的基本盘。"
 lang: zh-Hans
+hreflang_en: "/articles/long-document-audio-resume-reliability.en/"
 og_title: "无障碍朗读的稳定性：章节结构 + 五级锚点续读"
 og_description: "读到第 300 页关掉程序，第二天能不能回到同一段？这不是小功能，是长文档可用的前提。"
 ---
@@ -77,6 +78,18 @@ og_description: "读到第 300 页关掉程序，第二天能不能回到同一�
   <li><a href="{{ site.baseurl }}/articles/export-chapters-to-phone/">在家合成，路上听：把章节导出到手机</a></li>
   <li><a href="{{ site.baseurl }}/articles/low-vision-elderly-reading-assistant/">视力不好/老年人看书神器</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

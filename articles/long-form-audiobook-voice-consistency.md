@@ -3,6 +3,7 @@ layout: default
 title: "同一本书 20 章，怎么听起来像同一个人"
 description: "长篇有声书最容易被听众发现的缺陷是音色漂移：第 1 章清亮，第 12 章突然偏低。原因几乎总是每章临时重选音色。锁定参数、写进交付单，一致性才可复现。"
 lang: zh-Hans
+hreflang_en: "/articles/long-form-audiobook-voice-consistency.en/"
 og_title: "长篇有声书的音色一致性：把参数写进交付单"
 og_description: "音色、语速、音调、段间停顿四项一旦锁定，20 章就不会变成 20 个人。换语言时按国家/地区筛选，而不是在几百个音色名里翻找。"
 ---
@@ -75,6 +76,18 @@ og_description: "音色、语速、音调、段间停顿四项一旦锁定，20 
   <li><a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix/">多语种版本最该建的一张表</a></li>
   <li><a href="{{ site.baseurl }}/articles/audiobook-cost-per-word-vs-local-render/">有声书的成本结构</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

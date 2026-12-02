@@ -3,6 +3,7 @@ layout: default
 title: "200 份制度文件做成可检索有声库：一条能交接的五步流程"
 description: "把整套制度、手册、培训材料转成有声库，真正的难点不是合成，而是让人换手也能按同样顺序做出来。这里给出五步流程、每步的验收物，以及最容易被跳过的两个环节。"
 lang: zh-Hans
+hreflang_en: "/articles/institutional-document-audio-library.en/"
 og_title: "制度文件有声化：五步流程与每步的验收物"
 og_description: "导入核对、章节校准、参数锁定、按章导出、差异抽查——每一步产出一个可检查的文件或清单，让流程不依赖某个人的经验。"
 ---
@@ -76,6 +77,18 @@ og_description: "导入核对、章节校准、参数锁定、按章导出、差
   <li><a href="{{ site.baseurl }}/articles/docx-batch-to-audiobook-chapters/">一堆 DOCX 批量转有声归档</a></li>
   <li><a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix/">多语种版本最该建的一张表：语言 × 音色 × 语速</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

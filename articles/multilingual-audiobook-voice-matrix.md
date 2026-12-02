@@ -3,6 +3,7 @@ layout: default
 title: "多语种版本最该建的一张表：语言 × 音色 × 语速"
 description: "同一本书做几种语言，最怕每章音色不一致。听众未必说得出哪里不对，但会明显感觉换人了。建一张对照表，多语种就从反复试错变成参数管理。"
 lang: zh-Hans
+hreflang_en: "/articles/multilingual-audiobook-voice-matrix.en/"
 og_title: "多语种有声书的参数管理：一张表顶十次返工"
 og_description: "语言、音色、语速、停顿四列，写清楚之后，任何一个人接手都能导出同一种听感。"
 ---
@@ -76,6 +77,18 @@ og_description: "语言、音色、语速、停顿四列，写清楚之后，任
   <li><a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure/">发行规格之前，先把文件结构做对</a></li>
   <li><a href="{{ site.baseurl }}/articles/british-american-accent-same-text/">同一段话生成英音和美音</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

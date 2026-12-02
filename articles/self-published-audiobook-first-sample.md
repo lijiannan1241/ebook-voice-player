@@ -3,6 +3,7 @@ layout: default
 title: "个人作者做有声书，先别急着找录音棚"
 description: "预算有限时，最现实的路径是先把文稿变成能听的版本，验证故事节奏，再决定是否投入真人录制。另外要说清楚：多数平台要求真人朗读，合成语音更适合自有渠道与样章验证。"
 lang: zh-Hans
+hreflang_en: "/articles/self-published-audiobook-first-sample.en/"
 og_title: "独立作者的第一版有声书：先做样章，再谈录音棚"
 og_description: "导出第一章、完整听一遍、判断节奏问题——这套流程花不了一个周末，却能省掉后面几万块的错误录制。"
 ---
@@ -70,6 +71,18 @@ og_description: "导出第一章、完整听一遍、判断节奏问题——这
   <li><a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix/">多语种版本最该建的一张表</a></li>
   <li><a href="{{ site.baseurl }}/articles/epub-to-mp3-offline-listening/">如何把 EPUB 转成 MP3 在手机听</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

@@ -3,6 +3,7 @@ layout: default
 title: "一句台词改三次，独立游戏配音最贵的不是录音"
 description: "独立游戏里台词改到第三版是常态。真正拖慢进度的是每次改动都要重新约人、重新录、重新对表。把返工成本降下来，比追求音色表现力更能救项目排期。"
 lang: zh-Hans
+hreflang_en: "/articles/indie-game-npc-voice-iteration.en/"
 og_title: "独立游戏 NPC 配音：先解决返工，再谈表现力"
 og_description: "台词表改成一行一句、角色锁音色、按句导出——三步把「改一句重录一遍」变成「改一句重导一句」。"
 ---
@@ -67,6 +68,18 @@ og_description: "台词表改成一行一句、角色锁音色、按句导出—
   <li><a href="{{ site.baseurl }}/articles/small-team-character-voice-consistency/">没有配音导演的小团队，怎么让 5 个角色不串味</a></li>
   <li><a href="{{ site.baseurl }}/articles/multi-role-dubbing-one-script-table/">推文工作室的多角色配音</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

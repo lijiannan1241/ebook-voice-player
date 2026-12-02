@@ -355,19 +355,315 @@ og_description: "官方出品13篇深度实战：软件对比避坑、EPUB/PDF�
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Ebook Voice Player 深度使用指南合集",
-  "description": "官方出品13篇深度实战教程：软件对比、EPUB/PDF转MP3、语音选声、通勤/英语/助眠/办公/老年/隐私13大场景全覆盖。",
+  "name": "Ebook Voice Player 深度指南合集",
+  "description": "34 篇深度指南：13 篇基础用法，加 21 篇行业场景文章，覆盖政企文档归档、有声书工作室、自助出版、独立游戏、教育课件、语言学习与无障碍阅读。",
   "itemListElement": [
-    {"@type": "ListItem", "position": 1, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/windows-ebook-reader-tts-comparison/", "name": "Windows电子书朗读软件哪个好用？2026实测对比避坑指南"}},
-    {"@type": "ListItem", "position": 2, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/epub-to-mp3-offline-listening/", "name": "如何把EPUB转成MP3在手机听？零成本离线听书全流程实操"}},
-    {"@type": "ListItem", "position": 3, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/pdf-voice-reader-windows-free-trial/", "name": "PDF语音朗读软件Windows实测：论文报告合同听完不费眼"}},
-    {"@type": "ListItem", "position": 4, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/chinese-neural-voices-tts-comparison/", "name": "中文神经网络语音朗读软件：322种语音晓晓云希随心选"}},
-    {"@type": "ListItem", "position": 5, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/commute-audiobook-windows-mobile-sync/", "name": "通勤路上听书神器：Windows整理书库导出MP3手机离线听"}},
-    {"@type": "ListItem", "position": 6, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/english-learning-custom-listening-materials/", "name": "英语学习自制听力材料：TXT/EPUB原版书转MP3语速可调段落可复读"}},
-    {"@type": "ListItem", "position": 7, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/low-vision-elderly-reading-assistant/", "name": "视力不好/老年人看书神器：大字体语音同步Windows阅读辅助"}},
-    {"@type": "ListItem", "position": 8, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/docx-voice-reader-office-efficiency/", "name": "DOCX文档语音朗读办公神器：合同报告方案听完不费眼"}},
-    {"@type": "ListItem", "position": 9, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/sleep-timer-audiobook-assistant/", "name": "睡前听书定时关闭神器：睡眠定时器+进度保存醒来接着听"}},
-    {"@type": "ListItem", "position": 10, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/privacy-first-offline-ebook-reader/", "name": "本地电子书管理朗读器无广告无账号：隐私优先书籍不出设备"}}
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/windows-ebook-reader-tts-comparison/",
+        "name": "Windows电子书朗读软件哪个好用？2026年实测对比与避坑指南"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/epub-to-mp3-offline-listening/",
+        "name": "如何把EPUB转成MP3在手机听？零成本离线听书全流程实操"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/pdf-voice-reader-windows-free-trial/",
+        "name": "PDF语音朗读软件Windows实测：论文报告合同听完不费眼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/chinese-neural-voices-tts-comparison/",
+        "name": "中文神经网络语音朗读软件：322种语音晓晓云希随心选，告别机械音"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/commute-audiobook-windows-mobile-sync/",
+        "name": "通勤路上听书神器：Windows整理书库导出MP3，手机离线随时听"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/english-learning-custom-listening-materials/",
+        "name": "英语学习自制听力材料：TXT/EPUB原版书转MP3，语速可调、段落可复听"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/low-vision-elderly-reading-assistant/",
+        "name": "视力不好/老年人看书神器：大字体+语音同步，Windows上最省心的阅读辅助"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/docx-voice-reader-office-efficiency/",
+        "name": "DOCX文档语音朗读办公神器：合同报告方案听完不费眼，倍速通勤刷完"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/sleep-timer-audiobook-assistant/",
+        "name": "睡前听书定时关闭神器：Windows端睡眠定时器+进度保存，醒来接着听不丢章节"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/privacy-first-offline-ebook-reader/",
+        "name": "本地电子书管理朗读器无广告无账号：隐私优先，书籍不出设备，只听不传"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/audiobook-listening-speed-guide/",
+        "name": "听书语速调到多少合适？按内容分档，而不是一律 2 倍速"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/kindle-mobi-azw3-kfx-to-mp3/",
+        "name": "Kindle 电子书转 MP3：MOBI、AZW3、KFX 分别能做什么"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/edge-read-aloud-vs-ebook-reader/",
+        "name": "Edge 朗读够用吗？和专门的听书软件差在哪"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/intranet-document-to-speech-compliance/",
+        "name": "内网文档转语音怎么过合规评审？先把三个环节的边界划清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/docx-batch-to-audiobook-chapters/",
+        "name": "一堆 DOCX 批量转有声归档：按章分轨 + 字幕，才叫可维护"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/institutional-document-audio-library/",
+        "name": "200 份制度文件做成可检索有声库：一条能交接的五步流程"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/audiobook-cost-per-word-vs-local-render/",
+        "name": "有声书按字数计费，长篇越做越亏？先算清改稿成本"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/multi-role-dubbing-one-script-table/",
+        "name": "推文工作室的多角色配音：一张台词表锁住 N 个音色"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/long-form-audiobook-voice-consistency/",
+        "name": "同一本书 20 章，怎么听起来像同一个人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/self-published-audiobook-first-sample/",
+        "name": "个人作者做有声书，先别急着找录音棚"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/audiobook-delivery-file-structure/",
+        "name": "发行规格之前，先把文件结构做对"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/multilingual-audiobook-voice-matrix/",
+        "name": "多语种版本最该建的一张表：语言 × 音色 × 语速"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/indie-game-npc-voice-iteration/",
+        "name": "一句台词改三次，独立游戏配音最贵的不是录音"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/game-dialogue-voice-casting-and-naming/",
+        "name": "角色音色分配与文件命名：从台词表到能导入引擎的音频"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/small-team-character-voice-consistency/",
+        "name": "没有配音导演的小团队，怎么让 5 个角色不串味"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/teacher-listening-material-from-wordlist/",
+        "name": "单词表转听力材料：老师 10 分钟做完一节课的量"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/differentiated-listening-speed-tiers/",
+        "name": "同一篇课文三种语速：分层教学的最小实现"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/school-lab-software-restriction-audio/",
+        "name": "机房装不了软件？在自己电脑生成，拷到 U 盘就能放"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/shadowing-material-from-your-own-textbook/",
+        "name": "用你正在学的那页课文做跟读，而不是 App 里那几句"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/intensive-listening-highlight-and-lrc/",
+        "name": "词级高亮 + 0.5–3.0 倍速 + LRC：精听的最小闭环"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/british-american-accent-same-text/",
+        "name": "同一段话生成英音和美音：口音差异怎么练"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/long-document-audio-resume-reliability/",
+        "name": "长文朗读最怕读到一半卡住：章节结构与精确续读"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/keyboard-only-reading-workflow/",
+        "name": "键盘能走完的流程，才算真的顺手"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/export-chapters-to-phone/",
+        "name": "在家合成，路上听：把章节导出到手机"
+      }
+    }
   ]
 }
 </script>

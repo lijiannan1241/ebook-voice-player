@@ -3,6 +3,7 @@ layout: default
 title: "角色音色分配与文件命名：从台词表到能导入引擎的音频"
 description: "交付给引擎的音频最怕命名混乱：台词表里叫「守卫 A」，文件里变成 guard_final_3。先把角色名规范下来，再谈批量导出与字幕，导入脚本才能稳定工作。"
 lang: zh-Hans
+hreflang_en: "/articles/game-dialogue-voice-casting-and-naming.en/"
 og_title: "游戏配音的命名规范：一条正则省掉一整轮人工对表"
 og_description: "角色名、序号、章节信息保持一致，是批量导出能被程序消费的前提。工具负责生成与导出，引擎接入规范仍由项目定义。"
 ---
@@ -78,6 +79,18 @@ og_description: "角色名、序号、章节信息保持一致，是批量导出
   <li><a href="{{ site.baseurl }}/articles/small-team-character-voice-consistency/">小团队怎么让 5 个角色不串味</a></li>
   <li><a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure/">发行规格之前，先把文件结构做对</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

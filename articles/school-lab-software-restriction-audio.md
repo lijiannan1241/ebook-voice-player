@@ -3,6 +3,7 @@ layout: default
 title: "机房装不了软件？在自己电脑生成，拷到 U 盘就能放"
 description: "不少学校机房限制安装。与其在教室电脑上折腾，不如在自己电脑批量生成音频和字幕，拷到 U 盘带过去。把「生成」和「使用」拆开，限制就没那么死。"
 lang: zh-Hans
+hreflang_en: "/articles/school-lab-software-restriction-audio.en/"
 og_title: "受限机房的课件音频方案：生成在前，播放在后"
 og_description: "神经合成需要联网，播放和分发不需要。导出到本地后，教室电脑只要能放 MP3 就够。"
 ---
@@ -72,6 +73,18 @@ og_description: "神经合成需要联网，播放和分发不需要。导出到
   <li><a href="{{ site.baseurl }}/articles/differentiated-listening-speed-tiers/">同一篇课文三种语速</a></li>
   <li><a href="{{ site.baseurl }}/articles/export-chapters-to-phone/">在家合成，路上听：把章节导出到手机</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>

@@ -1,19 +1,19 @@
 ---
 layout: default
-title: "Ebook Voice Player Complete Guide Collection: 13 Deep-Dive Tutorials from Selection to Mastery"
+title: "Ebook Voice Player Complete Guide Collection: 34 Deep-Dive Tutorials (Foundation + 7 Industry Scenarios)"
 description: "Official Ebook Voice Player Guide Collection: Windows Ebook TTS Comparison, EPUB→MP3 Offline Listening, PDF Voice Reading, Chinese Neural Voice Selection."
 lang: en
 hreflang_zh: "/zh/articles/"
 permalink: /articles/
-og_title: "Ebook Voice Player Guide Collection: 13 Scenarios Deep-Dive"
-og_description: "Official 13 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Voice Selection, Commute/English/Sleep/Office/Elderly/Privacy. Bookmark This = Complete Offline Manual."
+og_title: "Ebook Voice Player Guide Collection: 34 Deep Dives, 7 Industry Scenarios"
+og_description: "Official 34 deep dives: software comparison, EPUB/PDF→MP3, voice selection, plus 21 scenario guides for public sector, audiobook studios, self-publishing, indie games, teaching, language learning and accessibility."
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Official Guide Collection</p>
-    <h1>Ebook Voice Player Complete Guide Collection: 13 Deep-Dive Tutorials from Selection to Mastery</h1>
-    <p>Six months of pitfalls, competitor testing, real-world trials with colleagues/parents/friends — distilled into 13 Core Scenarios. Commuter, English Learner, Office Worker, Insomniac, Elderly Care, Privacy Geek — this collection is your <strong>Offline Manual</strong>. <strong>Ctrl+D Bookmark</strong>, Click the Scenario You Need.</p>
+    <h1>Ebook Voice Player Complete Guide Collection: 34 Deep-Dive Tutorials</h1>
+    <p>Six months of pitfalls, competitor testing, real-world trials with colleagues/parents/friends — distilled into 34 guides: 13 foundation walkthroughs and 21 scenario pieces across seven industries. Commuter, English Learner, Office Worker, Insomniac, Elderly Care, Privacy Geek — this collection is your <strong>Offline Manual</strong>. <strong>Ctrl+D Bookmark</strong>, Click the Scenario You Need.</p>
     <p><strong>Updated for v1.8.0:</strong> the app now supports 13 ebook format families (EPUB / PDF / MOBI / AZW3 / KFX / TXT / DOCX / RTF / FB2 / ODT / HTML / ZIP and more), a standalone Voice Studio (multilingual learning / game dubbing / text narration / accessible reading), a Reading Hub with listening statistics and cross-book notes, precise resume anchors, and SRT/LRC subtitle export. The steps and format wording below follow this release.</p>
   </div>
 </section>
@@ -21,10 +21,62 @@ og_description: "Official 13 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
 <section class="page-body">
   <div class="container">
     <div class="prose">
+      <h2>🎯 Scenario Solutions: 7 Industries × 3 Angles (21 Guides)</h2>
+      <p>This set is organised by who is doing the work and where it stalls, not by feature. Each scenario gets three pieces: one that answers a concrete search question, one that shows how a capability lands in practice, and one that hands over a process someone else can run. The seven scenarios come from real production work rather than an enumeration of everything the app could theoretically do.</p>
+
+      <h3>1. Public sector intranet and document archiving</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/intranet-document-to-speech-compliance.en/">Passing a compliance review for intranet document-to-speech</a> — import, synthesis, export: where each boundary sits</li>
+        <li><a href="{{ site.baseurl }}/articles/docx-batch-to-audiobook-chapters.en/">Batch DOCX to audio with chapter tracks and subtitles</a> — why one big MP3 is a trap</li>
+        <li><a href="{{ site.baseurl }}/articles/institutional-document-audio-library.en/">200 policy files into a searchable audio library</a> — a five-step process you can hand over</li>
+      </ul>
+
+      <h3>2. Audiobook and serialised fiction studios</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/audiobook-cost-per-word-vs-local-render.en/">Per-word pricing punishes long audiobooks</a> — cost = words × price × versions</li>
+        <li><a href="{{ site.baseurl }}/articles/multi-role-dubbing-one-script-table.en/">Multi-role dubbing from one script table</a> — change a line without redoing the book</li>
+        <li><a href="{{ site.baseurl }}/articles/long-form-audiobook-voice-consistency.en/">Twenty chapters, one narrator</a> — four parameters locked once</li>
+      </ul>
+
+      <h3>3. Self-publishing and independent authors</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/self-published-audiobook-first-sample.en/">A first audiobook for indie authors</a> — validate the manuscript before booking a studio</li>
+        <li><a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure.en/">Get the file structure right before delivery specs</a> — one file per chapter, one subtitle per audio, a manifest</li>
+        <li><a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix.en/">The voice matrix every multilingual edition needs</a> — turn trial and error into parameters</li>
+      </ul>
+
+      <h3>4. Indie games and NPC voice</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/indie-game-npc-voice-iteration.en/">Rewriting a line three times</a> — rework, not recording, is the bottleneck</li>
+        <li><a href="{{ site.baseurl }}/articles/game-dialogue-voice-casting-and-naming.en/">Casting and naming game dialogue</a> — from script table to engine-ready audio</li>
+        <li><a href="{{ site.baseurl }}/articles/small-team-character-voice-consistency.en/">Five characters, no voice director</a> — five cards and one cross-audition</li>
+      </ul>
+
+      <h3>5. Teaching and classroom material</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/teacher-listening-material-from-wordlist.en/">Word lists into listening material in ten minutes</a> — cut the repetition before chasing audio quality</li>
+        <li><a href="{{ site.baseurl }}/articles/differentiated-listening-speed-tiers.en/">One text, three speeds</a> — differentiation without three sets of courseware</li>
+        <li><a href="{{ site.baseurl }}/articles/school-lab-software-restriction-audio.en/">Locked-down computer labs</a> — generate at home, carry the audio on a stick</li>
+      </ul>
+
+      <h3>6. Language learning and shadowing</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/shadowing-material-from-your-own-textbook.en/">Shadow the page you are actually studying</a> — material that follows your syllabus</li>
+        <li><a href="{{ site.baseurl }}/articles/intensive-listening-highlight-and-lrc.en/">The smallest closed loop for intensive listening</a> — locate, slow down, replay</li>
+        <li><a href="{{ site.baseurl }}/articles/british-american-accent-same-text.en/">British and American voices from one passage</a> — control the variable, then compare</li>
+      </ul>
+
+      <h3>7. Accessibility and low-vision reading</h3>
+      <ul>
+        <li><a href="{{ site.baseurl }}/articles/long-document-audio-resume-reliability.en/">Long documents that fail midway</a> — five anchor levels, degrading in order</li>
+        <li><a href="{{ site.baseurl }}/articles/keyboard-only-reading-workflow.en/">If the keyboard cannot finish the job</a> — a full keyboard path and four high-contrast themes</li>
+        <li><a href="{{ site.baseurl }}/articles/export-chapters-to-phone.en/">Generate at home, listen on the way</a> — reading untethered from the device</li>
+      </ul>
+
       <h2>📋 Collection Navigation: Find by Scenario</h2>
 
       <table class="facts-table">
-        <caption>13 Deep-Dive Guides Overview</caption>
+        <caption>13 Foundation Guides Overview</caption>
         <thead>
           <tr><th>#</th><th>Scenario / Long-Tail Keyword</th><th>Core Problem Solved</th><th>Target Audience</th><th>Read Time</th></tr>
         </thead>
@@ -231,7 +283,7 @@ og_description: "Official 13 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
       <h2>❓ Collection FAQ (Aggregated)</h2>
 
       <details class="faq-item">
-        <summary>Q: Are All Features in These 13 Articles Included in the Purchase?</summary>
+        <summary>Q: Are All Features in These Articles Included in the Purchase?</summary>
         <div class="faq-answer"><p>No. The Microsoft Store listing has no trial; it is a one-time purchase of US$5.69 (CN ¥40) with no subscription. Reading, bookmarks/notes, sleep timer and MP3 export are included; regional prices may change with the market.</p></div>
       </details>
       <details class="faq-item">
@@ -247,7 +299,7 @@ og_description: "Official 13 Deep-Dives: Software Comparison, EPUB/PDF→MP3, Vo
         <div class="faq-answer"><p>Microsoft Store Page "Ratings & Reviews" / "Contact Developer" / Support Link. Or GitHub Issues: <a href="https://github.com/lijiannan1241/ebook-voice-player/issues" rel="noopener">github.com/lijiannan1241/ebook-voice-player/issues</a>. Include: App Version, Windows Version, Book Format, Repro Steps, Expected vs Actual.</p></div>
       </details>
       <details class="faq-item">
-        <summary>Q: Will These 13 Articles Stay Updated? New Features Synced?</summary>
+        <summary>Q: Will These 34 Articles Stay Updated? New Features Synced?</summary>
         <div class="faq-answer"><p>Yes. This Collection is a "Living Document":<br>
 • New Feature Release → Update Relevant Article + Collection Nav Table<br>
 • Major Version (v1.1/v2.0) → Full Rewrite, Fresh Screenshots/Params<br>
@@ -274,7 +326,7 @@ Tip: Star <a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noo
       </ul>
 
       <h2>💬 Closing Thoughts</h2>
-      <p>These 13 Articles came from using Ebook Voice Player as Daily Driver for 6 Months, Testing Every Mainstream Competitor, Dragging Colleagues/Parents/Friends for Real Trials, Documenting Every Pitfall. No Marketing Fluff, No Filler, No AI Vibe (Every Word Typed by Me, Every Param Tuned, Every Screenshot Real).</p>
+      <p>These 34 articles came from using Ebook Voice Player as Daily Driver for 6 Months, Testing Every Mainstream Competitor, Dragging Colleagues/Parents/Friends for Real Trials, Documenting Every Pitfall. No Marketing Fluff, No Filler, No AI Vibe (Every Word Typed by Me, Every Param Tuned, Every Screenshot Real).</p>
       <p>If This Collection Saves Your Software Selection Time, Solves "EPUB→MP3", "PDF How to Listen", "English Listening DIY", "Elderly How-To", "Privacy Protection" — Value Delivered.</p>
       <p>Software Is Simple at Core: <strong>Parse Books Right, Synthesize Voice Well, Remember Progress Precisely</strong>. The Rest Is Tuning These Three to Your Scenario Perfection.</p>
       <p>Go Microsoft Store Grab <strong>Ebook Voice Player</strong>. Tonight Drag That Book You've Been Meaning to Read. Pick a Voice You Like. Set a Comfy Speed. Hit Play. The Rest of the Journey, the Book Will Carry You.</p>
@@ -301,18 +353,314 @@ Tip: Star <a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noo
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Ebook Voice Player Complete Guide Collection",
-  "description": "Official 13 Deep-Dive Tutorials: Software Comparison, EPUB/PDF→MP3, Voice Selection, Commute/English/Sleep/Office/Elderly/Privacy — 13 Scenarios Covered.",
+  "description": "34 in-depth guides: 13 foundation tutorials plus 21 industry-scenario walkthroughs covering public sector archiving, audiobook studios, self-publishing, indie games, teaching, language learning and accessibility.",
   "itemListElement": [
-    {"@type": "ListItem", "position": 1, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/windows-ebook-reader-tts-comparison.en/", "name": "Best Windows Ebook Reader with TTS: 2026 Hands-on Comparison & Pitfall Guide"}},
-    {"@type": "ListItem", "position": 2, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/epub-to-mp3-offline-listening.en/", "name": "How to Convert EPUB to MP3 for Offline Mobile Listening: Zero-Cost, Privacy-Safe Workflow"}},
-    {"@type": "ListItem", "position": 3, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/pdf-voice-reader-windows-free-trial.en/", "name": "Best PDF Voice Reader for Windows: Research Papers, Reports, Contracts—Listen, Don't Strain"}},
-    {"@type": "ListItem", "position": 4, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/chinese-neural-voices-tts-comparison.en/", "name": "Best Chinese Neural TTS Voices for Ebook Reading: 10+ Voices Tested (Xiaoxiao, Yunxi, Yunyang, Xiaoyi...)"}},
-    {"@type": "ListItem", "position": 5, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/commute-audiobook-windows-mobile-sync.en/", "name": "Commute Audiobook Setup: Windows Library → MP3 Export → Phone Offline Playback"}},
-    {"@type": "ListItem", "position": 6, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/english-learning-custom-listening-materials.en/", "name": "DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Highlight"}},
-    {"@type": "ListItem", "position": 7, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/low-vision-elderly-reading-assistant.en/", "name": "Best Reading Aid for Low Vision & Elderly: Large Font + Voice Sync on Windows"}},
-    {"@type": "ListItem", "position": 8, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/docx-voice-reader-office-efficiency.en/", "name": "DOCX Voice Reader for Office: Contracts, Reports, Proposals Hands-Free, 3× Efficiency"}},
-    {"@type": "ListItem", "position": 9, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/sleep-timer-audiobook-assistant.en/", "name": "Sleep Timer Audiobook App: Auto-Stop + Progress Save + Resume Next Morning"}},
-    {"@type": "ListItem", "position": 10, "item": {"@type": "Article", "url": "{{ site.canonical_url }}/articles/privacy-first-offline-ebook-reader.en/", "name": "Privacy-First Offline Ebook Reader: Books Never Leave Device, Only Synthesis Text to Cloud"}}
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/windows-ebook-reader-tts-comparison.en/",
+        "name": "Best Windows Ebook Reader with TTS: 2026 Hands-on Comparison & Pitfall Guide"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/epub-to-mp3-offline-listening.en/",
+        "name": "How to Convert EPUB to MP3 for Offline Mobile Listening: Zero-Cost, Privacy-Safe Workflow"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/pdf-voice-reader-windows-free-trial.en/",
+        "name": "Best PDF Voice Reader for Windows: Research Papers, Reports, Contracts—Listen, Don't Strain"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/chinese-neural-voices-tts-comparison.en/",
+        "name": "Best Chinese Neural TTS Voices for Ebook Reading: 10+ Voices Tested (Xiaoxiao, Yunxi, Yunyang, Xiaoyi...)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/commute-audiobook-windows-mobile-sync.en/",
+        "name": "Commute Audiobook Setup: Windows Library → MP3 Export → Phone Offline Playback"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/english-learning-custom-listening-materials.en/",
+        "name": "DIY English Listening Materials: Convert Original EPUB/TXT to MP3 with Adjustable Speed & Highlight"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/low-vision-elderly-reading-assistant.en/",
+        "name": "Best Reading Aid for Low Vision & Elderly: Large Font + Voice Sync on Windows"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/docx-voice-reader-office-efficiency.en/",
+        "name": "DOCX Voice Reader for Office: Contracts, Reports, Proposals Hands-Free, 3× Efficiency"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/sleep-timer-audiobook-assistant.en/",
+        "name": "Sleep Timer Audiobook App: Auto-Stop + Progress Save + Resume Next Morning"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/privacy-first-offline-ebook-reader.en/",
+        "name": "Privacy-First Offline Ebook Reader: Books Never Leave Device, Only Synthesis Text to Cloud"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/audiobook-listening-speed-guide.en/",
+        "name": "What Speed Should You Listen to Audiobooks At? Match the Content, Not a Number"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/kindle-mobi-azw3-kfx-to-mp3.en/",
+        "name": "Kindle Books to MP3: What MOBI, AZW3 and KFX Actually Allow"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/edge-read-aloud-vs-ebook-reader.en/",
+        "name": "Is Edge Read Aloud Enough? Four Things It Does Not Do"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/intranet-document-to-speech-compliance.en/",
+        "name": "Passing a Compliance Review for Intranet Document-to-Speech: Separate the Three Stages"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/docx-batch-to-audiobook-chapters.en/",
+        "name": "Batch DOCX to Audio Archive: Split by Chapter and Ship Subtitles, or You Will Rebuild It"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/institutional-document-audio-library.en/",
+        "name": "200 Policy Files into a Searchable Audio Library: A Five-Step Handover Process"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/audiobook-cost-per-word-vs-local-render.en/",
+        "name": "Per-Word Pricing Punishes Long Audiobooks: Count Revision Rounds, Not Just Words"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/multi-role-dubbing-one-script-table.en/",
+        "name": "Multi-Role Dubbing in a Fiction Studio: One Script Table Holds Every Voice"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/long-form-audiobook-voice-consistency.en/",
+        "name": "Twenty Chapters, One Narrator: Keeping Voice Consistent Across a Long Audiobook"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/self-published-audiobook-first-sample.en/",
+        "name": "Self-Publishing an Audiobook? Validate the Manuscript Before You Book a Studio"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/audiobook-delivery-file-structure.en/",
+        "name": "Get the File Structure Right Before You Chase Delivery Specs"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/multilingual-audiobook-voice-matrix.en/",
+        "name": "The One Table Every Multilingual Audiobook Needs: Language × Voice × Rate"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/indie-game-npc-voice-iteration.en/",
+        "name": "Rewrite a Line Three Times: What Really Costs an Indie Game Its Voice Work"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/game-dialogue-voice-casting-and-naming.en/",
+        "name": "Casting and Naming Game Voice Lines: From Script Table to Engine-Ready Audio"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/small-team-character-voice-consistency.en/",
+        "name": "Five Characters, No Voice Director: Keeping a Small Team's Cast Distinct"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/teacher-listening-material-from-wordlist.en/",
+        "name": "Word Lists into Listening Material: Ten Minutes of Prep for One Lesson"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/differentiated-listening-speed-tiers.en/",
+        "name": "One Text, Three Speeds: The Smallest Workable Form of Differentiated Listening"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/school-lab-software-restriction-audio.en/",
+        "name": "Locked-Down Computer Labs: Generate at Home, Carry the Audio on a USB Stick"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/shadowing-material-from-your-own-textbook.en/",
+        "name": "Shadow the Page You Are Actually Studying, Not Someone Else's Sample Sentences"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/intensive-listening-highlight-and-lrc.en/",
+        "name": "Word-Level Highlighting, 0.5–3.0× Speed and LRC: The Smallest Closed Loop for Intensive Listening"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/british-american-accent-same-text.en/",
+        "name": "One Passage, British and American Voices: How to Train Accent Differences"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/long-document-audio-resume-reliability.en/",
+        "name": "Long Documents Fail Midway: Chapter Structure and Exact Resume Are What Make Them Usable"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/keyboard-only-reading-workflow.en/",
+        "name": "If the Keyboard Cannot Finish the Job, It Is Not Actually Comfortable"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/export-chapters-to-phone.en/",
+        "name": "Generate at Home, Listen on the Way: Getting Chapters onto Your Phone"
+      }
+    }
   ]
 }
 </script>

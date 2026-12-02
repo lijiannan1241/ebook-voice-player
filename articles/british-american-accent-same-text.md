@@ -3,6 +3,7 @@ layout: default
 title: "同一段话生成英音和美音：口音差异怎么练"
 description: "学听力时，地区音色差异常被忽略。问题不是「哪个更标准」，而是你将来会听到很多种口音。用同一段文字生成两个地区版本，对比效果比背规则直观得多。"
 lang: zh-Hans
+hreflang_en: "/articles/british-american-accent-same-text.en/"
 og_title: "英音 vs 美音：用同一段文字做 A/B 听辨"
 og_description: "音色按语言与国家/地区分组，选定地区再挑具体声音，还能先试听。对比训练比规则记忆更有效。"
 ---
@@ -78,6 +79,18 @@ og_description: "音色按语言与国家/地区分组，选定地区再挑具�
   <li><a href="{{ site.baseurl }}/articles/intensive-listening-highlight-and-lrc/">精听的三个控件</a></li>
   <li><a href="{{ site.baseurl }}/articles/chinese-neural-voices-tts-comparison/">中文神经网络语音怎么选</a></li>
 </ul>
+
+      <p class="related-reading">相关阅读见上方；更多场景可回到<a href="{{ site.baseurl }}/zh/articles/">全部 34 篇指南</a>。</p>
+
+      <div class="cta-actions" style="margin-top: 2rem;">
+        <a class="store-badge" href="https://apps.microsoft.com/detail/9nlhln1sjnbr?cid=DevShareMCLPCS&hl=zh-CN&gl=CN" rel="noopener" aria-label="从 Microsoft Store 获取 Ebook Voice Player">
+          <svg class="store-badge-icon" aria-hidden="true"><use href="#i-store"/></svg>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">一次性买断</span>
+            <span class="store-badge-name">Microsoft Store</span>
+          </span>
+        </a>
+      </div>
 
     </div>
   </div>
