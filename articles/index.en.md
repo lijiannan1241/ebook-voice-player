@@ -1,19 +1,19 @@
 ---
 layout: default
-title: "Ebook Voice Player Guides: 34 Tutorials"
-description: "34 official guides: Windows TTS comparison, EPUB to MP3 offline listening, PDF voice reading, plus 21 industry-scenario walkthroughs."
+title: "Ebook Voice Player Guides: 35 Tutorials"
+description: "35 official guides: Windows TTS comparison, EPUB to MP3 offline listening, PDF voice reading, plus 21 industry-scenario walkthroughs."
 lang: en
 hreflang_zh: "/zh/articles/"
 permalink: /articles/
-og_title: "Ebook Voice Player Guide Collection: 34 Deep Dives, 7 Industry Scenarios"
-og_description: "Official 34 deep dives: software comparison, EPUB/PDF→MP3, voice selection, plus 21 scenario guides for public sector, audiobook studios, self-publishing, indie games, teaching, language learning and accessibility."
+og_title: "Ebook Voice Player Guide Collection: 35 Deep Dives, 7 Industry Scenarios"
+og_description: "Official 35 deep dives: software comparison, EPUB/PDF→MP3, voice selection, plus 21 scenario guides for public sector, audiobook studios, self-publishing, indie games, teaching, language learning and accessibility."
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Official Guide Collection</p>
-    <h1>Ebook Voice Player Complete Guide Collection: 34 Deep-Dive Tutorials</h1>
-    <p>Six months of pitfalls, competitor testing, real-world trials with colleagues/parents/friends — distilled into 34 guides: 13 foundation walkthroughs and 21 scenario pieces across seven industries. Commuter, English Learner, Office Worker, Insomniac, Elderly Care, Privacy Geek — this collection is your <strong>Offline Manual</strong>. <strong>Ctrl+D Bookmark</strong>, Click the Scenario You Need.</p>
+    <h1>Ebook Voice Player Complete Guide Collection: 35 Deep-Dive Tutorials</h1>
+    <p>Six months of pitfalls, competitor testing, real-world trials with colleagues/parents/friends — distilled into 35 guides: 13 foundation walkthroughs and 22 scenario pieces across seven industries. Commuter, English Learner, Office Worker, Insomniac, Elderly Care, Privacy Geek — this collection is your <strong>Offline Manual</strong>. <strong>Ctrl+D Bookmark</strong>, Click the Scenario You Need.</p>
     <p><strong>Updated for v1.8.0:</strong> the app now supports 13 ebook format families (EPUB / PDF / MOBI / AZW3 / KFX / TXT / DOCX / RTF / FB2 / ODT / HTML / ZIP and more), a standalone Voice Studio (multilingual learning / game dubbing / text narration / accessible reading), a Reading Hub with listening statistics and cross-book notes, precise resume anchors, and SRT/LRC subtitle export. The steps and format wording below follow this release.</p>
   </div>
 </section>
@@ -42,6 +42,7 @@ og_description: "Official 34 deep dives: software comparison, EPUB/PDF→MP3, vo
       <ul>
         <li><a href="{{ site.baseurl }}/articles/self-published-audiobook-first-sample.en/">A first audiobook for indie authors</a> — validate the manuscript before booking a studio</li>
         <li><a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure.en/">Get the file structure right before delivery specs</a> — one file per chapter, one subtitle per audio, a manifest</li>
+        <li><a href="{{ site.baseurl }}/articles/acx-audio-specs.en/">ACX audio requirements as a checklist</a> — what the export covers, and the four things it does not</li>
         <li><a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix.en/">The voice matrix every multilingual edition needs</a> — turn trial and error into parameters</li>
       </ul>
 
@@ -299,7 +300,7 @@ og_description: "Official 34 deep dives: software comparison, EPUB/PDF→MP3, vo
         <div class="faq-answer"><p>Microsoft Store Page "Ratings & Reviews" / "Contact Developer" / Support Link. Or GitHub Issues: <a href="https://github.com/lijiannan1241/ebook-voice-player/issues" rel="noopener">github.com/lijiannan1241/ebook-voice-player/issues</a>. Include: App Version, Windows Version, Book Format, Repro Steps, Expected vs Actual.</p></div>
       </details>
       <details class="faq-item">
-        <summary>Q: Will These 34 Articles Stay Updated? New Features Synced?</summary>
+        <summary>Q: Will These 35 Articles Stay Updated? New Features Synced?</summary>
         <div class="faq-answer"><p>Yes. This Collection is a "Living Document":<br>
 • New Feature Release → Update Relevant Article + Collection Nav Table<br>
 • Major Version (v1.1/v2.0) → Full Rewrite, Fresh Screenshots/Params<br>
@@ -326,7 +327,7 @@ Tip: Star <a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noo
       </ul>
 
       <h2>💬 Closing Thoughts</h2>
-      <p>These 34 articles came from using Ebook Voice Player as Daily Driver for 6 Months, Testing Every Mainstream Competitor, Dragging Colleagues/Parents/Friends for Real Trials, Documenting Every Pitfall. No Marketing Fluff, No Filler, No AI Vibe (Every Word Typed by Me, Every Param Tuned, Every Screenshot Real).</p>
+      <p>These 35 articles came from using Ebook Voice Player as Daily Driver for 6 Months, Testing Every Mainstream Competitor, Dragging Colleagues/Parents/Friends for Real Trials, Documenting Every Pitfall. No Marketing Fluff, No Filler, No AI Vibe (Every Word Typed by Me, Every Param Tuned, Every Screenshot Real).</p>
       <p>If This Collection Saves Your Software Selection Time, Solves "EPUB→MP3", "PDF How to Listen", "English Listening DIY", "Elderly How-To", "Privacy Protection" — Value Delivered.</p>
       <p>Software Is Simple at Core: <strong>Parse Books Right, Synthesize Voice Well, Remember Progress Precisely</strong>. The Rest Is Tuning These Three to Your Scenario Perfection.</p>
       <p>Go Microsoft Store Grab <strong>Ebook Voice Player</strong>. Tonight Drag That Book You've Been Meaning to Read. Pick a Voice You Like. Set a Comfy Speed. Hit Play. The Rest of the Journey, the Book Will Carry You.</p>
@@ -353,7 +354,7 @@ Tip: Star <a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noo
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Ebook Voice Player Complete Guide Collection",
-  "description": "34 in-depth guides: 13 foundation tutorials plus 21 industry-scenario walkthroughs covering public sector archiving, audiobook studios, self-publishing, indie games, teaching, language learning and accessibility.",
+  "description": "35 in-depth guides: 13 foundation tutorials plus 22 industry-scenario walkthroughs covering public sector archiving, audiobook studios, self-publishing, indie games, teaching, language learning and accessibility.",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -659,6 +660,15 @@ Tip: Star <a href="https://github.com/lijiannan1241/ebook-voice-player" rel="noo
         "@type": "Article",
         "url": "{{ site.canonical_url }}/articles/export-chapters-to-phone.en/",
         "name": "Generate at Home, Listen on the Way: Getting Chapters onto Your Phone"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/acx-audio-specs.en/",
+        "name": "ACX Audio Requirements: What the Export Covers, and What You Still Owe"
       }
     }
   ]

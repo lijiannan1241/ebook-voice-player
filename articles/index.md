@@ -1,19 +1,19 @@
 ---
 layout: default
-title: "Ebook Voice Player 深度使用指南合集：34 篇实战教程（含 7 大行业场景）"
-description: "Ebook Voice Player 官方深度指南合集：Windows电子书朗读软件对比、EPUB转MP3离线听书、PDF语音朗读、中文神经网络语音选声、通勤听书方案、英语学习自制听力、老年人大字听书、DOCX办公文档听书、睡前助眠定时器、隐私优先本地阅读。另加 7 大行业场景 21 篇（政企归档、有声书工作室、自助出版、独立游戏、教师课件、语言学习、无障碍阅读），共 34 篇，收藏即用。"
+title: "Ebook Voice Player 深度使用指南合集：35 篇实战教程（含 7 大行业场景）"
+description: "Ebook Voice Player 官方深度指南合集：Windows电子书朗读软件对比、EPUB转MP3离线听书、PDF语音朗读、中文神经网络语音选声、通勤听书方案、英语学习自制听力、老年人大字听书、DOCX办公文档听书、睡前助眠定时器、隐私优先本地阅读。另加 7 大行业场景 22 篇（政企归档、有声书工作室、自助出版、独立游戏、教师课件、语言学习、无障碍阅读），共 35 篇，收藏即用。"
 lang: zh-Hans
 hreflang_en: "/articles/"
 permalink: /zh/articles/
-og_title: "Ebook Voice Player 深度指南合集：34 篇实战教程与 7 大行业场景"
+og_title: "Ebook Voice Player 深度指南合集：35 篇实战教程与 7 大行业场景"
 og_description: "官方出品13篇深度实战：软件对比避坑、EPUB/PDF转MP3、语音选声、通勤/英语/助眠/办公/老年/隐私13大场景全覆盖。收藏这篇等于收藏全套使用手册。"
 ---
 
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 官方指南合集</p>
-    <h1>Ebook Voice Player 深度使用指南合集：34 篇实战教程</h1>
-    <p>花半年时间踩坑、对比、实测，把 Ebook Voice Player 的 34 个核心场景全写透了——13 篇基础用法，加上 7 个行业各自的 3 篇落地文章。不管你是通勤党、英语学习者、职场人、失眠党、给长辈找软件、还是隐私极客，这篇合集都是你的「离线使用手册」。建议 <strong>Ctrl+D 收藏</strong>，用到哪场景点哪篇。</p>
+    <h1>Ebook Voice Player 深度使用指南合集：35 篇实战教程</h1>
+    <p>花半年时间踩坑、对比、实测，把 Ebook Voice Player 的 35 个核心场景全写透了——13 篇基础用法，加上 7 个行业各自的 3 篇落地文章。不管你是通勤党、英语学习者、职场人、失眠党、给长辈找软件、还是隐私极客，这篇合集都是你的「离线使用手册」。建议 <strong>Ctrl+D 收藏</strong>，用到哪场景点哪篇。</p>
     <p><strong>v1.8.0 同步更新：</strong>应用现已支持 13 类电子书格式（EPUB / PDF / MOBI / AZW3 / KFX / TXT / DOCX / RTF / FB2 / ODT / HTML / ZIP 等）、独立的配音工坊（多语种学习 / 游戏配音 / 文字配音 / 无障碍朗读）、阅读中心（听读统计与跨书笔记）、精确断点续读和 SRT/LRC 字幕导出。下方各篇的操作步骤与格式口径已按此版本对齐。</p>
   </div>
 </section>
@@ -42,6 +42,7 @@ og_description: "官方出品13篇深度实战：软件对比避坑、EPUB/PDF�
       <ul>
         <li><a href="{{ site.baseurl }}/articles/self-published-audiobook-first-sample/">个人作者做有声书，先别急着找录音棚</a> —— 先做一版能听的样章，再决定投入</li>
         <li><a href="{{ site.baseurl }}/articles/audiobook-delivery-file-structure/">发行规格之前，先把文件结构做对</a> —— 一章一文件、一音频一字幕、一份清单</li>
+        <li><a href="{{ site.baseurl }}/articles/acx-audio-specs/">ACX 音频规格清单</a> —— 导出能给你章节，响度与版权声明仍要自己补</li>
         <li><a href="{{ site.baseurl }}/articles/multilingual-audiobook-voice-matrix/">多语种版本最该建的一张表：语言 × 音色 × 语速</a> —— 把反复试错变成参数管理</li>
       </ul>
 
@@ -356,7 +357,7 @@ og_description: "官方出品13篇深度实战：软件对比避坑、EPUB/PDF�
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Ebook Voice Player 深度指南合集",
-  "description": "34 篇深度指南：13 篇基础用法，加 21 篇行业场景文章，覆盖政企文档归档、有声书工作室、自助出版、独立游戏、教育课件、语言学习与无障碍阅读。",
+  "description": "35 篇深度指南：13 篇基础用法，加 22 篇行业场景文章，覆盖政企文档归档、有声书工作室、自助出版、独立游戏、教育课件、语言学习与无障碍阅读。",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -662,6 +663,15 @@ og_description: "官方出品13篇深度实战：软件对比避坑、EPUB/PDF�
         "@type": "Article",
         "url": "{{ site.canonical_url }}/articles/export-chapters-to-phone/",
         "name": "在家合成，路上听：把章节导出到手机"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "item": {
+        "@type": "Article",
+        "url": "{{ site.canonical_url }}/articles/acx-audio-specs/",
+        "name": "ACX 音频规格清单：导出的部分，和你仍然欠的部分"
       }
     }
   ]
