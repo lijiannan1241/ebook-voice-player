@@ -38,6 +38,14 @@ exclude:
   - README.zh.md
   - README.en.md
   - LICENSE
+  # Repo-level documents. They carry no front matter, so the two builds disagree:
+  # Cloudflare copies them as raw static files (/SECURITY.md → text/markdown),
+  # while the GitHub Pages build renders them as pages (/SECURITY/ → 200) and
+  # jekyll-sitemap picks them up. Neither shape is a page we link to, so exclude
+  # both: the sitemap stays at 76 entries on both hosts and no raw source is served.
+  - ACCESSIBILITY.md
+  - CHANGELOG.md
+  - SECURITY.md
   - CNAME.example
   - SEO_GEO_CHECKLIST.md
   - site.config.json
